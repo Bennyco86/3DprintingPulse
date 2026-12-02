@@ -2,53 +2,55 @@
 
 ## Latest Pulse
 <!-- PULSE:START -->
-### 3D PRINTING PULSE #328 - 2026-12-01
+### 3D PRINTING PULSE #330 - 2026-12-03
 
-🔥 Albany ghost gun manufacturer sentenced to 9½ years in prison - Times Union
-Albany ghost gun manufacturer sentenced to 9½ years in prison Times Union
-Reported by Google News - 3D Printing on Nov 30, 2026.
-Read more ? https://news.google.com/rss/articles/CBMimgFBVV95cUxQN2k3dWZHLTd3a1F6RVdLRDlOa19oYjVhNC1PQk5IZk9zUDFrNnZaTDRXOWxMRFJ4T1JNbzVjZUpSVmZBemhJdWVKN2RfdllvdHJBU21aUGQ1ZWFLZDdnYmw0S0tkQUlfdVRuVGhOQ1FUT1VqWTFSN1MxWHMyRHZRRW40aVlSNGFTVXVuZG9vY2hpZ3lRRUJON3N3?oc=5
+💻 Fraunhofer Tests Quality Assurance for Granulate 3D Printing
+A consortium including the Fraunhofer Institute for Microstructure of Materials and Systems (IMWS) has developed quality assurance solutions for Fused Granulate Fabrication (FGF).
+The work was carried out under a project called Quality Assurance in Additive Manufacturing (AddiQ), reported by 3D Printing Industry on Dec 01, 2026.
+Image ? https://3dprintingindustry.com/wp-content/uploads/2026/12/2026-10-Druckduesenvermessung-150x100.jpg
+Read more ? https://3dprintingindustry.com/news/fraunhofer-tests-quality-assurance-for-granulate-3d-printing-257639
 
-💻 ORNL’s 3D Printed Tungsten Tiles Survive Live Plasma in Nuclear Reactor Test
-Tungsten divertor tiles made by electron-beam powder bed fusion (EB-PBF) have withstood live plasma inside the DIII-D National Fusion Facility.
-General Atomics operates the tokamak in San Diego for the U.S, reported by 3D Printing Industry on Nov 30, 2026.
-Image ? https://3dprintingindustry.com/wp-content/uploads/2026/11/img_am02_01_20261027-150x100.jpeg
-Read more ? https://3dprintingindustry.com/news/ornls-3d-printed-tungsten-tiles-survive-live-plasma-in-nuclear-reactor-test-256285
+🖨 Asian semiconductor company places order for six UpNano 3D printers
+The customer already operates multiple UpNano NanoOne systems and will use the new systems for serial production applications.
+Reported by TCT Magazine on Dec 02, 2026.
+Image ? https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/upnano-nano-pro-3d-printers-scaled.png
+Read more ? https://www.tctmagazine.com/asian-semiconductor-company-places-order-for-six-upnano-3d-printers
 
-♻️ CR-3D adds direct pellet extrusion with P65X+: Technical Specifications and Pricing - 3D Printing Industry
-CR-3D adds direct pellet extrusion with P65X+: Technical Specifications and Pricing 3D Printing Industry
-Reported by Google News - 3D Printing on Nov 30, 2026.
-Read more ? https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVl85bjNJcWItUzlZNGRSTWF2WW5DN3E5dktJak02UEZrOE1ibnNjQUM1dXh6NTRoODVxdTBwcm9Tel9xREV1TG5SZ1Z1MldNdHI0R0FRdUlFVkZqTGVmaUw4eUtxQXZKcnRJRktwcVpVejJPdnR5a0NobnFyM3hxVDhwNGx2QUVrU1dHX0RWdjFVSXF0R1BLa3AwczI4dTR1bXpEZjZXWGY5Q2owVUUtT1pwOS16ZS1zRmgweXgzaUEyQUE?oc=5
-
-🖨 AM's Defining Moments #1: Chuck Hull invents SLA and the AM industry as we know it
-The 'father of 3D printing' founds 3D Systems.
+🖨 3D Systems receives multi-unit order worth $9m for SLA 825 3D printing system
+The $9m order, 3D Systems says, reflects the strong demand for large-scale and high-precision polymer patterns to support the manufacture of high-performance metal components.
 Reported by TCT Magazine on Dec 01, 2026.
-Image ? https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/11/AM---s-Defining-Moments-2.png
-Read more ? https://www.tctmagazine.com/ams-defining-moments-1-chuck-hull-invents-sla-and-the-am-industry-as-we-know-it
+Image ? https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/Untitled-design--7--2.png
+Read more ? https://www.tctmagazine.com/3d-systems-receives-multi-unit-order-worth-9m-for-sla-825-3d-printing-system
 
-🖨 Australian Munitions Plant to Bring In Ceramic 3D Printing with US$10M Queensland Grant
-Australian-owned NIOA has been awarded AU$15 million (US$10 million) by the Queensland Government to set up metal and ceramic additive manufacturing (AM) at the Rheinmetall NIOA Munitions facility in Maryborough,...
-The grant comes from the state’s AU$180.6 million (US$120.4 million) Sovereign Industry Development Fund and covers part of a AU$29.85 million (US$19.9 million) project…, reported by 3D Printing Industry on Nov 30, 2026.
-Image ? https://3dprintingindustry.com/wp-content/uploads/2026/11/NIOA_RNM_SIDF_pic_paemx9-1-150x100.jpg
-Read more ? https://3dprintingindustry.com/news/australian-munitions-plant-to-bring-in-ceramic-3d-printing-with-us10m-queensland-grant-257551
+🖨 Fraunhofer IGD Makes Metal 3D Printing Simulations Up to 100x Faster
+A cast aluminum part with half its surface smoothed by software alone was the centerpiece of the Fraunhofer Institute for Computer Graphics Research IGD’s stand at Formnext 2026.
+The part demonstrated Shape Dithering, a patented geometry-processing method from the Darmstadt institute, reported by 3D Printing Industry on Dec 01, 2026.
+Image ? https://3dprintingindustry.com/wp-content/uploads/2026/11/FormNext_Shape-dithering-propeller-150x100.jpg
+Read more ? https://3dprintingindustry.com/news/fraunhofer-igd-makes-metal-3d-printing-simulations-up-to-100x-faster-257388
 
-🖨 One Click Metal Lets PROline Users Print Parts Up to 300 mm Tall With a Retrofit
-German metal additive manufacturing supplier One Click Metal has introduced the EXTENDEDpro Module, a new build module that raises the maximum build height of its PROline system to 300 mm.
-The achievable height depends on material and part geometry, reported by 3D Printing Industry on Nov 30, 2026.
-Image ? https://3dprintingindustry.com/wp-content/uploads/2026/11/1794989537516-150x100.jpeg
-Read more ? https://3dprintingindustry.com/news/one-click-metal-lets-proline-users-print-parts-up-to-300-mm-tall-with-a-retrofit-257430
+🖨 Eplus3D Secures New Orders for 50,000 AI Server Cooling Parts
+Hangzhou-based metal 3D printing manufacturer Eplus3D and its production partner Toptra Laser Technology have reached 50,000 units in total orders for metal 3D printed liquid cooling components designed for AI servers.
+The collaboration centers on liquid cooling manifolds, parts whose complex internal channels and thin-wall enclosed structures can make them difficult to produce through conventional…, reported by 3D Printing Industry on Dec 01, 2026.
+Image ? https://3dprintingindustry.com/wp-content/uploads/2026/12/Cover-150x100.jpeg
+Read more ? https://3dprintingindustry.com/news/eplus3d-secures-new-orders-for-50000-ai-server-cooling-parts-257642
 
-🖨 Fraunhofer ILT Repairs Landing Gear Without Replacing It
-The Fraunhofer Institute for Laser Technology ILT has developed a process that deposits metal on damaged landing gear components and mechanically finishes it in the same pass.
-Called SCaRB, for Simultaneous Coating and Roller Burnishing, it pairs extreme high-speed laser material deposition (EHLA) with a burnishing roller that works the new layer while it is…, reported by 3D Printing Industry on Nov 30, 2026.
-Image ? https://3dprintingindustry.com/wp-content/uploads/2026/11/fa-legato-bild-2-150x100.jpg
-Read more ? https://3dprintingindustry.com/news/fraunhofer-ilt-repairs-landing-gear-without-replacing-it-257526
+🖨 Ottawa’s Equispheres Gets CA$4M from Canadian Government for Metal Powders Capacity
+As I just wrote about, governments outside of China keep ramping up their commitment to diversify their critical minerals sources.
+You really can’t discuss this story without discussing Canada, as, reported by 3DPrint.com on Dec 02, 2026.
+Image ? https://3dprint.com/wp-content/uploads/2026/12/Cover_ehousing.png
+Read more ? https://3dprint.com/337934/ottawas-equispheres-gets-ca4m-from-canadian-government-for-metal-powders-capacity
 
-🖨 We Need To Talk About AVIMETAL
-Ever since my colleague Scott Dunham first told me about them years ago, I’ve been fascinated.
-You see, there’s an 800-pound gorilla, or should I say panda, in the room,, reported by 3DPrint.com on Dec 01, 2026.
-Image ? https://3dprint.com/wp-content/uploads/2026/11/avimetal3.jpg
-Read more ? https://3dprint.com/336559/we-need-to-talk-about-avimetal
+🖨 Gunnison Copper & Guardian Metal Deal Points to What’s Ahead for Metal AM
+The West’s attempt to build non-Chinese sources of critical materials continues to be among the most interesting ongoing stories in the global economy.
+The plucky originators of industrialization, following decades, reported by 3DPrint.com on Dec 01, 2026.
+Image ? https://3dprint.com/wp-content/uploads/2026/11/Map-2.png
+Read more ? https://3dprint.com/337857/gunnison-copper-guardian-metal-deal-points-to-whats-ahead-for-metal-am
+
+📰 AMT enters administration & ceases trading
+DyeMansion and a new business set up by members of AMT management are among the companies continuing to service AMT products.
+Reported by TCT Magazine on Dec 02, 2026.
+Image ? https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/postpro_up_001.jpg
+Read more ? https://www.tctmagazine.com/amt-enters-administration-ceases-trading
 <!-- PULSE:END -->
 
 This repo hosts the latest Quality3Ds Daily Pulse.
