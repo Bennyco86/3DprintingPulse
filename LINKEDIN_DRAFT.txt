@@ -1,53 +1,52 @@
-﻿# 3D PRINTING PULSE #330 - 2026-12-03
+﻿# 3D PRINTING PULSE #331 - 2026-12-04
 
-💻 Fraunhofer Tests Quality Assurance for Granulate 3D Printing
-A consortium including the Fraunhofer Institute for Microstructure of Materials and Systems (IMWS) has developed quality assurance solutions for Fused Granulate Fabrication (FGF).
-The work was carried out under a project called Quality Assurance in Additive Manufacturing (AddiQ), reported by 3D Printing Industry on Dec 01, 2026.
-🖼️ Image: https://3dprintingindustry.com/wp-content/uploads/2026/12/2026-10-Druckduesenvermessung-150x100.jpg
-🔗 Read more: https://3dprintingindustry.com/news/fraunhofer-tests-quality-assurance-for-granulate-3d-printing-257639
+🔥 More time for the paintbrush: how Windy Ridge Makers scaled their print farm with Bambu Lab
+A husband-and-wife craft studio grew to 30 printers while still keeping every fantasy piece hand-painted
+Reported by Bambu Lab on Dec 03, 2026.
+🖼️ Image: https://storage.ghost.io/c/8d/d9/8dd9f85b-21c3-4782-bba8-8778cd8f2f93/content/images/2026/12/BBL-01.jpg
+🔗 Read more: https://blog.bambulab.com/more-time-for-the-paintbrush-how-windy-ridge-makers-scaled-their-print-farm-with-bambu-lab
 
-🖨 Asian semiconductor company places order for six UpNano 3D printers
-The customer already operates multiple UpNano NanoOne systems and will use the new systems for serial production applications.
+🚨 Creality Arrives at Michaels, Bringing 3D Printing to Makers and DIY Creators
+Creality 3D printers, scanners and filaments are now available at select Michaels stores.
+Creality, a global leader in consumer 3D printing, announced that its 3D printing products are now available, reported by 3DPrint.com on Dec 03, 2026.
+🖼️ Image: https://3dprint.com/wp-content/uploads/2026/12/Micheals_KV.jpg
+🔗 Read more: https://3dprint.com/338012/creality-arrives-at-michaels-bringing-3d-printing-to-makers-and-diy-creators
+
+📷 SHINING 3D and SAREMCO advance chairside 3D printing - Dental Tribune US
+SHINING 3D and SAREMCO advance chairside 3D printing Dental Tribune US
+Reported by Google News - 3D Printing on Nov 30, 2026.
+🔗 Read more: https://news.google.com/rss/articles/CBMinwFBVV95cUxQMDY0RU5KQXlsRHN4WkluaDRqSEVpeWxnazg3RmdPbTVON2EyY3ltLThORDFRdFh6Z0MzY3ViczhRQ1JCQVVpRnVQdXlwTml1aVR3MFN4QnF4aFMxU1NjRTQzbm01bnJoMElxQkE2MXJkaldHYjVJZ2wycS1faGh6N29HX3hKcXF6ZlNET1FheFNGSVAySHQ0ZHRwbWJpLVU?oc=5
+
+💻 Divergent &amp; Critical Materials Group partner to meet growing demand for domestically produced munitions
+Divergent and CMG hope that their partnership indicates that 'modular, automation-driven energetics production, combined with advanced manufacturing, is a viable solution' to an emerging need for the United States...
 Reported by TCT Magazine on Dec 02, 2026.
-🖼️ Image: https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/upnano-nano-pro-3d-printers-scaled.png
-🔗 Read more: https://www.tctmagazine.com/asian-semiconductor-company-places-order-for-six-upnano-3d-printers
+🖼️ Image: https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/Inside-Divergent-Factory-with-the-Monolith-One.jpg
+🔗 Read more: https://www.tctmagazine.com/divergent-critical-materials-group-partner-to-meet-growing-demand-for-domestically-produced-munitions
 
-🖨 3D Systems receives multi-unit order worth $9m for SLA 825 3D printing system
-The $9m order, 3D Systems says, reflects the strong demand for large-scale and high-precision polymer patterns to support the manufacture of high-performance metal components.
-Reported by TCT Magazine on Dec 01, 2026.
-🖼️ Image: https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/Untitled-design--7--2.png
-🔗 Read more: https://www.tctmagazine.com/3d-systems-receives-multi-unit-order-worth-9m-for-sla-825-3d-printing-system
+🖨 Gunnison and Guardian Metal to Test U.S.-Mined Copper-Tungsten for Defense 3D Printing
+Arizona-based Gunnison Copper Corp.
+and London-headquartered Guardian Metal Resources have signed a 24-month, non-exclusive collaboration framework agreement, reported by 3D Printing Industry on Dec 03, 2026.
+🖼️ Image: https://3dprintingindustry.com/wp-content/uploads/2026/12/1796055540227-150x100.jpg
+🔗 Read more: https://3dprintingindustry.com/news/gunnison-and-guardian-metal-to-test-u-s-mined-copper-tungsten-for-defense-3d-printing-257679
 
-🖨 Fraunhofer IGD Makes Metal 3D Printing Simulations Up to 100x Faster
-A cast aluminum part with half its surface smoothed by software alone was the centerpiece of the Fraunhofer Institute for Computer Graphics Research IGD’s stand at Formnext 2026.
-The part demonstrated Shape Dithering, a patented geometry-processing method from the Darmstadt institute, reported by 3D Printing Industry on Dec 01, 2026.
-🖼️ Image: https://3dprintingindustry.com/wp-content/uploads/2026/11/FormNext_Shape-dithering-propeller-150x100.jpg
-🔗 Read more: https://3dprintingindustry.com/news/fraunhofer-igd-makes-metal-3d-printing-simulations-up-to-100x-faster-257388
+🖨 AM's Defining Moments #3: The emergence of SLS technology
+The source of AM's first patent wars, SLS technology was a slow burner, but is now an established tool in the manufacturing toolbox.
+Reported by TCT Magazine on Dec 03, 2026.
+🖼️ Image: https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/11/AM---s-Defining-Moments--2--1.png
+🔗 Read more: https://www.tctmagazine.com/ams-defining-moments-3-the-emergence-of-sls-technology
 
-🖨 Eplus3D Secures New Orders for 50,000 AI Server Cooling Parts
-Hangzhou-based metal 3D printing manufacturer Eplus3D and its production partner Toptra Laser Technology have reached 50,000 units in total orders for metal 3D printed liquid cooling components designed for AI servers.
-The collaboration centers on liquid cooling manifolds, parts whose complex internal channels and thin-wall enclosed structures can make them difficult to produce through conventional…, reported by 3D Printing Industry on Dec 01, 2026.
-🖼️ Image: https://3dprintingindustry.com/wp-content/uploads/2026/12/Cover-150x100.jpeg
-🔗 Read more: https://3dprintingindustry.com/news/eplus3d-secures-new-orders-for-50000-ai-server-cooling-parts-257642
+🖨 Metal Gains Ground, but Polymers Still Dominate the Q3 2026 AM Market
+AM Research Q3 2026 Market Data Metal &amp; polymer AM markets · Growth trends and forecasts EXPLORE THE DATA ↗ The latest market figures from Additive Manufacturing Research (AM Research)...
+Reported by 3DPrint.com on Dec 03, 2026.
+🖼️ Image: https://s.w.org/images/core/emoji/17.0.2/72x72/2197.png
+🔗 Read more: https://3dprint.com/338023/metal-gains-ground-but-polymers-still-dominate-the-q3-2026-am-market
 
-🖨 Ottawa’s Equispheres Gets CA$4M from Canadian Government for Metal Powders Capacity
-As I just wrote about, governments outside of China keep ramping up their commitment to diversify their critical minerals sources.
-You really can’t discuss this story without discussing Canada, as, reported by 3DPrint.com on Dec 02, 2026.
-🖼️ Image: https://3dprint.com/wp-content/uploads/2026/12/Cover_ehousing.png
-🔗 Read more: https://3dprint.com/337934/ottawas-equispheres-gets-ca4m-from-canadian-government-for-metal-powders-capacity
-
-🖨 Gunnison Copper &amp; Guardian Metal Deal Points to What’s Ahead for Metal AM
-The West’s attempt to build non-Chinese sources of critical materials continues to be among the most interesting ongoing stories in the global economy.
-The plucky originators of industrialization, following decades, reported by 3DPrint.com on Dec 01, 2026.
-🖼️ Image: https://3dprint.com/wp-content/uploads/2026/11/Map-2.png
-🔗 Read more: https://3dprint.com/337857/gunnison-copper-guardian-metal-deal-points-to-whats-ahead-for-metal-am
-
-📰 AMT enters administration &amp; ceases trading
-DyeMansion and a new business set up by members of AMT management are among the companies continuing to service AMT products.
-Reported by TCT Magazine on Dec 02, 2026.
-🖼️ Image: https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/postpro_up_001.jpg
-🔗 Read more: https://www.tctmagazine.com/amt-enters-administration-ceases-trading
+🖨 3D Printed Electronics OEM UpNano Sells 6 Printers Amidst Global Chip Uncertainty
+Progressively throughout this year, I became more and more convinced that NVIDIA’s days of selling chips to China could be numbered.
+This has already been on the table for years,, reported by 3DPrint.com on Dec 03, 2026.
+🖼️ Image: https://3dprint.com/wp-content/uploads/2026/12/high-res-3d-printing-array.png-1024x975.avif
+🔗 Read more: https://3dprint.com/337993/3dp-electronics-oem-upnano-sells-6-printers-amidst-global-chip-uncertainty
 
 ---
 *Originally published at: https://www.quality3ds.com/*
-Today's pulse highlight is "Fraunhofer Tests Quality Assurance for Granulate 3D Printing" because it highlights where practical 3D printing innovation is moving next. Story link: https://3dprintingindustry.com/news/fraunhofer-tests-quality-assurance-for-granulate-3d-printing-257639 | Full pulse: https://www.quality3ds.com/
+If you only open one story from today, make it "More time for the paintbrush: how Windy Ridge Makers scaled their print farm with Bambu Lab" because it highlights where practical 3D printing innovation is moving next. Direct link: https://blog.bambulab.com/more-time-for-the-paintbrush-how-windy-ridge-makers-scaled-their-print-farm-with-bambu-lab | Full coverage: https://www.quality3ds.com/
