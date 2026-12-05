@@ -2,54 +2,52 @@
 
 ## Latest Pulse
 <!-- PULSE:START -->
-### 3D PRINTING PULSE #331 - 2026-12-04
+### 3D PRINTING PULSE #332 - 2026-12-05
 
-🔥 More time for the paintbrush: how Windy Ridge Makers scaled their print farm with Bambu Lab
-A husband-and-wife craft studio grew to 30 printers while still keeping every fantasy piece hand-painted
-Reported by Bambu Lab on Dec 03, 2026.
-Image ? https://storage.ghost.io/c/8d/d9/8dd9f85b-21c3-4782-bba8-8778cd8f2f93/content/images/2026/12/BBL-01.jpg
-Read more ? https://blog.bambulab.com/more-time-for-the-paintbrush-how-windy-ridge-makers-scaled-their-print-farm-with-bambu-lab
+🔥 Futurewave Prints a Screenless Fitness Tracker Band
+Futurewave, a hardware product innovation studio based in Zaventem, Belgium, has unveiled Lattice, a screenless fitness tracker.
+Its band is produced in a single piece by selective laser sintering (SLS) in thermoplastic polyurethane (TPU), reported by 3D Printing Industry on Dec 04, 2026.
+Image ? https://3dprintingindustry.com/wp-content/uploads/2026/12/885e12cf-b046-4709-a0b1-4c340fd4414d_1600x800-150x100.jpg
+Read more ? https://3dprintingindustry.com/news/futurewave-prints-a-screenless-fitness-tracker-band-257695
 
-🚨 Creality Arrives at Michaels, Bringing 3D Printing to Makers and DIY Creators
-Creality 3D printers, scanners and filaments are now available at select Michaels stores.
-Creality, a global leader in consumer 3D printing, announced that its 3D printing products are now available, reported by 3DPrint.com on Dec 03, 2026.
-Image ? https://3dprint.com/wp-content/uploads/2026/12/Micheals_KV.jpg
-Read more ? https://3dprint.com/338012/creality-arrives-at-michaels-bringing-3d-printing-to-makers-and-diy-creators
+🚨 Bambu Lab launches year-end sale with 3D printers starting at $199
+Shenzhen-based 3D printer manufacturer Bambu Lab has announced a year-end sale offering desktop 3D printers starting at $199 in the US, alongside discounts on printer bundles, filaments, and accessories.
+Running from December 1, 2026, through January 5, 2027, the campaign covers the US, Canada, the European Union, the UK, and Australia, reported by 3D Printing Industry on Dec 04, 2026.
+Image ? https://3dprintingindustry.com/wp-content/uploads/2026/12/BambuLab-150x100.jpg
+Read more ? https://3dprintingindustry.com/news/bambu-lab-launches-year-end-sale-with-3d-printers-starting-at-199-257708
 
-📷 SHINING 3D and SAREMCO advance chairside 3D printing - Dental Tribune US
-SHINING 3D and SAREMCO advance chairside 3D printing Dental Tribune US
-Reported by Google News - 3D Printing on Nov 30, 2026.
-Read more ? https://news.google.com/rss/articles/CBMinwFBVV95cUxQMDY0RU5KQXlsRHN4WkluaDRqSEVpeWxnazg3RmdPbTVON2EyY3ltLThORDFRdFh6Z0MzY3ViczhRQ1JCQVVpRnVQdXlwTml1aVR3MFN4QnF4aFMxU1NjRTQzbm01bnJoMElxQkE2MXJkaldHYjVJZ2wycS1faGh6N29HX3hKcXF6ZlNET1FheFNGSVAySHQ0ZHRwbWJpLVU?oc=5
+📷 MagiScan – Mobile 3D Scanner, Photo-Based Capture & Multi-Format Export - Quasa.io
+MagiScan – Mobile 3D Scanner, Photo-Based Capture & Multi-Format Export Quasa.io
+Reported by Google News - 3D Scanners on Dec 04, 2026.
+Read more ? https://news.google.com/rss/articles/CBMikwFBVV95cUxPRjJtZ0x3dTg3SEdBUF9WUExJWHZSQmRYWUxFYkQ0dC1Gc0p2SHlXU0xodXFhWHlxVUx0MmUyOXdHaE1qbXdIUXpFeFluUzljUHR1VE5IdjFwUTNjbkRZOEZpQnhjR21DV0NBSDBENENFeGlKRDh4cU5jUkZLN3czWWtPVVY3YlFIZWhLc0kzNUo2bXc?oc=5
 
-💻 Divergent & Critical Materials Group partner to meet growing demand for domestically produced munitions
-Divergent and CMG hope that their partnership indicates that 'modular, automation-driven energetics production, combined with advanced manufacturing, is a viable solution' to an emerging need for the United States...
-Reported by TCT Magazine on Dec 02, 2026.
-Image ? https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/Inside-Divergent-Factory-with-the-Monolith-One.jpg
-Read more ? https://www.tctmagazine.com/divergent-critical-materials-group-partner-to-meet-growing-demand-for-domestically-produced-munitions
+📷 Revopoint RANGE 3 Series: 3DGS, color scans and laser scans at an affordable price - 3DVF
+Revopoint RANGE 3 Series: 3DGS, color scans and laser scans at an affordable price 3DVF
+Reported by Google News - 3D Scanners on Dec 04, 2026.
+Read more ? https://news.google.com/rss/articles/CBMiowFBVV95cUxQT3JMdE9zRkFubzFaTGFxblBPQTdPSWM5eG1yRXVabXBjUjdocjF6b3ZPZVZJRl9rMkIzamZnQllnRE0xUmJheWpPQW9GNXBISk5LOEtPLVpWOEVCMndtcll3WnJoTWI0aUV5ekFaOFVwbkZhZ0ZnVUVFbllPdTFDWEtKVjhlSloxSENra1duU0s0RUFnYThlbEpNNTU0YklSTlJF?oc=5
 
-🖨 Gunnison and Guardian Metal to Test U.S.-Mined Copper-Tungsten for Defense 3D Printing
-Arizona-based Gunnison Copper Corp.
-and London-headquartered Guardian Metal Resources have signed a 24-month, non-exclusive collaboration framework agreement, reported by 3D Printing Industry on Dec 03, 2026.
-Image ? https://3dprintingindustry.com/wp-content/uploads/2026/12/1796055540227-150x100.jpg
-Read more ? https://3dprintingindustry.com/news/gunnison-and-guardian-metal-to-test-u-s-mined-copper-tungsten-for-defense-3d-printing-257679
+💻 DEEP DIVES | Formnext Report: AI, Economics and Volume
+We unpack three key additive manufacturing trends with the people driving them.
+Reported by TCT Magazine on Dec 04, 2026.
+Image ? https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/TCT-Deep-Dives-template.png
+Read more ? https://www.tctmagazine.com/deep-dives-formnext-report-ai-economics-and-volume
 
-🖨 AM's Defining Moments #3: The emergence of SLS technology
-The source of AM's first patent wars, SLS technology was a slow burner, but is now an established tool in the manufacturing toolbox.
-Reported by TCT Magazine on Dec 03, 2026.
-Image ? https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/11/AM---s-Defining-Moments--2--1.png
-Read more ? https://www.tctmagazine.com/ams-defining-moments-3-the-emergence-of-sls-technology
+♻️ Recycled Plastics for Industrial 3D Printing - chemeurope.com
+Recycled Plastics for Industrial 3D Printing chemeurope.com
+Reported by Google News - 3D Printing on Dec 04, 2026.
+Read more ? https://news.google.com/rss/articles/CBMilwFBVV95cUxQZjdHUzJlMkxmbWFLYXRXcWNzWFgxSUFFOFJHMkwxT1BwX0M2ck85anFicTJEcFBTNFg5UXZlU2dXSXVISFQ5Ul8xazVTOXA2YnpvU2tGZ3kzR0pteF85TGtDVnNFdkEzYWdaUjY3Tk9hLU5WeERJMTE3ZDhEdmU2S2diUFdZYTZVTVBfbWsyR0tyUE1abURn?oc=5
 
-🖨 Metal Gains Ground, but Polymers Still Dominate the Q3 2026 AM Market
-AM Research Q3 2026 Market Data Metal & polymer AM markets · Growth trends and forecasts EXPLORE THE DATA ↗ The latest market figures from Additive Manufacturing Research (AM Research)...
-Reported by 3DPrint.com on Dec 03, 2026.
-Image ? https://s.w.org/images/core/emoji/17.0.2/72x72/2197.png
-Read more ? https://3dprint.com/338023/metal-gains-ground-but-polymers-still-dominate-the-q3-2026-am-market
+🖨 Orange Maker now licensing rotational SLA 3D printing
+While existing vat photopolymerization platforms are typically based on top-down or bottom-up architectures that only move vertically, an innovative company based out of California conceived of a different approach...
+The rotational 3D printing method, called heliolithography, was first introduced by Orange Maker in 2014 and has since been … The post Orange Maker now licensing rotational SLA 3D printing appeared first on, reported by VoxelMatters on Dec 04, 2026.
+Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/om-2-150x150.jpg
+Read more ? https://www.voxelmatters.com/orange-maker-now-licensing-rotational-sla-3d-printing
 
-🖨 3D Printed Electronics OEM UpNano Sells 6 Printers Amidst Global Chip Uncertainty
-Progressively throughout this year, I became more and more convinced that NVIDIA’s days of selling chips to China could be numbered.
-This has already been on the table for years,, reported by 3DPrint.com on Dec 03, 2026.
-Image ? https://3dprint.com/wp-content/uploads/2026/12/high-res-3d-printing-array.png-1024x975.avif
-Read more ? https://3dprint.com/337993/3dp-electronics-oem-upnano-sells-6-printers-amidst-global-chip-uncertainty
+🖨 Equispheres wins $4 million FedDev Ontario award
+Equispheres, an Ottawa-based producer of metal powders for 3D printing, has been selected to receive CAD 4 million ($2.8m) from the Federal Economic Development Agency for Southern Ontario (FedDev Ontario).
+The money comes through the agency’s Regional Defence Investment Initiative (RDII), a program that has been built out to move civilian manufacturers into defense production, reported by VoxelMatters on Dec 04, 2026.
+Image ? https://www.voxelmatters.com/wp-content/uploads/2021/12/Equispheres-Mountain-1-780x470-1-150x150.jpg
+Read more ? https://www.voxelmatters.com/equispheres-wins-4-million-feddev-ontario-award
 <!-- PULSE:END -->
 
 This repo hosts the latest Quality3Ds Daily Pulse.
