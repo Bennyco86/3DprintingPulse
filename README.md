@@ -2,52 +2,55 @@
 
 ## Latest Pulse
 <!-- PULSE:START -->
-### 3D PRINTING PULSE #332 - 2026-12-05
+### 3D PRINTING PULSE #333 - 2026-12-06
 
-🔥 Futurewave Prints a Screenless Fitness Tracker Band
-Futurewave, a hardware product innovation studio based in Zaventem, Belgium, has unveiled Lattice, a screenless fitness tracker.
-Its band is produced in a single piece by selective laser sintering (SLS) in thermoplastic polyurethane (TPU), reported by 3D Printing Industry on Dec 04, 2026.
-Image ? https://3dprintingindustry.com/wp-content/uploads/2026/12/885e12cf-b046-4709-a0b1-4c340fd4414d_1600x800-150x100.jpg
-Read more ? https://3dprintingindustry.com/news/futurewave-prints-a-screenless-fitness-tracker-band-257695
+💻 FITASY wins ISPO Grand Prix for its custom-fit 3D printed recovery shoe
+FITASY, an Indianapolis-based footwear technology company, has won the Grand Prix in the Fitness & Wellness category of the ISPO Excellence Awards 2026 in Amsterdam for its Stride 2.0 Custom recovery shoe.
+Each pair starts with a smartphone scan of the customer’s feet, from which the company’s AI generates a personalized design that is then … The post FITASY wins ISPO Grand Prix for its custom-fit 3D printed recovery, reported by VoxelMatters on Dec 05, 2026.
+Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/260506_Fitasy-Josh-Liendo-campaign-ironori-studio_0048-150x150.jpg
+Read more ? https://www.voxelmatters.com/fitasy-wins-ispo-grand-prix-for-its-custom-fit-3d-printed-recovery-shoe
 
-🚨 Bambu Lab launches year-end sale with 3D printers starting at $199
-Shenzhen-based 3D printer manufacturer Bambu Lab has announced a year-end sale offering desktop 3D printers starting at $199 in the US, alongside discounts on printer bundles, filaments, and accessories.
-Running from December 1, 2026, through January 5, 2027, the campaign covers the US, Canada, the European Union, the UK, and Australia, reported by 3D Printing Industry on Dec 04, 2026.
-Image ? https://3dprintingindustry.com/wp-content/uploads/2026/12/BambuLab-150x100.jpg
-Read more ? https://3dprintingindustry.com/news/bambu-lab-launches-year-end-sale-with-3d-printers-starting-at-199-257708
+🖨 AM's Defining Moments #5: The RepRap movement & democratisation of 3D printing
+A research project culminating a year before the expiration of the original FDM patents ushered in a revolution within 3D printing.
+Reported by TCT Magazine on Dec 05, 2026.
+Image ? https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/11/AM---s-Defining-Moments--3--1.png
+Read more ? https://www.tctmagazine.com/ams-defining-moments-5-the-reprap-movement-democratisation-of-3d-printing
 
-📷 MagiScan – Mobile 3D Scanner, Photo-Based Capture & Multi-Format Export - Quasa.io
-MagiScan – Mobile 3D Scanner, Photo-Based Capture & Multi-Format Export Quasa.io
-Reported by Google News - 3D Scanners on Dec 04, 2026.
-Read more ? https://news.google.com/rss/articles/CBMikwFBVV95cUxPRjJtZ0x3dTg3SEdBUF9WUExJWHZSQmRYWUxFYkQ0dC1Gc0p2SHlXU0xodXFhWHlxVUx0MmUyOXdHaE1qbXdIUXpFeFluUzljUHR1VE5IdjFwUTNjbkRZOEZpQnhjR21DV0NBSDBENENFeGlKRDh4cU5jUkZLN3czWWtPVVY3YlFIZWhLc0kzNUo2bXc?oc=5
+💻 Nike and Zellerfeld bring back the Oat colorway on the 3D printed AIRMAX 1000.3
+Nike Sportswear is releasing the AIRMAX 1000.3 in an Oat / Arctic Green colorway this December, bringing back the Oat finish from a limited 2025 drop and pairing it with an Arctic Green Air unit.
+The shoe is the third iteration of the AIRMAX 1000, the 3D printed sneaker Nike developed in partnership with Hamburg-based … The post Nike and Zellerfeld bring back the Oat colorway on the 3D printed AIRMAX 1000.3, reported by VoxelMatters on Dec 04, 2026.
+Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/Nike_Airmax_1000_OAT_Stills.KK_floating_stills_01.0143_2-e1796392838734-150x150.jpg
+Read more ? https://www.voxelmatters.com/nike-and-zellerfeld-bring-back-the-oat-colorway-on-the-3d-printed-airmax-1000-3
 
-📷 Revopoint RANGE 3 Series: 3DGS, color scans and laser scans at an affordable price - 3DVF
-Revopoint RANGE 3 Series: 3DGS, color scans and laser scans at an affordable price 3DVF
-Reported by Google News - 3D Scanners on Dec 04, 2026.
-Read more ? https://news.google.com/rss/articles/CBMiowFBVV95cUxQT3JMdE9zRkFubzFaTGFxblBPQTdPSWM5eG1yRXVabXBjUjdocjF6b3ZPZVZJRl9rMkIzamZnQllnRE0xUmJheWpPQW9GNXBISk5LOEtPLVpWOEVCMndtcll3WnJoTWI0aUV5ekFaOFVwbkZhZ0ZnVUVFbllPdTFDWEtKVjhlSloxSENra1duU0s0RUFnYThlbEpNNTU0YklSTlJF?oc=5
+🖨 How Proximity Sensors Enable Automated Build-Plate Calibration
+**All examples are based on real incidents from the workplace, shared with the author by the operators who run the machines** The first time I let a printer level itself, I...
+Reported by 3DPrint.com on Dec 04, 2026.
+Image ? https://3dprint.com/wp-content/uploads/2026/12/2-print-farm-rows-printers.webp
+Read more ? https://3dprint.com/337910/how-proximity-sensors-enable-automated-build-plate-calibration
 
-💻 DEEP DIVES | Formnext Report: AI, Economics and Volume
-We unpack three key additive manufacturing trends with the people driving them.
-Reported by TCT Magazine on Dec 04, 2026.
-Image ? https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/TCT-Deep-Dives-template.png
-Read more ? https://www.tctmagazine.com/deep-dives-formnext-report-ai-economics-and-volume
+🚀 Ursa Major wins Anduril contract to develop mid-sized solid rocket motor
+Ursa Major has won a multimillion-dollar contract from Anduril Industries to develop a mid-sized solid rocket motor (SRM) for future missile systems, making it a second-source SRM supplier for Anduril.
+“Bringing on Ursa Major as a second source supplier of solid rocket motors enables our programs and supply chains to scale production for critical munitions,” … The post Ursa Major wins Anduril contract to develop, reported by VoxelMatters on Dec 05, 2026.
+Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/Anduril-Ursa-Major-150x150.jpg
+Read more ? https://www.voxelmatters.com/ursa-major-wins-anduril-contract-to-develop-mid-sized-solid-rocket-motor
 
-♻️ Recycled Plastics for Industrial 3D Printing - chemeurope.com
-Recycled Plastics for Industrial 3D Printing chemeurope.com
-Reported by Google News - 3D Printing on Dec 04, 2026.
-Read more ? https://news.google.com/rss/articles/CBMilwFBVV95cUxQZjdHUzJlMkxmbWFLYXRXcWNzWFgxSUFFOFJHMkwxT1BwX0M2ck85anFicTJEcFBTNFg5UXZlU2dXSXVISFQ5Ul8xazVTOXA2YnpvU2tGZ3kzR0pteF85TGtDVnNFdkEzYWdaUjY3Tk9hLU5WeERJMTE3ZDhEdmU2S2diUFdZYTZVTVBfbWsyR0tyUE1abURn?oc=5
+🏠 Fraunhofer IFAM Dresden plans SIREN research facility
+The Fraunhofer Institute for Manufacturing Technology and Advanced Materials (IFAM) in Dresden is building a research facility for electric motor production with more than €2 million from the Free State of Saxony and...
+The project, called SIREN and formally titled “Sovereign and versatile infrastructure for next-generation, resource-independent electric drives”, will be funded … The post Fraunhofer IFAM Dresden plans SIREN research, reported by VoxelMatters on Dec 05, 2026.
+Image ? https://www.voxelmatters.com/wp-content/uploads/2023/03/Fraunhofer-150x150.jpeg
+Read more ? https://www.voxelmatters.com/fraunhofer-ifam-dresden-plans-siren-research-facility
 
-🖨 Orange Maker now licensing rotational SLA 3D printing
-While existing vat photopolymerization platforms are typically based on top-down or bottom-up architectures that only move vertically, an innovative company based out of California conceived of a different approach...
-The rotational 3D printing method, called heliolithography, was first introduced by Orange Maker in 2014 and has since been … The post Orange Maker now licensing rotational SLA 3D printing appeared first on, reported by VoxelMatters on Dec 04, 2026.
-Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/om-2-150x150.jpg
-Read more ? https://www.voxelmatters.com/orange-maker-now-licensing-rotational-sla-3d-printing
+🦺 MIT builds LUCID, an implantable ultrasound device for brain drug delivery
+A team at the Massachusetts Institute of Technology (MIT) has developed LUCID (Long-term Ultrasound-enhanced Convective Injection Device), a brain implant that releases medication from a reservoir while an ultrasound...
+The target is glioblastoma, a tumor that frequently regrows after resection, reported by VoxelMatters on Dec 04, 2026.
+Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/MIT-Brain-Ultrasound-implant-01-150x150.jpg
+Read more ? https://www.voxelmatters.com/mit-builds-lucid-an-implantable-ultrasound-device-for-brain-drug-delivery
 
-🖨 Equispheres wins $4 million FedDev Ontario award
-Equispheres, an Ottawa-based producer of metal powders for 3D printing, has been selected to receive CAD 4 million ($2.8m) from the Federal Economic Development Agency for Southern Ontario (FedDev Ontario).
-The money comes through the agency’s Regional Defence Investment Initiative (RDII), a program that has been built out to move civilian manufacturers into defense production, reported by VoxelMatters on Dec 04, 2026.
-Image ? https://www.voxelmatters.com/wp-content/uploads/2021/12/Equispheres-Mountain-1-780x470-1-150x150.jpg
-Read more ? https://www.voxelmatters.com/equispheres-wins-4-million-feddev-ontario-award
+🦺 3D medicine printer arrives at a Rotterdam hospital
+Dutch research institute TNO and the Erasmus MC medical center have built a 3D printer that produces tablets with a dose, shape and release profile matched to an individual patient.
+The machine has been installed at Maasstad Ziekenhuis in Rotterdam, where it will be used for research and for treating the first patients, reported by VoxelMatters on Dec 04, 2026.
+Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/IMG_1033-150x150.jpeg
+Read more ? https://www.voxelmatters.com/3d-medicine-printer-arrives-at-a-rotterdam-hospital
 <!-- PULSE:END -->
 
 This repo hosts the latest Quality3Ds Daily Pulse.
