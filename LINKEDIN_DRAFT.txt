@@ -1,53 +1,50 @@
-﻿# 3D PRINTING PULSE #333 - 2026-12-06
+﻿# 3D PRINTING PULSE #334 - 2026-12-07
 
-💻 FITASY wins ISPO Grand Prix for its custom-fit 3D printed recovery shoe
-FITASY, an Indianapolis-based footwear technology company, has won the Grand Prix in the Fitness &amp; Wellness category of the ISPO Excellence Awards 2026 in Amsterdam for its Stride 2.0 Custom recovery shoe.
-Each pair starts with a smartphone scan of the customer’s feet, from which the company’s AI generates a personalized design that is then … The post FITASY wins ISPO Grand Prix for its custom-fit 3D printed recovery, reported by VoxelMatters on Dec 05, 2026.
-🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/260506_Fitasy-Josh-Liendo-campaign-ironori-studio_0048-150x150.jpg
-🔗 Read more: https://www.voxelmatters.com/fitasy-wins-ispo-grand-prix-for-its-custom-fit-3d-printed-recovery-shoe
+🔥 Stop Motion and Modern 3D Printing
+Modern CGI and green screens have led most movie studios to abandon traditional filmmaking methods.
+However, certain mediums persist during the takeover of 3D animation, with some modern touches, reported by Hackaday 3D Printing on Dec 06, 2026.
+🖼️ Image: https://hackaday.com/wp-content/uploads/2026/12/Inside-LAIKA-Studios-3D-Printing-Factory-4-16-screenshot.png
+🔗 Read more: https://hackaday.com/2026/12/06/stop-motion-and-modern-3d-printing
 
-🖨 AM's Defining Moments #5: The RepRap movement &amp; democratisation of 3D printing
-A research project culminating a year before the expiration of the original FDM patents ushered in a revolution within 3D printing.
-Reported by TCT Magazine on Dec 05, 2026.
-🖼️ Image: https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/11/AM---s-Defining-Moments--3--1.png
-🔗 Read more: https://www.tctmagazine.com/ams-defining-moments-5-the-reprap-movement-democratisation-of-3d-printing
+📷 A Portable 3D Scanner that Measures Melting Ice
+Imagine standing on icy ground in one of Norway’s most beautiful regions.
+You’re tasked with mapping hard-to-reach areas to support climate change research, reported by 3D Natives on Dec 06, 2026.
+🖼️ Image: https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/Artec_cover-cover-version.jpg
+🔗 Read more: https://www.3dnatives.com/en/artec-jet-norway-07122026
 
-💻 Nike and Zellerfeld bring back the Oat colorway on the 3D printed AIRMAX 1000.3
-Nike Sportswear is releasing the AIRMAX 1000.3 in an Oat / Arctic Green colorway this December, bringing back the Oat finish from a limited 2025 drop and pairing it with an Arctic Green Air unit.
-The shoe is the third iteration of the AIRMAX 1000, the 3D printed sneaker Nike developed in partnership with Hamburg-based … The post Nike and Zellerfeld bring back the Oat colorway on the 3D printed AIRMAX 1000.3, reported by VoxelMatters on Dec 04, 2026.
-🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/Nike_Airmax_1000_OAT_Stills.KK_floating_stills_01.0143_2-e1796392838734-150x150.jpg
-🔗 Read more: https://www.voxelmatters.com/nike-and-zellerfeld-bring-back-the-oat-colorway-on-the-3d-printed-airmax-1000-3
+💻 RIT Dubai wins Guinness World Record for tallest 3D printed minaret
+Rochester Institute of Technology (RIT) Dubai has secured a Guinness World Record for the tallest 3D printed minaret, which tops out at 15.48 meters at the campus’s Tolerance Center.
+DXB Group, Dubai Silicon Oasis and the Dubai Integrated Economic Zones Authority worked on the project, with philanthropist Fatima Ibrahim Ahmad Sulaiman also named as an … The post RIT Dubai wins Guinness World, reported by VoxelMatters on Dec 06, 2026.
+🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/RIT-Dubai-150x150.jpg
+🔗 Read more: https://www.voxelmatters.com/rit-dubai-wins-guinness-world-record-for-tallest-3d-printed-minaret
 
-🖨 How Proximity Sensors Enable Automated Build-Plate Calibration
-All examples are based on real incidents from the workplace, shared with the author by the operators who run the machines The first time I let a printer level itself, I...
-Reported by 3DPrint.com on Dec 04, 2026.
-🖼️ Image: https://3dprint.com/wp-content/uploads/2026/12/2-print-farm-rows-printers.webp
-🔗 Read more: https://3dprint.com/337910/how-proximity-sensors-enable-automated-build-plate-calibration
+🖨 AM's Defining Moments #6: FDM patent expires, desktop frenzy follows
+MakerBot is born.
+Reported by TCT Magazine on Dec 06, 2026.
+🖼️ Image: https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/11/AM---s-Defining-Moments--9-.png
+🔗 Read more: https://www.tctmagazine.com/ams-defining-moments-6-fdm-patent-expires-desktop-frenzy-follows
 
-🚀 Ursa Major wins Anduril contract to develop mid-sized solid rocket motor
-Ursa Major has won a multimillion-dollar contract from Anduril Industries to develop a mid-sized solid rocket motor (SRM) for future missile systems, making it a second-source SRM supplier for Anduril.
-“Bringing on Ursa Major as a second source supplier of solid rocket motors enables our programs and supply chains to scale production for critical munitions,” … The post Ursa Major wins Anduril contract to develop, reported by VoxelMatters on Dec 05, 2026.
-🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/Anduril-Ursa-Major-150x150.jpg
-🔗 Read more: https://www.voxelmatters.com/ursa-major-wins-anduril-contract-to-develop-mid-sized-solid-rocket-motor
+🚀 ATLIX names AddUp CEO Nick Estock to run U.S. subsidiary
+ATLIX, the metal additive manufacturing company that was set up as a standalone company from the TRUMPF Group last year has hired Nick Estock as senior vice president and general manager of ATLIX Inc., its U.S.
+Estock will take responsibility for the subsidiary’s profit and loss and for its U.S, reported by VoxelMatters on Dec 06, 2026.
+🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/09/ATLIX-HQ-150x150.jpg
+🔗 Read more: https://www.voxelmatters.com/atlix-names-addup-ceo-nick-estock-to-run-u-s-subsidiary
 
-🏠 Fraunhofer IFAM Dresden plans SIREN research facility
-The Fraunhofer Institute for Manufacturing Technology and Advanced Materials (IFAM) in Dresden is building a research facility for electric motor production with more than €2 million from the Free State of Saxony and...
-The project, called SIREN and formally titled “Sovereign and versatile infrastructure for next-generation, resource-independent electric drives”, will be funded … The post Fraunhofer IFAM Dresden plans SIREN research, reported by VoxelMatters on Dec 05, 2026.
-🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2023/03/Fraunhofer-150x150.jpeg
-🔗 Read more: https://www.voxelmatters.com/fraunhofer-ifam-dresden-plans-siren-research-facility
+🖨 I made my 3D prints stronger by using less filament - MakeUseOf
+I made my 3D prints stronger by using less filament MakeUseOf
+Reported by Google News - 3D Printing on Dec 06, 2026.
+🔗 Read more: https://news.google.com/rss/articles/CBMiekFVX3lxTFBQSDJMWDE5eDUtNjZWYkRBT0VaRzQwZk9Ud2QzSVdFa2JJSWtpVEtNbmJZS01YN3ZKZnZWbjRwNTZWcTN3NXlNa25qcTBMb3h3UzUyQ0FGMFFfZXpBbUV0cDIxOGNFWnNscEhFZTVRMElmMWM0bHo5eHVR?oc=5
 
-🦺 MIT builds LUCID, an implantable ultrasound device for brain drug delivery
-A team at the Massachusetts Institute of Technology (MIT) has developed LUCID (Long-term Ultrasound-enhanced Convective Injection Device), a brain implant that releases medication from a reservoir while an ultrasound...
-The target is glioblastoma, a tumor that frequently regrows after resection, reported by VoxelMatters on Dec 04, 2026.
-🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/MIT-Brain-Ultrasound-implant-01-150x150.jpg
-🔗 Read more: https://www.voxelmatters.com/mit-builds-lucid-an-implantable-ultrasound-device-for-brain-drug-delivery
+🖨 Co Print’s Quadro 3D Printer Runs All Four Toolheads at Once - Yanko Design
+Co Print’s Quadro 3D Printer Runs All Four Toolheads at Once Yanko Design
+Reported by Google News - 3D Printing on Dec 06, 2026.
+🔗 Read more: https://news.google.com/rss/articles/CBMioAFBVV95cUxOMU5EekFZR0JSem9tN0M2Z1AyZVRDel9JdU5MRFYtc09jRGxJZHBqRDdKWXBVX1Q3OTlFSldJcFpRU3lMM1NJdnR5RWF0REphbEpLQVRUWE9yUlVheWFSTWVYMnNjT1V2WXZ2empjNTFBMnkxejQyUUZqRGdJM3kxSGhvOVBmWlJZV1Nmd0RHUXB4Q3U2TV9XRDJMRDVjeGVX0gGmAUFVX3lxTE1hSDEzOHFmblVwN05uaTVRWDB2b1dfNHkyZlhoMVhRS0NnQUtaRFlRRENxOWEydUJiaDdpQy1ZLUlHYWNkVzJGcjFWakw1Rlh0OV9VUVpaeTlnZG8yNmIxckVmQk5DNzh1anl1RFZyR0RIM1FOTnV6Q3VXczJvQ0hNOS0zOXc4dFdjVE1NTUtzdnZReGJLODNXVWpEczFuSU5QR2V4bGc?oc=5
 
-🦺 3D medicine printer arrives at a Rotterdam hospital
-Dutch research institute TNO and the Erasmus MC medical center have built a 3D printer that produces tablets with a dose, shape and release profile matched to an individual patient.
-The machine has been installed at Maasstad Ziekenhuis in Rotterdam, where it will be used for research and for treating the first patients, reported by VoxelMatters on Dec 04, 2026.
-🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/IMG_1033-150x150.jpeg
-🔗 Read more: https://www.voxelmatters.com/3d-medicine-printer-arrives-at-a-rotterdam-hospital
+🖨 Bambu Lab’s Christmas bundle deals slash up to $100 off 3D printers for beginners and pros - Creative Bloq
+Bambu Lab’s Christmas bundle deals slash up to $100 off 3D printers for beginners and pros Creative Bloq
+Reported by Google News - 3D Printing on Dec 05, 2026.
+🔗 Read more: https://news.google.com/rss/articles/CBMixAFBVV95cUxNcEMzbk9FVWY3X2VtOUcyWDh3UjQwRHFIMmpYTzk3ZUZhT0xuSkFKWHlDaUlzbU9UeGdkY1VWcUdBRk5HUE9pbTluOVZsSE16SUpZZGhFMWctcEs2VGJMOUxBaUs3Q3VZVER6YWFLMFhoY2ZUaDhxX3N2bUthcEZOcDMtRU94QW9XdTNzSEV2ZkxPeGxzMEt3VUx2QnRJMkt2R0ZsT1JXLVRCNFVOa3JBclE5TjR6R0NNb21MS1ozd3BWdm5t?oc=5
 
 ---
 *Originally published at: https://www.quality3ds.com/*
-Today's standout topic: "FITASY wins ISPO Grand Prix for its custom-fit 3D printed recovery shoe" because it highlights where practical 3D printing innovation is moving next. Story: https://www.voxelmatters.com/fitasy-wins-ispo-grand-prix-for-its-custom-fit-3d-printed-recovery-shoe | Explore more: https://www.quality3ds.com/
+Big conversation driver today: "Bambu Lab’s Christmas bundle deals slash up to $100 off 3D printers for beginners and pros - Creative Bloq" because it highlights where practical 3D printing innovation is moving next. Source: https://news.google.com/rss/articles/CBMixAFBVV95cUxNcEMzbk9FVWY3X2VtOUcyWDh3UjQwRHFIMmpYTzk3ZUZhT0xuSkFKWHlDaUlzbU9UeGdkY1VWcUdBRk5HUE9pbTluOVZsSE16SUpZZGhFMWctcEs2VGJMOUxBaUs3Q3VZVER6YWFLMFhoY2ZUaDhxX3N2bUthcEZOcDMtRU94QW9XdTNzSEV2ZkxPeGxzMEt3VUx2QnRJMkt2R0ZsT1JXLVRCNFVOa3JBclE5TjR6R0NNb21MS1ozd3BWdm5t?oc=5 | Complete rundown: https://www.quality3ds.com/
