@@ -1,50 +1,52 @@
-﻿# 3D PRINTING PULSE #334 - 2026-12-07
+﻿# 3D PRINTING PULSE #335 - 2026-12-08
 
-🔥 Stop Motion and Modern 3D Printing
-Modern CGI and green screens have led most movie studios to abandon traditional filmmaking methods.
-However, certain mediums persist during the takeover of 3D animation, with some modern touches, reported by Hackaday 3D Printing on Dec 06, 2026.
-🖼️ Image: https://hackaday.com/wp-content/uploads/2026/12/Inside-LAIKA-Studios-3D-Printing-Factory-4-16-screenshot.png
-🔗 Read more: https://hackaday.com/2026/12/06/stop-motion-and-modern-3d-printing
+🔥 NTU Develops Non-Toxic Photoinitiators as TPO and BAPO Bans Spread
+Researchers at Nanyang Technological University, Singapore (NTU Singapore) have developed a new class of light-activated compounds called aryl diazirine photoinitiators.
+They could replace initiators that some regions are banning over health concerns, reported by 3D Printing Industry on Dec 07, 2026.
+🖼️ Image: https://3dprintingindustry.com/wp-content/uploads/2026/12/ad-photoinitiator-02-web-150x100.jpg
+🔗 Read more: https://3dprintingindustry.com/news/ntu-develops-non-toxic-photoinitiators-as-tpo-and-bapo-bans-spread-257752
 
-📷 A Portable 3D Scanner that Measures Melting Ice
-Imagine standing on icy ground in one of Norway’s most beautiful regions.
-You’re tasked with mapping hard-to-reach areas to support climate change research, reported by 3D Natives on Dec 06, 2026.
-🖼️ Image: https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/Artec_cover-cover-version.jpg
-🔗 Read more: https://www.3dnatives.com/en/artec-jet-norway-07122026
+📷 One 3D Scanner to Rule them All: Bambu, Creality, Revopoint, 3DMAKERPRO, Elegoo and Shining
+Frankly, 3D scanning is horrible.
+It’s far too difficult, far too time-consuming, and requires too much mesh cleanup afterward, reported by 3DPrint.com on Dec 07, 2026.
+🖼️ Image: https://3dprint.com/wp-content/uploads/2026/12/pika-1024x483.png
+🔗 Read more: https://3dprint.com/338075/one-3d-scanner-to-rule-them-all-bambu-creality-revopoint-3dmakerpro-elegoo-and-shining
 
-💻 RIT Dubai wins Guinness World Record for tallest 3D printed minaret
-Rochester Institute of Technology (RIT) Dubai has secured a Guinness World Record for the tallest 3D printed minaret, which tops out at 15.48 meters at the campus’s Tolerance Center.
-DXB Group, Dubai Silicon Oasis and the Dubai Integrated Economic Zones Authority worked on the project, with philanthropist Fatima Ibrahim Ahmad Sulaiman also named as an … The post RIT Dubai wins Guinness World, reported by VoxelMatters on Dec 06, 2026.
-🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/RIT-Dubai-150x150.jpg
-🔗 Read more: https://www.voxelmatters.com/rit-dubai-wins-guinness-world-record-for-tallest-3d-printed-minaret
+📷 Creality Pika Review: Solid 3D Scanning For Smaller Projects - BGR
+Creality Pika Review: Solid 3D Scanning For Smaller Projects BGR
+Reported by Google News - 3D Scanners on Dec 07, 2026.
+🔗 Read more: https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWWEw1UVN3VDE1V1luU1E0bzBER2xwR0FJSzZFdjY0T3pDNVEyWGJQTlNIbEtOek5tRGpxTG12QW1rS3dGR3Z4WGY4bmoxRlNHTktPTzAwekpoUFcwTGc?oc=5
 
-🖨 AM's Defining Moments #6: FDM patent expires, desktop frenzy follows
-MakerBot is born.
-Reported by TCT Magazine on Dec 06, 2026.
-🖼️ Image: https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/11/AM---s-Defining-Moments--9-.png
-🔗 Read more: https://www.tctmagazine.com/ams-defining-moments-6-fdm-patent-expires-desktop-frenzy-follows
+💻 NCDMM secures $7.5 million Army task order
+The National Center for Defense Manufacturing and Machining (NCDMM) has received a Phase I task order worth $7.5 million, including a base period and an option, to develop secure, distributed additive manufacturing...
+NCDMM will be the prime contractor, with Michigan-based Automation Alley as its partner, reported by VoxelMatters on Dec 07, 2026.
+🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/NCDMM-Automation-Alley-150x150.jpg
+🔗 Read more: https://www.voxelmatters.com/ncdmm-secures-7-5-million-army-task-order
 
-🚀 ATLIX names AddUp CEO Nick Estock to run U.S. subsidiary
-ATLIX, the metal additive manufacturing company that was set up as a standalone company from the TRUMPF Group last year has hired Nick Estock as senior vice president and general manager of ATLIX Inc., its U.S.
-Estock will take responsibility for the subsidiary’s profit and loss and for its U.S, reported by VoxelMatters on Dec 06, 2026.
-🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/09/ATLIX-HQ-150x150.jpg
-🔗 Read more: https://www.voxelmatters.com/atlix-names-addup-ceo-nick-estock-to-run-u-s-subsidiary
+🖨 FOMAS Group orders new VIGA plant from INTECO to expand MIMETE powder output
+FOMAS Group has awarded INTECO a contract to supply a new vacuum inert gas atomization plant for MIMETE, the Italian group’s metal powder production facility.
+The new plant will expand MIMETE’s metal powder production capacity and is scheduled to become operational in the second half of 2027, reported by VoxelMatters on Dec 07, 2026.
+🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/viga-fomas-group.png-150x150.webp
+🔗 Read more: https://www.voxelmatters.com/fomas-group-orders-new-viga-plant-from-inteco-to-expand-mimete-powder-output
 
-🖨 I made my 3D prints stronger by using less filament - MakeUseOf
-I made my 3D prints stronger by using less filament MakeUseOf
-Reported by Google News - 3D Printing on Dec 06, 2026.
-🔗 Read more: https://news.google.com/rss/articles/CBMiekFVX3lxTFBQSDJMWDE5eDUtNjZWYkRBT0VaRzQwZk9Ud2QzSVdFa2JJSWtpVEtNbmJZS01YN3ZKZnZWbjRwNTZWcTN3NXlNa25qcTBMb3h3UzUyQ0FGMFFfZXpBbUV0cDIxOGNFWnNscEhFZTVRMElmMWM0bHo5eHVR?oc=5
+🖨 SnowX’s Desktop Metal 3D Printer Hits Kickstarter in 24 Hours
+There’s a particular frustration familiar to anyone who’s ever designed a metal part on screen and then tried to get it made.
+Even as desktop 3D printing has matured for plastics and resins, producing real metal parts has mostly remained the domain of expensive industrial equipment or outsourced job shops with long lead times, reported by 3D Printing Industry on Dec 07, 2026.
+🖼️ Image: https://3dprintingindustry.com/wp-content/uploads/2026/12/snowx3-150x100.jpg
+🔗 Read more: https://3dprintingindustry.com/news/snowxs-desktop-metal-3d-printer-hits-kickstarter-in-24-hours-257767
 
-🖨 Co Print’s Quadro 3D Printer Runs All Four Toolheads at Once - Yanko Design
-Co Print’s Quadro 3D Printer Runs All Four Toolheads at Once Yanko Design
-Reported by Google News - 3D Printing on Dec 06, 2026.
-🔗 Read more: https://news.google.com/rss/articles/CBMioAFBVV95cUxOMU5EekFZR0JSem9tN0M2Z1AyZVRDel9JdU5MRFYtc09jRGxJZHBqRDdKWXBVX1Q3OTlFSldJcFpRU3lMM1NJdnR5RWF0REphbEpLQVRUWE9yUlVheWFSTWVYMnNjT1V2WXZ2empjNTFBMnkxejQyUUZqRGdJM3kxSGhvOVBmWlJZV1Nmd0RHUXB4Q3U2TV9XRDJMRDVjeGVX0gGmAUFVX3lxTE1hSDEzOHFmblVwN05uaTVRWDB2b1dfNHkyZlhoMVhRS0NnQUtaRFlRRENxOWEydUJiaDdpQy1ZLUlHYWNkVzJGcjFWakw1Rlh0OV9VUVpaeTlnZG8yNmIxckVmQk5DNzh1anl1RFZyR0RIM1FOTnV6Q3VXczJvQ0hNOS0zOXc4dFdjVE1NTUtzdnZReGJLODNXVWpEczFuSU5QR2V4bGc?oc=5
+🖨 NCDMM Leads $7.5M Army Initiative to Stream Encrypted Part Files to Distributed 3D Printers
+The National Center for Defense Manufacturing and Machining (NCDMM) has received a Phase I task order worth $7.5M, covering a base period and an option.
+The project will show how build instructions protected as intellectual property (IP) can be sent securely to additive manufacturing (AM) equipment at different sites, so that defense components can be…, reported by 3D Printing Industry on Dec 07, 2026.
+🖼️ Image: https://3dprintingindustry.com/wp-content/uploads/2026/12/images-24-150x100.jpeg
+🔗 Read more: https://3dprintingindustry.com/news/ncdmm-leads-7-5m-army-initiative-to-stream-encrypted-part-files-to-distributed-3d-printers-257760
 
-🖨 Bambu Lab’s Christmas bundle deals slash up to $100 off 3D printers for beginners and pros - Creative Bloq
-Bambu Lab’s Christmas bundle deals slash up to $100 off 3D printers for beginners and pros Creative Bloq
-Reported by Google News - 3D Printing on Dec 05, 2026.
-🔗 Read more: https://news.google.com/rss/articles/CBMixAFBVV95cUxNcEMzbk9FVWY3X2VtOUcyWDh3UjQwRHFIMmpYTzk3ZUZhT0xuSkFKWHlDaUlzbU9UeGdkY1VWcUdBRk5HUE9pbTluOVZsSE16SUpZZGhFMWctcEs2VGJMOUxBaUs3Q3VZVER6YWFLMFhoY2ZUaDhxX3N2bUthcEZOcDMtRU94QW9XdTNzSEV2ZkxPeGxzMEt3VUx2QnRJMkt2R0ZsT1JXLVRCNFVOa3JBclE5TjR6R0NNb21MS1ozd3BWdm5t?oc=5
+🖨 U.S. Army Lab Partners with Trusted Metal on Metal 3D Printer Standards
+Army Combat Capabilities Development Command Army Research Laboratory (DEVCOM ARL) has signed several partnership agreements with companies in additive manufacturing (AM), sensing, and energy.
+Three of them cover joint development, product evaluation, and commercial licensing: a Cooperative Research and Development Agreement (CRADA) with Trusted Metal LLC on metal laser powder bed fusion (LPBF)…, reported by 3D Printing Industry on Dec 07, 2026.
+🖼️ Image: https://3dprintingindustry.com/wp-content/uploads/2026/12/images-23-150x100.jpeg
+🔗 Read more: https://3dprintingindustry.com/news/u-s-army-lab-partners-with-trusted-metal-on-metal-3d-printer-standards-257718
 
 ---
 *Originally published at: https://www.quality3ds.com/*
-Big conversation driver today: "Bambu Lab’s Christmas bundle deals slash up to $100 off 3D printers for beginners and pros - Creative Bloq" because it highlights where practical 3D printing innovation is moving next. Source: https://news.google.com/rss/articles/CBMixAFBVV95cUxNcEMzbk9FVWY3X2VtOUcyWDh3UjQwRHFIMmpYTzk3ZUZhT0xuSkFKWHlDaUlzbU9UeGdkY1VWcUdBRk5HUE9pbTluOVZsSE16SUpZZGhFMWctcEs2VGJMOUxBaUs3Q3VZVER6YWFLMFhoY2ZUaDhxX3N2bUthcEZOcDMtRU94QW9XdTNzSEV2ZkxPeGxzMEt3VUx2QnRJMkt2R0ZsT1JXLVRCNFVOa3JBclE5TjR6R0NNb21MS1ozd3BWdm5t?oc=5 | Complete rundown: https://www.quality3ds.com/
+Today's pulse highlight is "NTU Develops Non-Toxic Photoinitiators as TPO and BAPO Bans Spread" because it is exactly the kind of viral, debate-driving update that pulls strong community attention. Story link: https://3dprintingindustry.com/news/ntu-develops-non-toxic-photoinitiators-as-tpo-and-bapo-bans-spread-257752 | Full pulse: https://www.quality3ds.com/
