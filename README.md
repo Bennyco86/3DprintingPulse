@@ -2,54 +2,54 @@
 
 ## Latest Pulse
 <!-- PULSE:START -->
-### 3D PRINTING PULSE #336 - 2026-12-09
+### 3D PRINTING PULSE #337 - 2026-12-10
 
-💻 nurb Releases Free iPhone and iPad App for Designing 3D Printable Parts Through AI Chat
-nurb has released version 1.2.0 of its free iPhone and iPad app, which lets users request 3D printable parts from an AI agent by typing, dictating or sending a photo, then view the result in 3D.
-The app works as a companion to the nurb desktop application, reported by 3D Printing Industry on Dec 08, 2026.
-Image ? https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-07-a-las-4.26.55-p.m.jpg
-Read more ? https://3dprintingindustry.com/news/nurb-releases-free-iphone-and-ipad-app-for-designing-3d-printable-parts-through-ai-chat-257777
+🔥 Markforged Sweden, formerly Digital Metal, declares bankrupt
+Helsingborg District Court declared Markforged Sweden AB bankrupt on November 24, 2026.
+The company, based at Verkstadsgatan 12 in Höganäs, Sweden, is the former Digital Metal, the metal binder jetting business that Markforged acquired from Höganäs AB in 2022 and that Nano Dimension took over when it, reported by VoxelMatters on Dec 09, 2026.
+Image ? https://www.voxelmatters.com/wp-content/uploads/2022/05/Digital_Metal_DMP-PRO_metal_binder_jet_MBJ_3D_printer-2022-05-18-at-00.05.03-150x150.jpg
+Read more ? https://www.voxelmatters.com/markforged-sweden-formerly-digital-metal-declares-bankrupt
 
-♻️ Siraya Tech Enters Pellet 3D Printing With Low-Warp ABS and ASA - All3DP
-Siraya Tech Enters Pellet 3D Printing With Low-Warp ABS and ASA All3DP
-Reported by Google News - 3D Printing on Dec 08, 2026.
-Read more ? https://news.google.com/rss/articles/CBMijgFBVV95cUxNenBIWHkwNGJwTVEyOVFfZ3Q3UmlZRVN1elZleXFZZzh1aE1DSVNwZ0ZPRVpWTGRZSVFlbWtPZFVWamxaNHlmd0JyYW9QMnB5dTFkMXRTOGpqbHR6ZGg4RDFOZ25SYVVNUjZCWllZTE5peXQ3ZnI0ZlJtTXNsTTM0OUxBM3RRMXY2Njkyekln?oc=5
+📷 The Best 3D Scanners of 2026? The 2026 3DPI Awards Shortlist - 3D Printing Industry
+The Best 3D Scanners of 2026?
+The 2026 3DPI Awards Shortlist 3D Printing Industry, reported by Google News - 3D Printing on Dec 09, 2026.
+Read more ? https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGFfcmJxVmNNWGdlTVlwTE5JNTlhaXZ1NHJKVFdmYWtHV3o3RV9zakhpYWI1RldXdHB2LUp5RjdiWGdJVGNZYXg2VzczUVRpaUNlaFBEV2xvUXNFNlM1WFViUFE3Skd1OWFMd2FVa2U2NWt0QnJmUFh6TV8xOTB1cUNtYVpqY05DN0M5RG9zeEhuOTZCb3hkb1BIdXVkLU9QRWNvaGh3?oc=5
 
-🖨 At Formnext, HBD showcases industrial-scale metal AM applications as it scales up in EMEA
-HBD, one of the world’s leading metal AM hardware OEMs, used its booth at Formnext 2026 in Frankfurt to show that its laser powder bed fusion systems already produce end-use parts at industrial volumes.
-The parts on show ranged from titanium smartphone hinges counted in the hundreds of thousands to aluminum structural frames for luxury … The post At Formnext, HBD showcases industrial-scale metal AM applications as, reported by VoxelMatters on Dec 08, 2026.
-Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/HBD-Digital-Manufacturing-Expo-Stand-150x150.jpg
-Read more ? https://www.voxelmatters.com/at-formnext-hbd-showcases-industrial-scale-metal-am-applications-as-it-scales-up-in-emea
+💻 VoxelMatters Energy AM Focus 2026 eBook
+Our 2026 Energy AM eBook is a prescient publication that reflects the growing importance of advanced manufacturing processes like AM in the power generation and energy sectors.
+This growth makes perfect sense: as the global energy sector seeks to increase efficiency and strengthen supply chains, AM processes offer answers that few other production approaches can … The post VoxelMatters...
+Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/Energy-AM-2026-eBook-Feature-Image-150x150.png
+Read more ? https://www.voxelmatters.com/voxelmatters-energy-am-focus-2026-ebook
 
-💻 Tripo AI introduces its H3.5 foundation model for print-ready 3D generation
-Tripo AI has introduced H3.5, the newest 3D native foundation model in its H series, which converts a single reference image into a 3D asset prepared for 3D printing and high-poly game production.
-Keeping proportions, structures and fine features while also generating the parts of an object the reference does not show, H3.5 was first … The post Tripo AI introduces its H3.5 foundation model for print-ready 3D, reported by VoxelMatters on Dec 08, 2026.
-Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/Tripo-AI-H3.5-release-03-150x150.jpg
-Read more ? https://www.voxelmatters.com/tripo-ai-introduces-its-h3-5-foundation-model-for-print-ready-3d-generation
+🖨 Johns Hopkins develops 3D printing method for 27-micron walls
+Researchers at Johns Hopkins University have developed a material extrusion 3D printing process capable of producing walls as thin as 27 micrometers while reducing surface imperfections, such as roughness and...
+Announced by the university on November 23, the method, known as line-extrusion 3D printing (LE3DP), combines a specially designed nozzle […], reported by 3D Printing Industry on Dec 10, 2026.
+Image ? https://3dprintingindustry.com/app/uploads/2026/12/Line-Extrusion-Nozzle-Types-980x654-1.jpg
+Read more ? https://3dprintingindustry.com/news/johns-hopkins-develops-3d-printing-method-for-27-micron-walls-290187
 
-🚀 Airbus Développement backs Verne AM’s laser-sintered Luneburg lenses
-Airbus Développement has backed Verne Advanced Manufacturing, a startup in Plaisir, near Paris, that uses selective laser sintering of high-performance polymers to produce RF lenses for radar, satellite...
-Verne AM said the backing would help it mature its technologies, expand its industrial capacity and supply lightweight, field-ready components to aerospace, … The post Airbus Développement backs Verne AM’s, reported by VoxelMatters on Dec 08, 2026.
-Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/Airbus-Verne-AM-01-150x150.jpg
-Read more ? https://www.voxelmatters.com/airbus-developpement-backs-verne-ams-laser-sintered-luneburg-lenses
+🖨 Hi3D AI V3.0 Flash Generates 3D Models in 18 Seconds for Under a Cent
+If you’ve spent any time around desktop 3D printing, you know the bottleneck has shifted.
+The printer is no longer the slow part, reported by 3D Printing Industry on Dec 09, 2026.
+Image ? https://3dprintingindustry.com/app/uploads/2026/12/20261205-002556.jpg
+Read more ? https://3dprintingindustry.com/news/hi3d-ai-v3-0-flash-generates-3d-models-in-18-seconds-for-under-a-cent-290157
 
-🚀 Marforged FX10 now supports copper 3D printing
-Markforged, which continues to be a wholly owned subsidiary of Nano Dimension after a planned acquisition by Stratasys fell through last month, has introduced copper 3D printing for the Markforged FX10 industrial 3D...
-The Markforged FX10 was launched in November 2023 as a modular printing platform for continuous fiber–reinforced composites with a higher level … The post Marforged FX10 now supports copper 3D printing appeared first, reported by VoxelMatters on Dec 08, 2026.
-Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/markforged-copper-1-150x150.jpeg
-Read more ? https://www.voxelmatters.com/marforged-fx10-now-supports-copper-3d-printing
+🖨 Tasmania Mines, CSIRO and AMCRC collaborate on $1.5m tungsten powder project
+Tasmania Mines, Australia’s national science agency CSIRO and the Additive Manufacturing Cooperative Research Centre (AMCRC) have together started a two-year, A$1.5 million ($983,000) research project to establish a...
+The partners want to cut Australian manufacturers’ dependence on overseas suppliers for a material used in advanced manufacturing, energy and defense, reported by VoxelMatters on Dec 09, 2026.
+Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/AMCRC-01-150x150.jpg
+Read more ? https://www.voxelmatters.com/tasmania-mines-csiro-and-amcrc-collaborate-on-1-5m-tungsten-powder-project
 
-🏠 AIRBUS Développement supporting Verne Advanced Manufacturing's development of proprietary SLS 3D printing technology
-Verne AM’s technology suite combines proprietary in-house software with an SLS 3D printing technology designed for high-performance materials.
-Reported by TCT Magazine on Dec 08, 2026.
-Image ? https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/verne_am_luneburg_printing_sls.jpg
-Read more ? https://www.tctmagazine.com/airbus-developpement-supporting-verne-advanced-manufacturings-development-of-proprietary-sls-3d-printing-technology
+🖨 ADDMAN to bring online 21 additional EOS metal additive manufacturing systems in 2027
+The order comprises 20 EOS M 400-4 systems and a single large-format AMCM M 4K system.
+Reported by TCT Magazine on Dec 09, 2026.
+Image ? https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/System_EOS_M400-4_new_weiss_rechts_Grenzebach_noBG.1989b9a8--1-.png
+Read more ? https://www.tctmagazine.com/addman-to-bring-online-21-additional-eos-metal-additive-manufacturing-systems-in-2027
 
-📰 Functional 3D printed gearbox features in new LEGO clock tower
-The LEGO Group has designed and implemented a 3D printed mechanical gearbox into the center of its Icons Clock Tower set, which is due for release at the start of 2027.
-The mechanism drives the hands of the tower’s clock face, and allows builders to set the time by turning a dial hidden in the … The post Functional 3D printed gearbox features in new LEGO clock tower appeared first, reported by VoxelMatters on Dec 08, 2026.
-Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/LEGO-clock-tower-02-150x150.jpg
-Read more ? https://www.voxelmatters.com/functional-3d-printed-gearbox-features-in-new-lego-clock-tower
+🖨 ADDMAN commits to 21 EOS metal AM systems for 2027
+ADDMAN has committed to purchasing 21 industrial metal additive manufacturing systems from EOS for installation in 2027, expanding a working relationship between the two companies that stretches back more than five...
+The order covers 20 four-laser EOS M 400-4 systems and one large-format AMCM M 4K system, reported by VoxelMatters on Dec 09, 2026.
+Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/ADDMAN-EOS-01-150x150.jpg
+Read more ? https://www.voxelmatters.com/addman-commits-to-21-eos-metal-am-systems-for-2027
 <!-- PULSE:END -->
 
 This repo hosts the latest Quality3Ds Daily Pulse.
