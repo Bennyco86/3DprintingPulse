@@ -1,52 +1,51 @@
-﻿# 3D PRINTING PULSE #337 - 2026-12-10
+﻿# 3D PRINTING PULSE #338 - 2026-12-11
 
-🔥 Markforged Sweden, formerly Digital Metal, declares bankrupt
-Helsingborg District Court declared Markforged Sweden AB bankrupt on November 24, 2026.
-The company, based at Verkstadsgatan 12 in Höganäs, Sweden, is the former Digital Metal, the metal binder jetting business that Markforged acquired from Höganäs AB in 2022 and that Nano Dimension took over when it, reported by VoxelMatters on Dec 09, 2026.
-🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2022/05/Digital_Metal_DMP-PRO_metal_binder_jet_MBJ_3D_printer-2022-05-18-at-00.05.03-150x150.jpg
-🔗 Read more: https://www.voxelmatters.com/markforged-sweden-formerly-digital-metal-declares-bankrupt
+🔥 NexusAM raises $4.6m ahead of commercial roll-out of proprietary quality assurance platform in 2027
+The company's AI-powered product has been developed to enable real-time defect detection and digital inspection of metal 3D-printed parts.
+Reported by TCT Magazine on Dec 10, 2026.
+🖼️ Image: https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/Nexus_impeller-defect-labeled_1.png
+🔗 Read more: https://www.tctmagazine.com/nexusam-raises-4-6m-ahead-of-commercial-roll-out-of-proprietary-quality-assurance-platform-in-2027
 
-📷 The Best 3D Scanners of 2026? The 2026 3DPI Awards Shortlist - 3D Printing Industry
-The Best 3D Scanners of 2026?
-The 2026 3DPI Awards Shortlist 3D Printing Industry, reported by Google News - 3D Printing on Dec 09, 2026.
-🔗 Read more: https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGFfcmJxVmNNWGdlTVlwTE5JNTlhaXZ1NHJKVFdmYWtHV3o3RV9zakhpYWI1RldXdHB2LUp5RjdiWGdJVGNZYXg2VzczUVRpaUNlaFBEV2xvUXNFNlM1WFViUFE3Skd1OWFMd2FVa2U2NWt0QnJmUFh6TV8xOTB1cUNtYVpqY05DN0M5RG9zeEhuOTZCb3hkb1BIdXVkLU9QRWNvaGh3?oc=5
+📷 Revopoint Miraco 2: Unboxing &amp; First Test - Standalone 3D Scanner - YouTube
+Revopoint Miraco 2: Unboxing &amp; First Test - Standalone 3D Scanner YouTube
+Reported by Google News - 3D Scanners on Dec 10, 2026.
+🔗 Read more: https://news.google.com/rss/articles/CBMiQkFVX3lxTE0wS3RhYzI4ZVZtZzNBNmlWNFN5S0tEUGpZUVF0a0VIWGJUb3BuRHBfZUE1QnBYMVBENmVrcTZmT19qZw?oc=5
 
-💻 VoxelMatters Energy AM Focus 2026 eBook
-Our 2026 Energy AM eBook is a prescient publication that reflects the growing importance of advanced manufacturing processes like AM in the power generation and energy sectors.
-This growth makes perfect sense: as the global energy sector seeks to increase efficiency and strengthen supply chains, AM processes offer answers that few other production approaches can … The post VoxelMatters...
-🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/Energy-AM-2026-eBook-Feature-Image-150x150.png
-🔗 Read more: https://www.voxelmatters.com/voxelmatters-energy-am-focus-2026-ebook
+📷 Best Professional 3D Scanners 2026: Metrology &amp; Blue Laser - https://3dprinting.com/
+Best Professional 3D Scanners 2026: Metrology &amp; Blue Laser https://3dprinting.com/
+Reported by Google News - 3D Scanners on Dec 10, 2026.
+🔗 Read more: https://news.google.com/rss/articles/CBMib0FVX3lxTE9icFdrbVNRWFltblJqMXVUT2FfNUo4dDZBeHFGSGVULTUzNkk4Z2xkaTd3VXczeFFtTzdSSEtuSkJmc19DRnE1MjVGLTlCeDFzSlQ2cWxfeFpPY2c0TkNOMmVuOUZYVmswLWNYRWxPbw?oc=5
 
-🖨 Johns Hopkins develops 3D printing method for 27-micron walls
-Researchers at Johns Hopkins University have developed a material extrusion 3D printing process capable of producing walls as thin as 27 micrometers while reducing surface imperfections, such as roughness and...
-Announced by the university on November 23, the method, known as line-extrusion 3D printing (LE3DP), combines a specially designed nozzle […], reported by 3D Printing Industry on Dec 10, 2026.
-🖼️ Image: https://3dprintingindustry.com/app/uploads/2026/12/Line-Extrusion-Nozzle-Types-980x654-1.jpg
-🔗 Read more: https://3dprintingindustry.com/news/johns-hopkins-develops-3d-printing-method-for-27-micron-walls-290187
+💻 Where Does Additive Manufacturing Fit into the Physical AI Investment Cycle?
+Michael Petch at 3D Printing Industry wrote an article a couple of months back about Sifted Summit 2026, the London startup conference, and its focus on physical AI.
+It’s well-worth reading, reported by 3DPrint.com on Dec 10, 2026.
+🖼️ Image: https://3dprint.com/wp-content/uploads/2026/12/rmac-1440-1024722.webp
+🔗 Read more: https://3dprint.com/338328/where-does-am-fit-into-the-physical-ai-investment-cycle
 
-🖨 Hi3D AI V3.0 Flash Generates 3D Models in 18 Seconds for Under a Cent
-If you’ve spent any time around desktop 3D printing, you know the bottleneck has shifted.
-The printer is no longer the slow part, reported by 3D Printing Industry on Dec 09, 2026.
-🖼️ Image: https://3dprintingindustry.com/app/uploads/2026/12/20261205-002556.jpg
-🔗 Read more: https://3dprintingindustry.com/news/hi3d-ai-v3-0-flash-generates-3d-models-in-18-seconds-for-under-a-cent-290157
+🖨 REVIEW: SUNLU and INSLOGIC FilaDC i10 Keeps Ten Spools Print-Ready Without Heat
+In this review we take a deeper look at the FilaDC i10, a ten-spool filament dehumidifying cabinet developed jointly by SUNLU and INSLOGIC.
+The i10 provides a novel approach, rather than heating filament like a conventional dryer, the i10 circulates air inside a sealed cabinet through a molecular sieve desiccant that captures moisture at room […], reported by 3D Printing Industry on Dec 10, 2026.
+🖼️ Image: https://3dprintingindustry.com/app/uploads/2026/12/machine-scaled.jpg
+🔗 Read more: https://3dprintingindustry.com/news/review-sunlu-and-inslogic-filadc-i10-keeps-ten-spools-print-ready-without-heat-290204
 
-🖨 Tasmania Mines, CSIRO and AMCRC collaborate on $1.5m tungsten powder project
-Tasmania Mines, Australia’s national science agency CSIRO and the Additive Manufacturing Cooperative Research Centre (AMCRC) have together started a two-year, A$1.5 million ($983,000) research project to establish a...
-The partners want to cut Australian manufacturers’ dependence on overseas suppliers for a material used in advanced manufacturing, energy and defense, reported by VoxelMatters on Dec 09, 2026.
-🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/AMCRC-01-150x150.jpg
-🔗 Read more: https://www.voxelmatters.com/tasmania-mines-csiro-and-amcrc-collaborate-on-1-5m-tungsten-powder-project
+🔥 Markforged's binder jetting business declared bankrupt
+Nano Dimension CEO Moshe Rozenbaum described the bankruptcy proceedings as a 'difficult but necessary step.'
+Reported by TCT Magazine on Dec 10, 2026.
+🖼️ Image: https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/feature-4.png
+🔗 Read more: https://www.tctmagazine.com/markforgeds-binder-jetting-business-declared-bankrupt
 
-🖨 ADDMAN to bring online 21 additional EOS metal additive manufacturing systems in 2027
-The order comprises 20 EOS M 400-4 systems and a single large-format AMCM M 4K system.
-Reported by TCT Magazine on Dec 09, 2026.
-🖼️ Image: https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/System_EOS_M400-4_new_weiss_rechts_Grenzebach_noBG.1989b9a8--1-.png
-🔗 Read more: https://www.tctmagazine.com/addman-to-bring-online-21-additional-eos-metal-additive-manufacturing-systems-in-2027
+🖨 Australia Boosts 3D Printing for Munitions With $10 Million Grant
+Australia’s Queensland state government has given NIOA a $10 million (A$15 million) grant.
+NIOA is an Aussie politician-friendly munitions firm that produces 155 mm artillery shells, and is maybe best, reported by 3DPrint.com on Dec 10, 2026.
+🖼️ Image: https://3dprint.com/wp-content/uploads/2026/12/rhein2.jpeg
+🔗 Read more: https://3dprint.com/338092/australia-boosts-3d-printing-for-munitions-with-10-million-grant
 
-🖨 ADDMAN commits to 21 EOS metal AM systems for 2027
-ADDMAN has committed to purchasing 21 industrial metal additive manufacturing systems from EOS for installation in 2027, expanding a working relationship between the two companies that stretches back more than five...
-The order covers 20 four-laser EOS M 400-4 systems and one large-format AMCM M 4K system, reported by VoxelMatters on Dec 09, 2026.
-🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/ADDMAN-EOS-01-150x150.jpg
-🔗 Read more: https://www.voxelmatters.com/addman-commits-to-21-eos-metal-am-systems-for-2027
+🖨 Prusament PLA Ultraglow Orange LE 2026: A Glowing Birthday Edition to Celebrate Our 8th Anniversary
+Celebrate Prusa's 8th anniversary with Prusament PLA Ultraglow Orange LE 2026 – a hyper-bright phosphorescent limited edition filament!
+Reported by Prusa Blog on Dec 10, 2026.
+🖼️ Image: https://assets.prusa3d.com/cdn-cgi/image/trim.left=0,trim.top=0,trim.width=1396,trim.height=650,width=698,height=325,fit=cover,quality=85,format=auto/https://storage.googleapis.com/prusa3d-content-prod-14e8-asset-manager-prod/b3f47475-2c9d-4bce-b0fc-f5b4221a8c6c.jpg
+🔗 Read more: https://blog.prusa3d.com/prusament-pla-ultraglow-orange-le-2026-a-glowing-birthday-edition-to-celebrate-our-8th-anniversary
 
 ---
 *Originally published at: https://www.quality3ds.com/*
-Today's standout topic: "Markforged Sweden, formerly Digital Metal, declares bankrupt" because it is exactly the kind of viral, debate-driving update that pulls strong community attention. Story: https://www.voxelmatters.com/markforged-sweden-formerly-digital-metal-declares-bankrupt | Explore more: https://www.quality3ds.com/
+Big conversation driver today: "Markforged's binder jetting business declared bankrupt" because it is exactly the kind of viral, debate-driving update that pulls strong community attention. Source: https://www.tctmagazine.com/markforgeds-binder-jetting-business-declared-bankrupt | Complete rundown: https://www.quality3ds.com/
