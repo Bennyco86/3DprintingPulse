@@ -2,52 +2,50 @@
 
 ## Latest Pulse
 <!-- PULSE:START -->
-### 3D PRINTING PULSE #339 - 2026-12-12
+### 3D PRINTING PULSE #340 - 2026-12-13
 
-🔥 Nexus Additive Raises $4.6M for AI Defect Detection in Metal 3D Printing
-Nexus Additive, a UK software developer that also trades as NexusAM, has closed a $4.6 million seed round to accelerate commercialization of its AI-based quality assurance (QA) platform for metal additive...
-The software analyzes sensor data in real time as a part is printed and flags defects as they form, reported by 3D Printing Industry on Dec 11, 2026.
-Image ? https://3dprintingindustry.com/app/uploads/2026/12/Nexus_impeller-defect-labeled_1-scaled.jpg
-Read more ? https://3dprintingindustry.com/news/nexus-additive-raises-4-6m-for-ai-defect-detection-in-metal-3d-printing-290284
+📷 Video: John Biehler explains his 3D scanner - Vancouver Sun
+Video: John Biehler explains his 3D scanner Vancouver Sun
+Reported by Google News - 3D Scanners on Dec 12, 2026.
+Read more ? https://news.google.com/rss/articles/CBMifkFVX3lxTE1XVmRxS25RVGc3SFhSSzNvYzczcVE1TmxzSmFfbXlFc083bFVudzBwSDZTNlhBeVVCRzVRX3p0WkdOWDhueW9kTE1qQ1g2U0Q0TGN1ZHF2VGRBV1R4YkhfaGhGMUpuM2pqSXZZbHM1Z3JxSEstVGg5VDF5M1Nidw?oc=5
 
-🚨 Revopoint Launches MetroZ and MetroZ Plus: Blue Laser 3D Scanners Paired With AI Scan-to-CAD - https://3dprinting.com/
-Revopoint Launches MetroZ and MetroZ Plus: Blue Laser 3D Scanners Paired With AI Scan-to-CAD https://3dprinting.com/
-Reported by Google News - 3D Scanners on Dec 10, 2026.
-Read more ? https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGcW55Tzd0Nk5EUG9CWDZVcUwzRkdMSWxveUV6T1JDdzFCZklramYxZWc3NXI5UnVXbUxsMVhtRjFxVlJvbUJCckVPbWwza2t6V3lxUWNSUlFiTkt4T1RfVnRR?oc=5
+💻 Hi3D Review: I Turned My Running Shoe Into a 3D Model - Unite.AI
+Hi3D Review: I Turned My Running Shoe Into a 3D Model Unite.AI
+Reported by Google News - 3D Printing on Dec 13, 2026.
+Read more ? https://news.google.com/rss/articles/CBMiSEFVX3lxTE0tOXFhREg0d3E1T3Y0RHV0MXdFSFE2RFg2c2lJVlRPSEJuUDZvSGpTMzZhbVFJaGxmR1VqUGpIcVRUWmY2UTFvQQ?oc=5
 
-📷 3D Scanner Made from LEGO: Open-Source Project Combines ESP32, Servos, and 3D-Printed Mounts - 3Druck.com
-3D Scanner Made from LEGO: Open-Source Project Combines ESP32, Servos, and 3D-Printed Mounts 3Druck.com
-Reported by Google News - 3D Scanners on Dec 11, 2026.
-Read more ? https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSUR5VVhGbUhZUTVhaXZlSlVHZkJlZldYN2pRSDItd1dhTmlZUC1NUmZRTVJrU0otT3lJUlVwbGR6a0dyUjJLeGhVeW41QXVUczZYUVVkOEx3X3VMZ1Y1Y0RLNGFCbVFtWXlzYW9UVHQtdDVFZXpabkVOYXJfUjJiaEROYmd5eV9oX0pvVWdBREk5UnhZWXl2TTZPZ1RtS3pPSUItWHRGVXlqSUNROWY0cktyYzN4NDhIdENiNWgyb2NERVE?oc=5
+🏠 AM's Defining Moments #13: 'A 3D printer in every home'
+The desktop machines that were set to change the world.
+Reported by TCT Magazine on Dec 13, 2026.
+Image ? https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/11/AM---s-Defining-Moments--5-.png
+Read more ? https://www.tctmagazine.com/ams-defining-moments-13-a-3d-printer-in-every-home
 
-📷 Revopoint MetroZ: Laser 3D scanner with 200 FPS and AI-powered scan-to-CAD - 3Druck.com
-Revopoint MetroZ: Laser 3D scanner with 200 FPS and AI-powered scan-to-CAD 3Druck.com
-Reported by Google News - 3D Scanners on Dec 10, 2026.
-Read more ? https://news.google.com/rss/articles/CBMitgFBVV95cUxOVUp3TnRrTVphNlhYR3F3NzAzdGJrc3ZjSXRQaFphaDlZNzducjBWOEVlU3RHQk5PRGNkYXVQSEVXNDllNTVuWWN6T0hzczZ4N1VTY3JxVDlvazZjSm56dnFkLUJ5ZUR6V3VoYTJ4ZXI5Q1drSGRHTmFUamxHZlA3cTBYWEFua0tYQXZ1bnM5SDFNRE5FV1RMY3dHSm5rd1JrWGNPMkItQU15a3dYSmdXOHk4TFdRdw?oc=5
+🚀 UCF researchers study salt solutions as binders for 3D printed ceramics
+Ranajay Ghosh, Associate Professor of Aerospace Engineering at the University of Central Florida (UCF), and Sudipta Seal, a Pegasus Professor and materials science and engineering specialist at UCF, have begun...
+“Our NSF-supported research aims to investigate different salts, … The post UCF researchers study salt solutions as binders for 3D printed ceramics appeared first on VoxelMatters - The heart of additive manufacturing.
+Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/UCD-ceramics-salt-binders-150x150.jpg
+Read more ? https://www.voxelmatters.com/ucf-researchers-study-salt-solutions-as-binders-for-3d-printed-ceramics
 
-💻 AM's Defining Moments #12: AM’s moral panic - The Liberator gun
-As 3D printing’s inherent ability to ‘make anything’ was paired with smaller form factors and greater access to the technology, the range of applications unsurprisingly diversified.
-For good, and for not-so-good, reported by TCT Magazine on Dec 12, 2026.
-Image ? https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/AM---s-Defining-Moments--7-.png
-Read more ? https://www.tctmagazine.com/ams-defining-moments-12-ams-moral-panic-the-liberator-gun
+🦺 Croom Medical testing in-HIP nitrided 3D printed titanium
+Early laboratory tests on 3D printed titanium parts nitrided during hot isostatic pressing (HIP) have produced surface hardness of 650 to 750 HV on the Vickers scale in most samples, Croom Medical has reported.
+Friction measured about half that of cobalt chrome in the same tests, reported by VoxelMatters on Dec 12, 2026.
+Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/Croom-Medical-testing-in-HIP-nitrided-3D-printed-titanium-150x150.jpg
+Read more ? https://www.voxelmatters.com/croom-medical-testing-in-hip-nitrided-3d-printed-titanium
 
-🦺 Spanish startup Additive 3D builds surgical training business
-Additive 3D, a startup based on the outskirts of Pamplona, Spain, has spent its first nine months producing 3D printed hydrogel replicas of human anatomy for doctors to train and practice on.
-The company was launched in February under the leadership of two 22-year-olds, with initial capital that did not exceed €120,000 ($136,000), according to … The post Spanish startup Additive 3D builds surgical, reported by VoxelMatters on Dec 11, 2026.
-Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/Additive-3D-Engineering-01-150x150.jpg
-Read more ? https://www.voxelmatters.com/spanish-startup-additive-3d-builds-surgical-training-business
+🖨 This Garden Shed Item Can Double As 3D Printer Filament - BGR
+This Garden Shed Item Can Double As 3D Printer Filament BGR
+Reported by Google News - 3D Printing on Dec 12, 2026.
+Read more ? https://news.google.com/rss/articles/CBMifEFVX3lxTFB2VkI1STdtMjhodWtmT3hUZWRnSmkzV05Kd3gyVnpaZjlWNzZLWGpRNzRBNnJ2eHlMVVRTcEdKUWh5RFh0d2I1MDBEaXNjVzUxMUJrZG5seGxBLXdNVlVCblV2YTY5S0xiQ3U2M0Y3Z0NRQmpNVlZERXEtR2o?oc=5
 
-🏠 Japanese railway company explores 3D printing for station platforms
-The West Japan Railway Company (JR West) is again teaming up with its venture capital arm JR West Innovations and construction tech firm Serendix to study more potential applications for construction 3D printing in...
-Last year, as some may remember, the partners built the world’s first 3D printed railway station in Arida, … The post Japanese railway company explores 3D printing for station platforms appeared first on VoxelMatters...
-Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/jr-west-1-150x150.jpg
-Read more ? https://www.voxelmatters.com/japanese-railway-company-launches-3d-printed-station-platform-project
+💻 Robotics team 3D prints wheelchair for local toddler - KFOR
+Robotics team 3D prints wheelchair for local toddler KFOR
+Reported by Google News - 3D Printing on Dec 12, 2026.
+Read more ? https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3NVMzY0QnNxbTh1VUZKMmpnTmM5S0F4MDcwVEJIeGFheGV1VGNGQWZFVzdtSHczc01hMUthOGsybFpWd1FzRXgySjJsYWpfb0FWQUlDTFNKalc2MG0xYVp5RlJkT0M1cGh1UkdiOHZSNXdMQ0Y4aWZDSldBcDJrYXRlM0h0a2ZK0gGOAUFVX3lxTFBXc2tSUndGUzlfd3dmdlQ3R2R0amN4X0hqeWVOS3N2TzVCOF9vdWhUVnZ4ZTJPTk1uWnVPSnVYZ1NLdUZPNEtvcWdTc3lIMHo3UXExbTl1WEtZNjRKaFJLUW52QldxeHQ2NVI0S2MySEhNdjhLcm1tZXU2dVVxZmhHX0JEQndpdTcyekpsdmc?oc=5
 
-🦺 STRONG-UR maps the male urethra and tests hydrogels for 3D bioprinted grafts
-The EU-funded STRONG-UR project completed two research milestones toward 3D bioprinted urethral grafts in November 2026.
-The team built a detailed biological and mechanical blueprint of healthy and diseased male urethral tissue, then evaluated natural biopolymer hydrogels as candidate materials for bioprinting, reported by VoxelMatters on Dec 11, 2026.
-Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/STRONG-UR_1796895181678-150x150.jpg
-Read more ? https://www.voxelmatters.com/strong-ur-maps-the-male-urethra-and-tests-hydrogels-for-3d-bioprinted-grafts
+📰 No yolk: Cranbrook library 3D prints brace for chicken - My East Kootenay Now
+No yolk: Cranbrook library 3D prints brace for chicken My East Kootenay Now
+Reported by Google News - 3D Printing on Dec 13, 2026.
+Read more ? https://news.google.com/rss/articles/CBMirgFBVV95cUxNU0V5UFRHWE9PU1k2LUNNaHdCVDhwZ2w1X3h3SFA2M24taWtVRlA2Z2dsMUJzNFByRkxrUUZxLXJnQ01tSVUyNFMwS0E2dDRmT05za29MYkxDUlE0dVF0ZmdKd3c5OVBVRHZlOXJMQzhiaEFyeEVLdVd0WTM1S04xMXBmMTVYM1JPZDhpNDNob2pIM1lUOHNVWmZLYTctazdSaVU0aktZaFZGOE9uQXc?oc=5
 <!-- PULSE:END -->
 
 This repo hosts the latest Quality3Ds Daily Pulse.
