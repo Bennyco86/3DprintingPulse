@@ -48,11 +48,11 @@ jobs:
       - name: Rebuild feed
         run: python generate_rss.py
 
-      - name: LinkedIn draft email
+      # Writes LINKEDIN_DRAFT.txt only. The draft email is off because the
+      # owner already gets the subscriber Pulse (two near-identical emails a night).
+      - name: LinkedIn draft (file only)
         env:
-          PULSE_EMAIL_GMAIL_USER: ${{ secrets.PULSE_EMAIL_GMAIL_USER }}
-          PULSE_EMAIL_GMAIL_APP_PASSWORD: ${{ secrets.PULSE_EMAIL_GMAIL_APP_PASSWORD }}
-          PULSE_EMAIL_TO: ${{ secrets.PULSE_EMAIL_TO }}
+          PULSE_EMAIL_ENABLED: "false"
         run: python prepare_linkedin_draft.py
 
       - name: Email today's Pulse to subscribers
