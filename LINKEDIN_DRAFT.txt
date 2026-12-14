@@ -1,48 +1,51 @@
-﻿# 3D PRINTING PULSE #340 - 2026-12-13
+﻿# 3D PRINTING PULSE #341 - 2026-12-14
 
-📷 Video: John Biehler explains his 3D scanner - Vancouver Sun
-Video: John Biehler explains his 3D scanner Vancouver Sun
-Reported by Google News - 3D Scanners on Dec 12, 2026.
-🔗 Read more: https://news.google.com/rss/articles/CBMifkFVX3lxTE1XVmRxS25RVGc3SFhSSzNvYzczcVE1TmxzSmFfbXlFc083bFVudzBwSDZTNlhBeVVCRzVRX3p0WkdOWDhueW9kTE1qQ1g2U0Q0TGN1ZHF2VGRBV1R4YkhfaGhGMUpuM2pqSXZZbHM1Z3JxSEstVGg5VDF5M1Nidw?oc=5
+💻 Britain’s ability to 3D-print battlefield spares could be ‘switched off overnight’ if China blocks supplies, manufacturer warns LBC - www.lbc.co.uk
+Britain’s ability to 3D-print battlefield spares could be ‘switched off overnight’ if China blocks supplies, manufacturer warns LBC www.lbc.co.uk
+Reported by Google News - 3D Printing on Dec 14, 2026.
+🔗 Read more: https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcE1meEVUWm83MTFpdjRIaFBHNDlJb1BFa0hOMTZDU1lDSk1CY19iaGZaWURnQmE5ZkdfMGlOakR1U1hYeFlpdGNGR3VUUTgxQk5MMEotS21OOWpmaUJXbllCUlJTWF8wUzNOclpIVlhlblhVR3hIVzE0MnRQdlJUVWdZYk9ZalVSTlNR?oc=5
 
-💻 Hi3D Review: I Turned My Running Shoe Into a 3D Model - Unite.AI
-Hi3D Review: I Turned My Running Shoe Into a 3D Model Unite.AI
-Reported by Google News - 3D Printing on Dec 13, 2026.
-🔗 Read more: https://news.google.com/rss/articles/CBMiSEFVX3lxTE0tOXFhREg0d3E1T3Y0RHV0MXdFSFE2RFg2c2lJVlRPSEJuUDZvSGpTMzZhbVFJaGxmR1VqUGpIcVRUWmY2UTFvQQ?oc=5
+♻️ Duffy London Surface Table Returns: 3D-Printed From Recycled Wood in an Edition of 20 - stupidDOPE
+Duffy London Surface Table Returns: 3D-Printed From Recycled Wood in an Edition of 20 stupidDOPE
+Reported by Google News - 3D Printing on Dec 14, 2026.
+🔗 Read more: https://news.google.com/rss/articles/CBMieEFVX3lxTE5lRXBYREQ0ZVNQUGhtMG9xWVI3X05PSlVEVHd0MmpTMHhaT1Q3NURqRmlxRTRXS2VsV0ZuR1NIOHAyT0g1NC1rS0dGM0M1M0RSaU5vYjMtQ25ta2ZPVW5rX3ZIOFNWTWdoY0R6czNSQ0xMNTVobmpKaQ?oc=5
 
-🏠 AM's Defining Moments #13: 'A 3D printer in every home'
-The desktop machines that were set to change the world.
-Reported by TCT Magazine on Dec 13, 2026.
-🖼️ Image: https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/11/AM---s-Defining-Moments--5-.png
-🔗 Read more: https://www.tctmagazine.com/ams-defining-moments-13-a-3d-printer-in-every-home
+🖨 AM's Defining Moments: Wildcard Choice - 200 large-scale 3D-printed books push the boundaries of SLS
+As chosen by Jonathan Rowley, Additive Companion
+Reported by TCT Magazine on Dec 14, 2026.
+🖼️ Image: https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/AM---s-Defining-Moments--9-.png
+🔗 Read more: https://www.tctmagazine.com/am-defining-moments-wildcard-choice-200-large-scale-3d-printed-books-push-the-boundaries-of-sls
 
-🚀 UCF researchers study salt solutions as binders for 3D printed ceramics
-Ranajay Ghosh, Associate Professor of Aerospace Engineering at the University of Central Florida (UCF), and Sudipta Seal, a Pegasus Professor and materials science and engineering specialist at UCF, have begun...
-“Our NSF-supported research aims to investigate different salts, … The post UCF researchers study salt solutions as binders for 3D printed ceramics appeared first on VoxelMatters - The heart of additive manufacturing.
-🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/UCD-ceramics-salt-binders-150x150.jpg
-🔗 Read more: https://www.voxelmatters.com/ucf-researchers-study-salt-solutions-as-binders-for-3d-printed-ceramics
+🖨 $1.5M Project Aims to Produce Australian Tungsten Powder for 3D Printing
+Tasmania Mines, the Commonwealth Scientific and Industrial Research Organisation (CSIRO), and the Additive Manufacturing Cooperative Research Centre (AMCRC) have started a two-year, $1.5 million project to produce...
+Advanced manufacturing, energy, and defense all rely on tungsten, reported by 3D Printing Industry on Dec 14, 2026.
+🖼️ Image: https://3dprintingindustry.com/app/uploads/2026/12/tasmines-and.jpg
+🔗 Read more: https://3dprintingindustry.com/news/1-5m-project-aims-to-produce-australian-tungsten-powder-for-3d-printing-290337
 
-🦺 Croom Medical testing in-HIP nitrided 3D printed titanium
-Early laboratory tests on 3D printed titanium parts nitrided during hot isostatic pressing (HIP) have produced surface hardness of 650 to 750 HV on the Vickers scale in most samples, Croom Medical has reported.
-Friction measured about half that of cobalt chrome in the same tests, reported by VoxelMatters on Dec 12, 2026.
-🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/Croom-Medical-testing-in-HIP-nitrided-3D-printed-titanium-150x150.jpg
-🔗 Read more: https://www.voxelmatters.com/croom-medical-testing-in-hip-nitrided-3d-printed-titanium
+🖨 Penn State researchers build model that predicts metal parts failures
+Researchers in Penn State’s College of Earth and Mineral Sciences have developed a computational model that uses data from simple test samples, or coupons, to predict how complex metal parts made by additive...
+The model calculates the largest pore a part could tolerate at each location under a … The post Penn State researchers build model that predicts metal parts failures appeared first on VoxelMatters - The heart of...
+🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/Penn-State-metal-failure-model-01-150x150.jpg
+🔗 Read more: https://www.voxelmatters.com/penn-state-researchers-build-model-that-predicts-metal-parts-failures
 
-🖨 This Garden Shed Item Can Double As 3D Printer Filament - BGR
-This Garden Shed Item Can Double As 3D Printer Filament BGR
-Reported by Google News - 3D Printing on Dec 12, 2026.
-🔗 Read more: https://news.google.com/rss/articles/CBMifEFVX3lxTFB2VkI1STdtMjhodWtmT3hUZWRnSmkzV05Kd3gyVnpaZjlWNzZLWGpRNzRBNnJ2eHlMVVRTcEdKUWh5RFh0d2I1MDBEaXNjVzUxMUJrZG5seGxBLXdNVlVCblV2YTY5S0xiQ3U2M0Y3Z0NRQmpNVlZERXEtR2o?oc=5
+🖨 America Makes set its 2027 Additive in Steel Competition
+America Makes has scheduled its 2027 Additive in Steel Competition for April 13-14 in Detroit, where university teams are set to test and present everyday carry multi-tools produced with steel-based metal additive...
+The competition is set to run during the organization’s spring Technical Review and Exchange (TRX), held April 13-15 and co-located with RAPID … The post America Makes set its 2027 Additive in Steel Competition, reported by VoxelMatters on Dec 13, 2026.
+🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/01/America-Makes-facility-face-150x150.jpg
+🔗 Read more: https://www.voxelmatters.com/america-makes-set-its-2027-additive-in-steel-competition
 
-💻 Robotics team 3D prints wheelchair for local toddler - KFOR
-Robotics team 3D prints wheelchair for local toddler KFOR
-Reported by Google News - 3D Printing on Dec 12, 2026.
-🔗 Read more: https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3NVMzY0QnNxbTh1VUZKMmpnTmM5S0F4MDcwVEJIeGFheGV1VGNGQWZFVzdtSHczc01hMUthOGsybFpWd1FzRXgySjJsYWpfb0FWQUlDTFNKalc2MG0xYVp5RlJkT0M1cGh1UkdiOHZSNXdMQ0Y4aWZDSldBcDJrYXRlM0h0a2ZK0gGOAUFVX3lxTFBXc2tSUndGUzlfd3dmdlQ3R2R0amN4X0hqeWVOS3N2TzVCOF9vdWhUVnZ4ZTJPTk1uWnVPSnVYZ1NLdUZPNEtvcWdTc3lIMHo3UXExbTl1WEtZNjRKaFJLUW52QldxeHQ2NVI0S2MySEhNdjhLcm1tZXU2dVVxZmhHX0JEQndpdTcyekpsdmc?oc=5
+🖨 3D MicroPrint’s Avi Cohen on the Untapped Potential of Metal Micro 3D Printing
+Back in 2021, we interviewed 3D MicroPrint about their micro-printing focus on 316L and 17-4PH steel.
+Now that industry veteran Avi Cohen has joined 3D MicroPrint, we thought it was a, reported by 3DPrint.com on Dec 14, 2026.
+🖼️ Image: https://3dprint.com/wp-content/uploads/2026/12/Avi-Cohen-VP-Sales-Left-and-Knut-Hentschel-CEO-and-Managing-Director-right-NEW.jpg
+🔗 Read more: https://3dprint.com/338480/3d-microprints-avi-cohen-on-the-untapped-potential-of-metal-micro-3d-printing
 
-📰 No yolk: Cranbrook library 3D prints brace for chicken - My East Kootenay Now
-No yolk: Cranbrook library 3D prints brace for chicken My East Kootenay Now
-Reported by Google News - 3D Printing on Dec 13, 2026.
-🔗 Read more: https://news.google.com/rss/articles/CBMirgFBVV95cUxNU0V5UFRHWE9PU1k2LUNNaHdCVDhwZ2w1X3h3SFA2M24taWtVRlA2Z2dsMUJzNFByRkxrUUZxLXJnQ01tSVUyNFMwS0E2dDRmT05za29MYkxDUlE0dVF0ZmdKd3c5OVBVRHZlOXJMQzhiaEFyeEVLdVd0WTM1S04xMXBmMTVYM1JPZDhpNDNob2pIM1lUOHNVWmZLYTctazdSaVU0aktZaFZGOE9uQXc?oc=5
+📰 Elastic Interface Updates N3X Line with 3D Printed Seat Pads for Rides Over Eight Hours
+Elastic Interface has added two seat pads, the VEGA N3X and the ZENITH N3X, to its N3X line of 3D printed cycling chamois.
+Designed and developed in Italy, the models are updated versions of the GAMMA N3X and SIRIO N3X platforms, and the company rates them for rides lasting more than eight hours, reported by 3D Printing Industry on Dec 14, 2026.
+🖼️ Image: https://3dprintingindustry.com/app/uploads/2026/12/Vega-N3X-Women-Exploded-1024x672.jpg
+🔗 Read more: https://3dprintingindustry.com/news/elastic-interface-updates-n3x-line-with-3d-printed-seat-pads-for-rides-over-eight-hours-290278
 
 ---
 *Originally published at: https://www.quality3ds.com/*
-If you only open one story from today, make it "Video: John Biehler explains his 3D scanner - Vancouver Sun" because it highlights where practical 3D printing innovation is moving next. Direct link: https://news.google.com/rss/articles/CBMifkFVX3lxTE1XVmRxS25RVGc3SFhSSzNvYzczcVE1TmxzSmFfbXlFc083bFVudzBwSDZTNlhBeVVCRzVRX3p0WkdOWDhueW9kTE1qQ1g2U0Q0TGN1ZHF2VGRBV1R4YkhfaGhGMUpuM2pqSXZZbHM1Z3JxSEstVGg5VDF5M1Nidw?oc=5 | Full coverage: https://www.quality3ds.com/
+The story setting the tone today is "Duffy London Surface Table Returns: 3D-Printed From Recycled Wood in an Edition of 20 - stupidDOPE" because closed-loop filament workflows are turning into a practical trend, not just a niche experiment. Read it here: https://news.google.com/rss/articles/CBMieEFVX3lxTE5lRXBYREQ0ZVNQUGhtMG9xWVI3X05PSlVEVHd0MmpTMHhaT1Q3NURqRmlxRTRXS2VsV0ZuR1NIOHAyT0g1NC1rS0dGM0M1M0RSaU5vYjMtQ25ta2ZPVW5rX3ZIOFNWTWdoY0R6czNSQ0xMNTVobmpKaQ?oc=5 | Full pulse: https://www.quality3ds.com/
