@@ -2,52 +2,53 @@
 
 ## Latest Pulse
 <!-- PULSE:START -->
-### 3D PRINTING PULSE #344 - 2026-12-17
+### 3D PRINTING PULSE #345 - 2026-12-18
 
-🔥 How Wētā Workshop 3D Printed the Perfect Husband in Wicker
-In Wicker, Olivia Colman’s character orders the perfect husband.
-He looks hand-woven, but he’s actually made of 3D printed TPU, reported by 3D Natives on Dec 16, 2026.
-Image ? https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/Wicker-Cover-cover-version.jpg
-Read more ? https://www.3dnatives.com/en/wicker-movie-weta-workshop-17122026
+🔥 Fusion reactor copper heat sinks depowdered in
+As copper LPBF advances through innovations in material, lasers, and process strategies, certain challenges have continued to hinder the process.
+Challenges like depowdering printed parts, particularly those with complex internal channels, reported by VoxelMatters on Dec 17, 2026.
+Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/solukon-4-150x150.jpeg
+Read more ? https://www.voxelmatters.com/two-fusion-reactor-copper-heat-sinks-depowdered-in-under-7-hours-using-solukon-tech
 
-🚨 Revopoint Launches INSPIRE 3, a Four-Mode 3D Scanner at $699, Alongside Its Christmas Sale - https://3dprinting.com/
-Revopoint Launches INSPIRE 3, a Four-Mode 3D Scanner at $699, Alongside Its Christmas Sale https://3dprinting.com/
-Reported by Google News - 3D Scanners on Dec 15, 2026.
-Read more ? https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lSUw1aXJuM0Rha0V2OVpoSzNVYVJDcUhsWHV5dllkQU1DdDJnYVNPeVJTVldyTGg4X2NQN09zUUs4ZW1QTFBSd2hwUEI2WDVDX25QV1BycXgxMHZUcFN4YnJiQjhXZw?oc=5
-
-📷 AI tool turns the humble phone camera into a precision 3D scanner ready for industrial use - Digital Trends
-AI tool turns the humble phone camera into a precision 3D scanner ready for industrial use Digital Trends
+📷 3D Systems Korea - [New] Faro Focus 3D Scanner - 다아라
+3D Systems Korea - [New] Faro Focus 3D Scanner 다아라
 Reported by Google News - 3D Scanners on Dec 16, 2026.
-Read more ? https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS0FKMGZmeGJSU0RlTzJJY3pPeUlocmQ1UDBWelczWmFwcjYxOHZjdElYYWdMVkZ0dGJsZ0tQVkhrZGFLTjFHdU95WWpjTllhSGJHV0pFbXZsNGdEa1VJS1h3NWFWQlB0QjJralZBanVRMmJKcjNWWDFIazJNVFF3ZnU0WjJXWWVIX09J?oc=5
+Read more ? https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Qek9kVDZhZWo1eENvNnRvWDFWWnlHRm9VdDZqQUw4UVhzUmkzVXFwS1JCdVo5MVVyRmg1SmZJMEozQWZHMGlBTUhIa2pJQ1ZxczR5U3B1U2RvMzh6REdjUHJmMzZHWFZK?oc=5
 
-📷 Revopoint INSPIRE 3D Scanner on Sale for Christmas: From Real Object to Digital Model - 3Druck.com
-Revopoint INSPIRE 3D Scanner on Sale for Christmas: From Real Object to Digital Model 3Druck.com
-Reported by Google News - 3D Scanners on Dec 15, 2026.
-Read more ? https://news.google.com/rss/articles/CBMixwFBVV95cUxNcHlnemFrVHV0RXpaN1ZlQ2RRYkRzVnhfLXJmYUMxZEhId2gtUl9ibUpNLXpJTnNMU3Fjb3NUU1V3TF9YMEw2OU5uczRMRjZ6VWduUjF1ano4c2Y4OGg0X0h5VlVldWlYck1yZGowbFBIaDJzZFR5bEc0SVl2Rm9GWnI2SHBNQ2YwZ3dBWkhzNmc2aG1zYXh4TjdlNjJ3a05SOHoxcWNWS3AwbVpqbGpfQm9ZS2xoUHU2Y2dURkpaZ1ZnQk9FOUhF?oc=5
+💻 3D printed airless tires win Popular Science award
+Ukrainian developer Print&Live UA and large-format additive manufacturing specialist iSCALE3D have won a 2026 Popular Science Best of What’s New Award for their 3D printed airless tires designed for unmanned ground...
+Published on December 9, Popular Science’s annual awards recognized 60 innovations across 12 categories, with the tires selected in the Emergency Services […], reported by 3D Printing Industry on Dec 17, 2026.
+Image ? https://3dprintingindustry.com/app/uploads/2026/12/airless-reifen-studio-iscale3d-360x240.jpg
+Read more ? https://3dprintingindustry.com/news/3d-printed-airless-tires-win-popular-science-award-290458
 
-💻 LEGO 3D Prints the Mechanism for Its New Clock
-The Danish toy giant LEGO has added a new 3D-printed part to its collection.
-Following the train and the miniature piano, the clock mechanism from the new “Clock Tower” set joins the LEGO Icons series, reported by 3D Natives on Dec 15, 2026.
-Image ? https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/Cover_LEGO-cover-version.jpg
-Read more ? https://www.3dnatives.com/en/lego-3d-prints-clock-16122026
+♻️ AEIP introduces U.S.-Patented VTPM pellet 3D printing technology - 3d adept
+AEIP introduces U.S.-Patented VTPM pellet 3D printing technology 3d adept
+Reported by Google News - 3D Printing on Dec 17, 2026.
+Read more ? https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPRHZpYW0yUGoyZ1ZsaUQ5VkJDYmw0Ry13WWhwWnkxREw3ejhHVjVKUTlSZk15cXhyQkx5LVo2UnA4UE00V2JaODl1anVKN2NyMWpkQlo5NzhiZ2ljMnUyMHVVem5YLUk?oc=5
 
-🖨 3D Printing Industry review of the year: Where the money went in the first half of 2026
-For every RMB 100 of gross profit Creality earned selling 3D printers in 2025, it earned roughly RMB 1 from a business with nearly three times the gross margin.
-That smaller business consisted largely of paid memberships and commissions on 3D models traded through Creality Cloud, reported by 3D Printing Industry on Dec 16, 2026.
-Image ? https://3dprintingindustry.com/app/uploads/2026/09/PXL_20260824_023348409-scaled-1-360x240.jpg
-Read more ? https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-where-the-money-went-in-the-first-half-of-2026-290426
+🖨 Parallax invests in two Velo3D Sapphire XC metal 3D printers to support gas turbine production
+Parallax is developing gas turbines designed for on-site power generation to address the growing energy demands of artificial intelligence (AI) data centres.
+Reported by TCT Magazine on Dec 17, 2026.
+Image ? https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/Sapphire-XC-Hero-HR-TX-clean-e1712400438300--1-.png
+Read more ? https://www.tctmagazine.com/parallax-invests-in-two-velo3d-sapphire-xc-metal-3d-printers-to-support-gas-turbine-production
 
-🖨 Self Healing 4D Printing Materials Research at EPFL
-Researchers at Switzerland’s École Polytechnique Fédérale de Lausanne (EPFL) have looked into 4D printing materials.
-A team has created reconfigurable self-healing materials using an inexpensive, commercial MONO3-MZ4 DLP printer from, reported by 3DPrint.com on Dec 16, 2026.
-Image ? https://3dprint.com/wp-content/uploads/2026/12/epfl2.jpg
-Read more ? https://3dprint.com/338764/self-healing-4d-printing-materials-research-at-epfl
+🖨 Velo3D customer Atomic Industries secures up to $1.125 billion Pentagon loan
+Atomic Industries, a Detroit-area tool and die manufacturer that uses Velo3D metal AM to produce tooling inserts, has received a conditional commitment for a loan of up to $1.125 billion from the US Department of...
+The commitment, made on December 16, 2026, is intended to finance a large-scale US … The post Velo3D customer Atomic Industries secures up to $1.125 billion Pentagon loan appeared first on VoxelMatters - The heart of...
+Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/Atomic_Industries_1763501140914-150x150.jpg
+Read more ? https://www.voxelmatters.com/velo3d-customer-atomic-industries-secures-up-to-1-125-billion-pentagon-loan-for-us-tooling-plant
 
-🖨 Johannes Gutenberg University Mainz cuts lab costs and lead times with the HT90
-The Streb group at Johannes Gutenberg University Mainz prints PEEK labware on a Prusa Pro HT90, replacing long waits and higher machining costs.
-Reported by Prusa Blog on Dec 16, 2026.
-Image ? https://assets.prusa3d.com/cdn-cgi/image/trim.left=3,trim.top=0,trim.width=1920,trim.height=894,width=698,height=325,fit=cover,quality=85,format=auto/https://storage.googleapis.com/prusa3d-content-prod-14e8-asset-manager-prod/e5e5ccd1-a73a-4e4e-98cf-49bab65c05b8.jpg
-Read more ? https://blog.prusa3d.com/jgu-mainz-cuts-lab-costs-with-the-ht90
+🖨 Amaero announces Russell 3000 and Russell 2000 inclusion
+US metal powder manufacturer Amaero Inc.
+(Nasdaq: AMRO, ASX: 3DA) has been added to the Russell 3000 index following FTSE Russell’s December 2026 reconstitution, effective December 14, reported by 3D Printing Industry on Dec 17, 2026.
+Image ? https://3dprintingindustry.com/app/uploads/2025/05/Refractory-Powders.jpg
+Read more ? https://3dprintingindustry.com/news/amaero-announces-russell-3000-and-russell-2000-inclusion-290456
+
+🖨 Repentium completes RX150 multi-resolution FFF system for series production
+Salzburg-based deep-tech startup Repentium has completed the RX150, its first industrial FFF 3D printer designed for series production, after seven years of development.
+The machine moves the company beyond its pilot system and brings its multi-resolution process to manufacturers producing large, dimensionally accurate parts in high-performance polymers such as PEEK, PEKK, and PEI, reported by VoxelMatters on Dec 16, 2026.
+Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/Repentium_rx150_front-150x150.jpg
+Read more ? https://www.voxelmatters.com/repentium-completes-rx150-multi-resolution-fff-system-for-series-production
 <!-- PULSE:END -->
 
 This repo hosts the latest Quality3Ds Daily Pulse.
