@@ -2,52 +2,52 @@
 
 ## Latest Pulse
 <!-- PULSE:START -->
-### 3D PRINTING PULSE #343 - 2026-12-16
+### 3D PRINTING PULSE #344 - 2026-12-17
 
-🔥 UC Irvine’s Open-Source CRAFT Hand Uses Soft 3D Printed Joints to Handle Eggs and Raspberries
-Researchers at UC Irvine and the University of Illinois Urbana-Champaign have released CRAFT, an open-source robotic hand that is fully 3D printable, costs about $600 to build, and can pick up a raspberry or an egg...
-The five-fingered hand combines rigid polylactic acid (PLA) finger segments with soft thermoplastic polyurethane (TPU) joints, reported by 3D Printing Industry on Dec 15, 2026.
-Image ? https://3dprintingindustry.com/app/uploads/2026/12/260930_robotic_hand_06364_sz-1600x1066-1-1024x682.jpg
-Read more ? https://3dprintingindustry.com/news/uc-irvines-open-source-craft-hand-uses-soft-3d-printed-joints-to-handle-eggs-and-raspberries-290270
+🔥 How Wētā Workshop 3D Printed the Perfect Husband in Wicker
+In Wicker, Olivia Colman’s character orders the perfect husband.
+He looks hand-woven, but he’s actually made of 3D printed TPU, reported by 3D Natives on Dec 16, 2026.
+Image ? https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/Wicker-Cover-cover-version.jpg
+Read more ? https://www.3dnatives.com/en/wicker-movie-weta-workshop-17122026
 
-📷 Enthusiast builds open-source photogrammetry 3D scanner using Lego and an ESP32 — microcontroller handles servo motors to manipulate subject, automatically captures images on smartphone via Bluetooth - Tom's Hardware
-Enthusiast builds open-source photogrammetry 3D scanner using Lego and an ESP32 — microcontroller handles servo motors to manipulate subject, automatically captures images on smartphone via Bluetooth Tom's Hardware
-Reported by Google News - 3D Scanners on Dec 14, 2026.
-Read more ? https://news.google.com/rss/articles/CBMi6AJBVV95cUxPbWpZY3BxRUkxUUpkS3p4bUNsbG42TWswcG8yVzJlY2hhWk1MdGt2aXh3NVVxTG5HRFVkNFM1VnZpZmhSSkJvSjBLMWZVWG9TSXdTdUhZNGlrcFFfVTBvODNvZUFBTHg4SlhrOVVmd003TWF3VkZUbkV4UnpQc2cwMEc5aU05OVhBUVVJV3FzLUhHLXUxWUpmdzJWbkV2NHRPR0RHVFM1WmdvcUctM1dNY3U3M0RiZ2taajFrUHdqZ05DYTNOdnVHaV9vT21rbEVZY0JORG9paGh2OWluaDVYbVlFQUF6dy13ZmNoTzRfTHg5cFVtRExXeUpDcVBBa0NDZE1rTkgzTDdTcmFRcXZOdndCT0pDNy1uYzR0bFRKa3lVdW1UaGdKc1duQXRnVm5Gb0ctVFpSeFZlNG9WVEV2SXJiYXljMHQ4aVAwYjYxb1dCeHZWSFVOOFU2S2pwQThudGdncmJSVzQ?oc=5
+🚨 Revopoint Launches INSPIRE 3, a Four-Mode 3D Scanner at $699, Alongside Its Christmas Sale - https://3dprinting.com/
+Revopoint Launches INSPIRE 3, a Four-Mode 3D Scanner at $699, Alongside Its Christmas Sale https://3dprinting.com/
+Reported by Google News - 3D Scanners on Dec 15, 2026.
+Read more ? https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lSUw1aXJuM0Rha0V2OVpoSzNVYVJDcUhsWHV5dllkQU1DdDJnYVNPeVJTVldyTGg4X2NQN09zUUs4ZW1QTFBSd2hwUEI2WDVDX25QV1BycXgxMHZUcFN4YnJiQjhXZw?oc=5
 
-📷 OrbitScan Studio: Open-source 3D scanner turns iPhone scans and a PLA turntable into CAD models - 3Druck.com
-OrbitScan Studio: Open-source 3D scanner turns iPhone scans and a PLA turntable into CAD models 3Druck.com
-Reported by Google News - 3D Scanners on Dec 14, 2026.
-Read more ? https://news.google.com/rss/articles/CBMi0AFBVV95cUxQS1U1Rkk0V0U4Y2tYREZWYVJpaVJTREhVWnhRZkxpZEg5VXA1cGliaGdyTEllTE5TOXVXczhZMkhkblVvZGJGQXZacTU5dlFmdkpFQTlmTGZvWnR4RkRhMXNOWnZwdXNzeW05bDVWb1JsVUgxa1paQ0FtQTU1T2R6R1gxRnpZMnJ3YnZONEp1S1dDRktZUVlzZVBjYWNGbnFyQUdqekZ5M2RxNG9HUFIyRC1XaTZpZWJDN0J0U3hBVDVUcmlhMUlVSEtjV0NCN1Mt?oc=5
+📷 AI tool turns the humble phone camera into a precision 3D scanner ready for industrial use - Digital Trends
+AI tool turns the humble phone camera into a precision 3D scanner ready for industrial use Digital Trends
+Reported by Google News - 3D Scanners on Dec 16, 2026.
+Read more ? https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS0FKMGZmeGJSU0RlTzJJY3pPeUlocmQ1UDBWelczWmFwcjYxOHZjdElYYWdMVkZ0dGJsZ0tQVkhrZGFLTjFHdU95WWpjTllhSGJHV0pFbXZsNGdEa1VJS1h3NWFWQlB0QjJralZBanVRMmJKcjNWWDFIazJNVFF3ZnU0WjJXWWVIX09J?oc=5
 
-💻 3D Printed Chimney Could Improve Passive Cooling for LED Heat Sinks
-Researchers at Seoul National University of Science and Technology (SEOULTECH) in South Korea have tested whether a detachable, 3D printed chimney mounted above an LED heat sink can increase passive cooling in...
-Using lab experiments, computer simulation and machine learning, the team compared chimney configurations for the extruded radial heat sinks (ERHSs) used […], reported by 3D Printing Industry on Dec 15, 2026.
-Image ? https://3dprintingindustry.com/app/uploads/2026/12/assets_MS2047945_000001_STSNU_115_6_Infographic-1024x576.jpg
-Read more ? https://3dprintingindustry.com/news/3d-printed-chimney-could-improve-passive-cooling-for-led-heat-sinks-290310
+📷 Revopoint INSPIRE 3D Scanner on Sale for Christmas: From Real Object to Digital Model - 3Druck.com
+Revopoint INSPIRE 3D Scanner on Sale for Christmas: From Real Object to Digital Model 3Druck.com
+Reported by Google News - 3D Scanners on Dec 15, 2026.
+Read more ? https://news.google.com/rss/articles/CBMixwFBVV95cUxNcHlnemFrVHV0RXpaN1ZlQ2RRYkRzVnhfLXJmYUMxZEhId2gtUl9ibUpNLXpJTnNMU3Fjb3NUU1V3TF9YMEw2OU5uczRMRjZ6VWduUjF1ano4c2Y4OGg0X0h5VlVldWlYck1yZGowbFBIaDJzZFR5bEc0SVl2Rm9GWnI2SHBNQ2YwZ3dBWkhzNmc2aG1zYXh4TjdlNjJ3a05SOHoxcWNWS3AwbVpqbGpfQm9ZS2xoUHU2Y2dURkpaZ1ZnQk9FOUhF?oc=5
 
-♻️ NTU Recycled Carbon Fibre Prints Grow Stronger With Pressure Alone - https://3dprinting.com/
-NTU Recycled Carbon Fibre Prints Grow Stronger With Pressure Alone https://3dprinting.com/
-Reported by Google News - 3D Printing on Dec 15, 2026.
-Read more ? https://news.google.com/rss/articles/CBMimwFBVV95cUxOYTRmRDMwSzQ0bkxxaV9HTy1pUWVKUFVMNVc1akd1Yjh3azVWa2NWczNSMUJmRDRpSWprWnhrQ1Q0R2JheV9rYWxsS3RXMmdqNE5uX1gtanpGcVAxdVc2eld5bDhHZEZMYlZSUC1xS0xidTk5S21iWVZEdE9qd0pPbEZYZGtnUURON1ZIS3dUMXUtZUJVdmJYSlhMWQ?oc=5
+💻 LEGO 3D Prints the Mechanism for Its New Clock
+The Danish toy giant LEGO has added a new 3D-printed part to its collection.
+Following the train and the miniature piano, the clock mechanism from the new “Clock Tower” set joins the LEGO Icons series, reported by 3D Natives on Dec 15, 2026.
+Image ? https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/Cover_LEGO-cover-version.jpg
+Read more ? https://www.3dnatives.com/en/lego-3d-prints-clock-16122026
 
-🖨 How Much Thermal History Does a Metal Need to Remember? Ti-6Al-4V Study Proposes a Test
-In metal additive manufacturing (metal AM), every new layer reheats material laid down before it, so a part’s final microstructure depends on a long, uneven sequence of heating and cooling.
-Researchers at the National Technical University of Ukraine Igor Sikorsky Kyiv Polytechnic Institute, the E.O, reported by 3D Printing Industry on Dec 15, 2026.
-Image ? https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-11-a-las-4.32.38-p.m-1024x531.png
-Read more ? https://3dprintingindustry.com/news/how-much-thermal-history-does-a-metal-need-to-remember-ti-6al-4v-study-proposes-a-test-290316
+🖨 3D Printing Industry review of the year: Where the money went in the first half of 2026
+For every RMB 100 of gross profit Creality earned selling 3D printers in 2025, it earned roughly RMB 1 from a business with nearly three times the gross margin.
+That smaller business consisted largely of paid memberships and commissions on 3D models traded through Creality Cloud, reported by 3D Printing Industry on Dec 16, 2026.
+Image ? https://3dprintingindustry.com/app/uploads/2026/09/PXL_20260824_023348409-scaled-1-360x240.jpg
+Read more ? https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-where-the-money-went-in-the-first-half-of-2026-290426
 
-🖨 Penn State Model Uses Coupon Data to Predict Where Porous 3D Printed Titanium Parts Will Break
-Researchers at Pennsylvania State University (PSU) have built a computational model that predicts the load at which a complex 3D printed metal part will fail, and where it will crack.
-The work appears in the journal Additive Manufacturing, reported by 3D Printing Industry on Dec 15, 2026.
-Image ? https://3dprintingindustry.com/app/uploads/2026/12/matse-allison-beese-am-lab-6599.jpg
-Read more ? https://3dprintingindustry.com/news/penn-state-model-uses-coupon-data-to-predict-where-porous-3d-printed-titanium-parts-will-break-290385
+🖨 Self Healing 4D Printing Materials Research at EPFL
+Researchers at Switzerland’s École Polytechnique Fédérale de Lausanne (EPFL) have looked into 4D printing materials.
+A team has created reconfigurable self-healing materials using an inexpensive, commercial MONO3-MZ4 DLP printer from, reported by 3DPrint.com on Dec 16, 2026.
+Image ? https://3dprint.com/wp-content/uploads/2026/12/epfl2.jpg
+Read more ? https://3dprint.com/338764/self-healing-4d-printing-materials-research-at-epfl
 
-🖨 Velo3D announces several software updates for Sapphire metal 3D printer users
-Flow 8.0, Assure 4.0 and a new Print Software all come with new features and capabilities.
-Reported by TCT Magazine on Dec 14, 2026.
-Image ? https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/assets_MS2051742_000001_Picture1_19.png
-Read more ? https://www.tctmagazine.com/velo3d-announces-several-software-updates-for-sapphire-metal-3d-printer-users
+🖨 Johannes Gutenberg University Mainz cuts lab costs and lead times with the HT90
+The Streb group at Johannes Gutenberg University Mainz prints PEEK labware on a Prusa Pro HT90, replacing long waits and higher machining costs.
+Reported by Prusa Blog on Dec 16, 2026.
+Image ? https://assets.prusa3d.com/cdn-cgi/image/trim.left=3,trim.top=0,trim.width=1920,trim.height=894,width=698,height=325,fit=cover,quality=85,format=auto/https://storage.googleapis.com/prusa3d-content-prod-14e8-asset-manager-prod/e5e5ccd1-a73a-4e4e-98cf-49bab65c05b8.jpg
+Read more ? https://blog.prusa3d.com/jgu-mainz-cuts-lab-costs-with-the-ht90
 <!-- PULSE:END -->
 
 This repo hosts the latest Quality3Ds Daily Pulse.
