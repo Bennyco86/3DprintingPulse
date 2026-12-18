@@ -1,51 +1,53 @@
-﻿# 3D PRINTING PULSE #345 - 2026-12-18
+﻿# 3D PRINTING PULSE #346 - 2026-12-19
 
-🔥 Fusion reactor copper heat sinks depowdered in
-As copper LPBF advances through innovations in material, lasers, and process strategies, certain challenges have continued to hinder the process.
-Challenges like depowdering printed parts, particularly those with complex internal channels, reported by VoxelMatters on Dec 17, 2026.
-🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/solukon-4-150x150.jpeg
-🔗 Read more: https://www.voxelmatters.com/two-fusion-reactor-copper-heat-sinks-depowdered-in-under-7-hours-using-solukon-tech
+🔥 Pentagon ban on 3D printers tied to China takes effect
+As of today, December 18, 2026, the U.S.
+Department of Defense can no longer enter into new contracts for additive manufacturing machines made by companies tied to China, reported by VoxelMatters on Dec 18, 2026.
+🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/Menacing-Printer-Army-Beneath-a-Red-Flag-150x150.jpg
+🔗 Read more: https://www.voxelmatters.com/pentagon-ban-on-3d-printers-tied-to-china-takes-effect
 
-📷 3D Systems Korea - [New] Faro Focus 3D Scanner - 다아라
-3D Systems Korea - [New] Faro Focus 3D Scanner 다아라
-Reported by Google News - 3D Scanners on Dec 16, 2026.
-🔗 Read more: https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Qek9kVDZhZWo1eENvNnRvWDFWWnlHRm9VdDZqQUw4UVhzUmkzVXFwS1JCdVo5MVVyRmg1SmZJMEozQWZHMGlBTUhIa2pJQ1ZxczR5U3B1U2RvMzh6REdjUHJmMzZHWFZK?oc=5
+💻 Hyperion Systems and Edge Defence to build sovereign LFAM supply chain
+Australian large format additive manufacturing company Hyperion Systems and New Zealand defense group Edge Defence have signed a memorandum of understanding to establish LFAM as a defense capability in New Zealand.
+The agreement will start with a printed pilot hull for Edge’s Whāi uncrewed surface vessel (USV), reported by VoxelMatters on Dec 18, 2026.
+🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/10/Hyperion-Timor-01-150x150.jpg
+🔗 Read more: https://www.voxelmatters.com/hyperion-systems-and-edge-defence-to-build-sovereign-lfam-supply-chain
 
-💻 3D printed airless tires win Popular Science award
-Ukrainian developer Print&amp;Live UA and large-format additive manufacturing specialist iSCALE3D have won a 2026 Popular Science Best of What’s New Award for their 3D printed airless tires designed for unmanned ground...
-Published on December 9, Popular Science’s annual awards recognized 60 innovations across 12 categories, with the tires selected in the Emergency Services […], reported by 3D Printing Industry on Dec 17, 2026.
-🖼️ Image: https://3dprintingindustry.com/app/uploads/2026/12/airless-reifen-studio-iscale3d-360x240.jpg
-🔗 Read more: https://3dprintingindustry.com/news/3d-printed-airless-tires-win-popular-science-award-290458
+🖨 Why the Prusa HT90 is our go-to system for tough materials
+Less than two years ago, we reviewed the Prusa Pro HT90, the state-of-the-art, entry-level, industrial-grade system from Prusa Research.
+It was not our first review (our review history goes all the way back to the MakerBot Replicator 2), but it marked the official start of the VoxelMatters Review Lab.
+🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/prusa-ht90-feature-150x150.png
+🔗 Read more: https://www.voxelmatters.com/why-the-prusa-ht90-is-our-go-to-system-for-tough-materials
 
-♻️ AEIP introduces U.S.-Patented VTPM pellet 3D printing technology - 3d adept
-AEIP introduces U.S.-Patented VTPM pellet 3D printing technology 3d adept
-Reported by Google News - 3D Printing on Dec 17, 2026.
-🔗 Read more: https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPRHZpYW0yUGoyZ1ZsaUQ5VkJDYmw0Ry13WWhwWnkxREw3ejhHVjVKUTlSZk15cXhyQkx5LVo2UnA4UE00V2JaODl1anVKN2NyMWpkQlo5NzhiZ2ljMnUyMHVVem5YLUk?oc=5
+🖨 Ring-Shaped Laser Lets Metal 3D Printer Change Direction Without Turning the Wire Feeder
+Researchers at University West and Cailabs have demonstrated a metal additive manufacturing (AM) setup that feeds wire through the center of a ring-shaped laser beam.
+Complex parts require a printer to change direction continuously, and in wire-based systems those turns can affect how the material is deposited, reported by 3D Printing Industry on Dec 18, 2026.
+🖼️ Image: https://3dprintingindustry.com/app/uploads/2026/12/Screenshot-2026-12-14-at-14.05.40-360x240.jpg
+🔗 Read more: https://3dprintingindustry.com/news/ring-shaped-laser-lets-metal-3d-printer-change-direction-without-turning-the-wire-feeder-290464
 
-🖨 Parallax invests in two Velo3D Sapphire XC metal 3D printers to support gas turbine production
-Parallax is developing gas turbines designed for on-site power generation to address the growing energy demands of artificial intelligence (AI) data centres.
-Reported by TCT Magazine on Dec 17, 2026.
-🖼️ Image: https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/Sapphire-XC-Hero-HR-TX-clean-e1712400438300--1-.png
-🔗 Read more: https://www.tctmagazine.com/parallax-invests-in-two-velo3d-sapphire-xc-metal-3d-printers-to-support-gas-turbine-production
+🖨 6K Additive’s Parent Company to Go Public in $550M Nasdaq Deal
+One year after metal powder manufacturer 6K Additive went public in Australia, its parent company is preparing for its own stock market debut, this time in the U.S.
+Massachusetts-based 6K, reported by 3DPrint.com on Dec 18, 2026.
+🖼️ Image: https://3dprint.com/wp-content/uploads/2024/08/UniMelt-scaled.jpg
+🔗 Read more: https://3dprint.com/339059/6k-additives-parent-company-to-go-public-in-550m-nasdaq-deal
 
-🖨 Velo3D customer Atomic Industries secures up to $1.125 billion Pentagon loan
-Atomic Industries, a Detroit-area tool and die manufacturer that uses Velo3D metal AM to produce tooling inserts, has received a conditional commitment for a loan of up to $1.125 billion from the US Department of...
-The commitment, made on December 16, 2026, is intended to finance a large-scale US … The post Velo3D customer Atomic Industries secures up to $1.125 billion Pentagon loan appeared first on VoxelMatters - The heart of...
-🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/Atomic_Industries_1763501140914-150x150.jpg
-🔗 Read more: https://www.voxelmatters.com/velo3d-customer-atomic-industries-secures-up-to-1-125-billion-pentagon-loan-for-us-tooling-plant
+🖨 Xaar Inkjet Head Powers Flashforge CJ270 Full Color Desktop 3D Printer
+UV flatbed printing is on the rise.
+EufyMake‘s success has engendered a flood of flatbed printers that can print on mugs, t-shirts, and more, reported by 3DPrint.com on Dec 18, 2026.
+🖼️ Image: https://3dprint.com/wp-content/uploads/2026/12/FlashForge-Sample-01-1024x683.jpg
+🔗 Read more: https://3dprint.com/338953/xaar-inkjet-head-powers-flashforge-cj270-full-color-desktop-3d-printer
 
-🖨 Amaero announces Russell 3000 and Russell 2000 inclusion
-US metal powder manufacturer Amaero Inc.
-(Nasdaq: AMRO, ASX: 3DA) has been added to the Russell 3000 index following FTSE Russell’s December 2026 reconstitution, effective December 14, reported by 3D Printing Industry on Dec 17, 2026.
-🖼️ Image: https://3dprintingindustry.com/app/uploads/2025/05/Refractory-Powders.jpg
-🔗 Read more: https://3dprintingindustry.com/news/amaero-announces-russell-3000-and-russell-2000-inclusion-290456
+🖨 AMPulse Asia: Metal 3D Printing Finds New Frontiers
+Metal 3D printing is reaching new audiences at both ends of the market.
+In the first half of December, China’s SnowX surpassed $10 million on Kickstarter for its desktop metal, reported by 3DPrint.com on Dec 18, 2026.
+🖼️ Image: https://3dprint.com/wp-content/uploads/2026/09/IMAGE-1-SnowPod-product-image.jpg
+🔗 Read more: https://3dprint.com/339029/ampulse-asia-metal-3d-printing-finds-new-frontiers
 
-🖨 Repentium completes RX150 multi-resolution FFF system for series production
-Salzburg-based deep-tech startup Repentium has completed the RX150, its first industrial FFF 3D printer designed for series production, after seven years of development.
-The machine moves the company beyond its pilot system and brings its multi-resolution process to manufacturers producing large, dimensionally accurate parts in high-performance polymers such as PEEK, PEKK, and PEI, reported by VoxelMatters on Dec 16, 2026.
-🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/Repentium_rx150_front-150x150.jpg
-🔗 Read more: https://www.voxelmatters.com/repentium-completes-rx150-multi-resolution-fff-system-for-series-production
+🖨 Melt3D is Making Nonplanar 3D Printing Probable
+Planar 3D printing has always been seen as the next best thing, but it has never actually become the next best thing.
+3D printer architectures and slicing software would need, reported by 3DPrint.com on Dec 17, 2026.
+🖼️ Image: https://3dprint.com/wp-content/uploads/2026/12/nonplanar-819x1024.webp
+🔗 Read more: https://3dprint.com/338677/melt3d-is-making-nonplanar-3d-printing-probable
 
 ---
 *Originally published at: https://www.quality3ds.com/*
-If you only open one story from today, make it "Fusion reactor copper heat sinks depowdered in" because it highlights where practical 3D printing innovation is moving next. Direct link: https://www.voxelmatters.com/two-fusion-reactor-copper-heat-sinks-depowdered-in-under-7-hours-using-solukon-tech | Full coverage: https://www.quality3ds.com/
+The story setting the tone today is "Pentagon ban on 3D printers tied to China takes effect" because it is exactly the kind of viral, debate-driving update that pulls strong community attention. Read it here: https://www.voxelmatters.com/pentagon-ban-on-3d-printers-tied-to-china-takes-effect | Full pulse: https://www.quality3ds.com/
