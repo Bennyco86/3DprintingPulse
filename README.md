@@ -2,55 +2,54 @@
 
 ## Latest Pulse
 <!-- PULSE:START -->
-### 3D PRINTING PULSE #346 - 2026-12-19
+### 3D PRINTING PULSE #347 - 2026-12-20
 
-🔥 Pentagon ban on 3D printers tied to China takes effect
-As of today, December 18, 2026, the U.S.
-Department of Defense can no longer enter into new contracts for additive manufacturing machines made by companies tied to China, reported by VoxelMatters on Dec 18, 2026.
-Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/Menacing-Printer-Army-Beneath-a-Red-Flag-150x150.jpg
-Read more ? https://www.voxelmatters.com/pentagon-ban-on-3d-printers-tied-to-china-takes-effect
+🔥 Cotton to Wright: Ban Chinese-Made 3D Printers from National Labs - SWARK Today
+Cotton to Wright: Ban Chinese-Made 3D Printers from National Labs SWARK Today
+Reported by Google News - 3D Printing Viral on Dec 18, 2026.
+Read more ? https://news.google.com/rss/articles/CBMimAFBVV95cUxPTEMzOS1pQXlmUUFlMDNsZnBBYVU2UExOcExaSzZPclJYczU1Sktyc1hHLTJ5ajZNc3U1eHg5YjRIcm55TVowcGFpcEZINjFVVEw1UW01UTNEbU5KcnEyNFBhXzlVcGxzaGlJNExudUxrSy1saVVvcFd6NHRBYVdnWDdtaHhLVWtmWDRRU0l6d1lsM3IxWDRXVw?oc=5
 
-💻 Hyperion Systems and Edge Defence to build sovereign LFAM supply chain
-Australian large format additive manufacturing company Hyperion Systems and New Zealand defense group Edge Defence have signed a memorandum of understanding to establish LFAM as a defense capability in New Zealand.
-The agreement will start with a printed pilot hull for Edge’s Whāi uncrewed surface vessel (USV), reported by VoxelMatters on Dec 18, 2026.
-Image ? https://www.voxelmatters.com/wp-content/uploads/2026/10/Hyperion-Timor-01-150x150.jpg
-Read more ? https://www.voxelmatters.com/hyperion-systems-and-edge-defence-to-build-sovereign-lfam-supply-chain
+💻 AM's Defining Moments #19: COVID-19 and the 'magic bullet in supply chain’
+Crisis hits and AM comes to the fore.
+Reported by TCT Magazine on Dec 19, 2026.
+Image ? https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/AM---s-Defining-Moments--10--1.png
+Read more ? https://www.tctmagazine.com/ams-defining-moments-19-covid-19-and-the-magic-bullet-in-supply-chain
 
-🖨 Why the Prusa HT90 is our go-to system for tough materials
-Less than two years ago, we reviewed the Prusa Pro HT90, the state-of-the-art, entry-level, industrial-grade system from Prusa Research.
-It was not our first review (our review history goes all the way back to the MakerBot Replicator 2), but it marked the official start of the VoxelMatters Review Lab.
-Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/prusa-ht90-feature-150x150.png
-Read more ? https://www.voxelmatters.com/why-the-prusa-ht90-is-our-go-to-system-for-tough-materials
+🖨 Parallax acquires Velo3D Sapphire XC systems for gas turbine development
+Velo3D has sold two Sapphire XC large-format metal 3D printing systems to Parallax, which is developing gas turbines for on-site power generation at artificial intelligence data centers.
+One system is configured for Inconel 718 and the other for Ti-6Al-4V, and both will support development and manufacturing of critical turbine components, reported by VoxelMatters on Dec 19, 2026.
+Image ? https://www.voxelmatters.com/wp-content/uploads/2026/07/Velo3D-Mears-Corp-01-150x150.jpg
+Read more ? https://www.voxelmatters.com/parallax-acquires-velo3d-sapphire-xc-systems-for-gas-turbine-development
 
-🖨 Ring-Shaped Laser Lets Metal 3D Printer Change Direction Without Turning the Wire Feeder
-Researchers at University West and Cailabs have demonstrated a metal additive manufacturing (AM) setup that feeds wire through the center of a ring-shaped laser beam.
-Complex parts require a printer to change direction continuously, and in wire-based systems those turns can affect how the material is deposited, reported by 3D Printing Industry on Dec 18, 2026.
-Image ? https://3dprintingindustry.com/app/uploads/2026/12/Screenshot-2026-12-14-at-14.05.40-360x240.jpg
-Read more ? https://3dprintingindustry.com/news/ring-shaped-laser-lets-metal-3d-printer-change-direction-without-turning-the-wire-feeder-290464
+🖨 3D Printing Industry review of the year: What was a shorter wait worth in the second half of 2026?
+Our look back at the year continues.
+Read part one of the 3D Printing Industry Review of 2026 here.
+Image ? https://3dprintingindustry.com/app/uploads/2026/09/Unveiling-on-the-Formnext-Asia-Shenzhen-show-floor.-Photo-by-Michael-Petch-scaled-1-360x240.jpg
+Read more ? https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-what-was-a-shorter-wait-worth-in-the-second-half-of-2026-290504
 
-🖨 6K Additive’s Parent Company to Go Public in $550M Nasdaq Deal
-One year after metal powder manufacturer 6K Additive went public in Australia, its parent company is preparing for its own stock market debut, this time in the U.S.
-Massachusetts-based 6K, reported by 3DPrint.com on Dec 18, 2026.
-Image ? https://3dprint.com/wp-content/uploads/2024/08/UniMelt-scaled.jpg
-Read more ? https://3dprint.com/339059/6k-additives-parent-company-to-go-public-in-550m-nasdaq-deal
+🖨 3D prints that change color at different angles: CMYKForge develops OpticalShift
+Grayson Carpenter, the developer behind CMYKForge, has released version 1.0 of his software, which turns a photo or illustration into a full-color 3D print.
+The effect comes from stacking thin layers of cyan, magenta, yellow, black and optional white filament on a multi-material FDM printer, reported by VoxelMatters on Dec 19, 2026.
+Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/F87EC09C-E9C7-467C-A7B8-C3AACB164B50-150x150.jpeg
+Read more ? https://www.voxelmatters.com/3d-prints-that-change-color-at-different-angles-cmykforge-develops-opticalshift
 
-🖨 Xaar Inkjet Head Powers Flashforge CJ270 Full Color Desktop 3D Printer
-UV flatbed printing is on the rise.
-EufyMake‘s success has engendered a flood of flatbed printers that can print on mugs, t-shirts, and more, reported by 3DPrint.com on Dec 18, 2026.
-Image ? https://3dprint.com/wp-content/uploads/2026/12/FlashForge-Sample-01-1024x683.jpg
-Read more ? https://3dprint.com/338953/xaar-inkjet-head-powers-flashforge-cj270-full-color-desktop-3d-printer
+🚀 SWISSto12 completes system critical design review for Astrum Space NEASTAR-1
+SWISSto12 has completed the system Critical Design Review (CDR) for NEASTAR-1, a high-power transmission satellite the Swiss company is designing and manufacturing for Astrum Space.
+The company’s engineering and program management teams closed out technical actions and finished the review on schedule in 2026, validating the spacecraft design and moving the program into manufacturing, assembly, …, reported by VoxelMatters on Dec 19, 2026.
+Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/SWISSto12-NEASTAR-1-01-150x150.jpg
+Read more ? https://www.voxelmatters.com/swissto12-completes-system-critical-design-review-for-astrum-space-neastar-1
 
-🖨 AMPulse Asia: Metal 3D Printing Finds New Frontiers
-Metal 3D printing is reaching new audiences at both ends of the market.
-In the first half of December, China’s SnowX surpassed $10 million on Kickstarter for its desktop metal, reported by 3DPrint.com on Dec 18, 2026.
-Image ? https://3dprint.com/wp-content/uploads/2026/09/IMAGE-1-SnowPod-product-image.jpg
-Read more ? https://3dprint.com/339029/ampulse-asia-metal-3d-printing-finds-new-frontiers
+🦺 3D printing implants directly inside the human body
+Researchers from Vilnius University, the University of Stuttgart and the University of Milano-Bicocca have described, in the journal Advanced Science, a control system for laser 3D printing directly inside living tissue.
+In their concept, the laser’s parameters would be corrected during printing based on measurements of tissue temperature, the degree of material curing and how … The post 3D printing implants directly inside the human, reported by VoxelMatters on Dec 19, 2026.
+Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/IMG_1146-150x150.jpeg
+Read more ? https://www.voxelmatters.com/3d-printing-implants-directly-inside-the-human-body
 
-🖨 Melt3D is Making Nonplanar 3D Printing Probable
-Planar 3D printing has always been seen as the next best thing, but it has never actually become the next best thing.
-3D printer architectures and slicing software would need, reported by 3DPrint.com on Dec 17, 2026.
-Image ? https://3dprint.com/wp-content/uploads/2026/12/nonplanar-819x1024.webp
-Read more ? https://3dprint.com/338677/melt3d-is-making-nonplanar-3d-printing-probable
+🚀 NASA and Johns Hopkins developing digital twin for tougher 3D printed parts
+Teams from NASA’s Langley Research Center and Johns Hopkins University are working together to develop a digital twin computer model that will help predict when and where microstructure flaws occur in 3D printed...
+Through a five-year agreement, the partners are aiming to solve reliability issues that currently face 3D printed superalloy rocket and … The post NASA and Johns Hopkins developing digital twin for tougher 3D printed, reported by VoxelMatters on Dec 18, 2026.
+Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/nasa-johns-hopkins-2-150x150.jpg
+Read more ? https://www.voxelmatters.com/nasa-and-johns-hopkins-developing-digital-twin-for-tougher-3d-printed-parts
 <!-- PULSE:END -->
 
 This repo hosts the latest Quality3Ds Daily Pulse.
