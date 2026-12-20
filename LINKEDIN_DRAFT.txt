@@ -1,52 +1,48 @@
-﻿# 3D PRINTING PULSE #347 - 2026-12-20
+﻿# 3D PRINTING PULSE #348 - 2026-12-21
 
-🔥 Cotton to Wright: Ban Chinese-Made 3D Printers from National Labs - SWARK Today
-Cotton to Wright: Ban Chinese-Made 3D Printers from National Labs SWARK Today
-Reported by Google News - 3D Printing Viral on Dec 18, 2026.
-🔗 Read more: https://news.google.com/rss/articles/CBMimAFBVV95cUxPTEMzOS1pQXlmUUFlMDNsZnBBYVU2UExOcExaSzZPclJYczU1Sktyc1hHLTJ5ajZNc3U1eHg5YjRIcm55TVowcGFpcEZINjFVVEw1UW01UTNEbU5KcnEyNFBhXzlVcGxzaGlJNExudUxrSy1saVVvcFd6NHRBYVdnWDdtaHhLVWtmWDRRU0l6d1lsM3IxWDRXVw?oc=5
+🔥 US nuclear weapons lab is using China-made Bambu Lab 3D printers ahead of Pentagon ban — raises questions about 3D printer maker Bambu Lab at Los Alamos ahead of Pentagon Ban, DoD also sought 75 Chinese 3D printers in September - Tom's Hardware
+US nuclear weapons lab is using China-made Bambu Lab 3D printers ahead of Pentagon ban — raises questions about 3D printer maker Bambu Lab at Los Alamos ahead of Pentagon Ban, DoD also sought 75 Chinese 3D printers...
+Reported by Google News - 3D Printing on Dec 15, 2026.
+🔗 Read more: https://news.google.com/rss/articles/CBMi_gJBVV95cUxNQVlqZGNjUFZhM05YSUl3NlFfSmtvWGN0MkloLXRZX1VXUmhjbkU2STlXM3dVV2NoNXMtUmpob09TaWZDb3MxSDlBaTc5WHNrZElTRXl5b2I5WGVodHJFa1c0OGNYZldiOXlKM01HOEFNODZ1bDRZa2lHN1RKSTZwTTNHbUFXUHN4NjlIY2hBT1o2WElZcmI1a2RINUJ1UXpYSFRSeHF2QjJzLTFkb0JReS1EcXh1dXg2aWtVZlhJYnhWTDhmVE1fckZYd2ZXQUo2ckVzYjNEeDZxM1ZhZkdpUXUwUGFLUlI2Wm5lVGFXOTAzM1QyYU9peUhCQlJsRWVDUklWTjEwS1NsUTFCd2t3LTBtVDNtWjI2Q1JvQ05LQlU4UzBvMFN6aXE4YU40QlZoOWdrQ0N4b0pVM0VBMDBNOUJpRWpXWnRHcE51NjQxWUNFNXF1Z1o5N3Y3NHlOLWFKbGRaaGVPOUFiT0l0RzBsWjdQcXRBbFJnUENQcWNR?oc=5
 
-💻 AM's Defining Moments #19: COVID-19 and the 'magic bullet in supply chain’
-Crisis hits and AM comes to the fore.
-Reported by TCT Magazine on Dec 19, 2026.
-🖼️ Image: https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/AM---s-Defining-Moments--10--1.png
-🔗 Read more: https://www.tctmagazine.com/ams-defining-moments-19-covid-19-and-the-magic-bullet-in-supply-chain
+💻 Divergent wins U.S. Army contract for missile airframe structures
+California-based Divergent Technologies has received a $20,599,963 firm-fixed-price contract from the U.S.
+Army for advanced manufacturing development, structural prototypes and purpose-developed materials for missile airframe and munitions campaigns, reported by VoxelMatters on Dec 20, 2026.
+🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/Divergent-Technologies-HQ-01-150x150.jpg
+🔗 Read more: https://www.voxelmatters.com/divergent-wins-u-s-army-contract-for-missile-airframe-structures
 
-🖨 Parallax acquires Velo3D Sapphire XC systems for gas turbine development
-Velo3D has sold two Sapphire XC large-format metal 3D printing systems to Parallax, which is developing gas turbines for on-site power generation at artificial intelligence data centers.
-One system is configured for Inconel 718 and the other for Ti-6Al-4V, and both will support development and manufacturing of critical turbine components, reported by VoxelMatters on Dec 19, 2026.
-🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/07/Velo3D-Mears-Corp-01-150x150.jpg
-🔗 Read more: https://www.voxelmatters.com/parallax-acquires-velo3d-sapphire-xc-systems-for-gas-turbine-development
+💻 iSCALE 3D and Print&amp;Live UA’s 3D printed airless tires win award
+Fully 3D-printed airless tires for ground robots, developed by Print&amp;Live UA and iSCALE 3D, have been named among Popular Science’s 60 Best of What’s New innovations for 2026, winning in the Emergency Services category.
+Since 1988, Popular Science editors have reviewed new products and technologies each year to choose 60 entries across 12 categories, from … The post iSCALE 3D and Print&amp;Live UA’s 3D printed airless tires win award, reported by VoxelMatters on Dec 20, 2026.
+🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/09/OTR3DLAB-tires-03-150x150.jpg
+🔗 Read more: https://www.voxelmatters.com/iscale-3d-and-printlive-uas-3d-printed-airless-tires-win-award
 
-🖨 3D Printing Industry review of the year: What was a shorter wait worth in the second half of 2026?
-Our look back at the year continues.
-Read part one of the 3D Printing Industry Review of 2026 here.
-🖼️ Image: https://3dprintingindustry.com/app/uploads/2026/09/Unveiling-on-the-Formnext-Asia-Shenzhen-show-floor.-Photo-by-Michael-Petch-scaled-1-360x240.jpg
-🔗 Read more: https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-what-was-a-shorter-wait-worth-in-the-second-half-of-2026-290504
+📰 AM's Defining Moments #20: The SPAC boom (bust?)!
+AM companies go public in their droves...
+for no good reason at all, reported by TCT Magazine on Dec 20, 2026.
+🖼️ Image: https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/AM---s-Defining-Moments--11-.png
+🔗 Read more: https://www.tctmagazine.com/ams-defining-moments-20-the-spac-boom-bust
 
-🖨 3D prints that change color at different angles: CMYKForge develops OpticalShift
-Grayson Carpenter, the developer behind CMYKForge, has released version 1.0 of his software, which turns a photo or illustration into a full-color 3D print.
-The effect comes from stacking thin layers of cyan, magenta, yellow, black and optional white filament on a multi-material FDM printer, reported by VoxelMatters on Dec 19, 2026.
-🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/F87EC09C-E9C7-467C-A7B8-C3AACB164B50-150x150.jpeg
-🔗 Read more: https://www.voxelmatters.com/3d-prints-that-change-color-at-different-angles-cmykforge-develops-opticalshift
+🖨 Woodway Public Safety Department turns plastic into thousands in taxpayer savings with 3D printer - KXXV
+Woodway Public Safety Department turns plastic into thousands in taxpayer savings with 3D printer KXXV
+Reported by Google News - 3D Printing on Dec 20, 2026.
+🔗 Read more: https://news.google.com/rss/articles/CBMizwFBVV95cUxQQUhpT0JzWmEyeWtybWR2Y2w5UEhKNGttRVlYOV9TTWtpNDJPV3NIZVA1RWxNdEVWR1Boc1VtSmdSbWZiLS12TUgxVWRaOVhoOXZWcTlYWXpCdUNpSjVxUXBJVnRJV3I4Z1ZtVXRpcDMzb3BHdHl6aFJMamM1WVg0UkV4V1cxRWdfa1pfNVFQQkVvcnZUTHFRTC05bnNmN1hfUVFIcTFxOXAwV1BJUmxhajBudDBOX1hFWFdYVjJmT2VlZ2lNZGM4UmpFYmZVcUE?oc=5
 
-🚀 SWISSto12 completes system critical design review for Astrum Space NEASTAR-1
-SWISSto12 has completed the system Critical Design Review (CDR) for NEASTAR-1, a high-power transmission satellite the Swiss company is designing and manufacturing for Astrum Space.
-The company’s engineering and program management teams closed out technical actions and finished the review on schedule in 2026, validating the spacecraft design and moving the program into manufacturing, assembly, …, reported by VoxelMatters on Dec 19, 2026.
-🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/SWISSto12-NEASTAR-1-01-150x150.jpg
-🔗 Read more: https://www.voxelmatters.com/swissto12-completes-system-critical-design-review-for-astrum-space-neastar-1
+🖨 Elegoo OrangeStorm Giga Review: A Room-Size 3D Printer for Big Ideas - PCMag
+Elegoo OrangeStorm Giga Review: A Room-Size 3D Printer for Big Ideas PCMag
+Reported by Google News - 3D Printing on Dec 20, 2026.
+🔗 Read more: https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jeGRqX0VZSmdsYVVjZjhMbFlwaHg2dGp5dDc2a0hPM2lScDZBbDJIWVFuY0phdXo1OENIa2pZTGRTQ2xoR0NvX1hocUhJNlNrWVNjclFsR0pfTHpINy1vdTdPOA?oc=5
 
-🦺 3D printing implants directly inside the human body
-Researchers from Vilnius University, the University of Stuttgart and the University of Milano-Bicocca have described, in the journal Advanced Science, a control system for laser 3D printing directly inside living tissue.
-In their concept, the laser’s parameters would be corrected during printing based on measurements of tissue temperature, the degree of material curing and how … The post 3D printing implants directly inside the human, reported by VoxelMatters on Dec 19, 2026.
-🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/IMG_1146-150x150.jpeg
-🔗 Read more: https://www.voxelmatters.com/3d-printing-implants-directly-inside-the-human-body
+🖨 Kongsberg selects amsight software to manage metal 3D printing quality data - Robotics &amp; Automation News
+Kongsberg selects amsight software to manage metal 3D printing quality data Robotics &amp; Automation News
+Reported by Google News - 3D Printing on Dec 20, 2026.
+🔗 Read more: https://news.google.com/rss/articles/CBMizAFBVV95cUxNd01qWWd2cHVVbXlMQzFpZ2wyLS1wU2NOck0yOWsycGZVMXpWZU9mRzBpbUEtemtUVmpRY1U3STkyZ2NBRDlWdDYwVUNqN2ZjMG91N2FrcHBpYUdNanRfUk1WVmNSLWNsWVZCenVIWnhzV3lZRjZMZ19wYUs0TDduWVpWajlfWmtaLURFQWNKZzMzaUFnMnVoc1pJQTc1aEdlWHB2M0xBVzFNUGtvdm54MU1ickxTa3UzYjJ5OWZzY1RhU1NlZWlvWFVRYnU?oc=5
 
-🚀 NASA and Johns Hopkins developing digital twin for tougher 3D printed parts
-Teams from NASA’s Langley Research Center and Johns Hopkins University are working together to develop a digital twin computer model that will help predict when and where microstructure flaws occur in 3D printed...
-Through a five-year agreement, the partners are aiming to solve reliability issues that currently face 3D printed superalloy rocket and … The post NASA and Johns Hopkins developing digital twin for tougher 3D printed, reported by VoxelMatters on Dec 18, 2026.
-🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/nasa-johns-hopkins-2-150x150.jpg
-🔗 Read more: https://www.voxelmatters.com/nasa-and-johns-hopkins-developing-digital-twin-for-tougher-3d-printed-parts
+🖨 Axiloop MC8 hands-on — $1,499 eight-tool Klipper 3D printer undercuts Bambu Lab's H3C by $1,000 - Tom's Hardware
+Axiloop MC8 hands-on — $1,499 eight-tool Klipper 3D printer undercuts Bambu Lab's H3C by $1,000 Tom's Hardware
+Reported by Google News - 3D Printing on Dec 20, 2026.
+🔗 Read more: https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQzlaVnFXZXd6TVhGdEVRaFZIYS13SUFjT2NFdk9GYXpGcHJ0V3lYdVo3WkxqMml6akNCUERIOFcwanBDbnFxZ2tCQWRic1JYOElGWXlIU1ctcVZ5TlhnT1FMTzhja3JBdnlYc2pSQUluZUkwYkluM25wM2xOaFJ6RVBKSm9WdEdCV0tJRjRjTzVUQ2JpWENzdlkzSFdqWXZSMVJ4MzE4Uk8zaFNMNmc2MVdFSnEyX29pcVRMZ3hZYTRuN2I0c0R6N2RlOEpyQ3FoM1NZ?oc=5
 
 ---
 *Originally published at: https://www.quality3ds.com/*
-Big conversation driver today: "Cotton to Wright: Ban Chinese-Made 3D Printers from National Labs - SWARK Today" because it is exactly the kind of viral, debate-driving update that pulls strong community attention. Source: https://news.google.com/rss/articles/CBMimAFBVV95cUxPTEMzOS1pQXlmUUFlMDNsZnBBYVU2UExOcExaSzZPclJYczU1Sktyc1hHLTJ5ajZNc3U1eHg5YjRIcm55TVowcGFpcEZINjFVVEw1UW01UTNEbU5KcnEyNFBhXzlVcGxzaGlJNExudUxrSy1saVVvcFd6NHRBYVdnWDdtaHhLVWtmWDRRU0l6d1lsM3IxWDRXVw?oc=5 | Complete rundown: https://www.quality3ds.com/
+Today's pulse highlight is "Axiloop MC8 hands-on — $1,499 eight-tool Klipper 3D printer undercuts Bambu Lab's H3C by $1,000 - Tom's Hardware" because it highlights where practical 3D printing innovation is moving next. Story link: https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQzlaVnFXZXd6TVhGdEVRaFZIYS13SUFjT2NFdk9GYXpGcHJ0V3lYdVo3WkxqMml6akNCUERIOFcwanBDbnFxZ2tCQWRic1JYOElGWXlIU1ctcVZ5TlhnT1FMTzhja3JBdnlYc2pSQUluZUkwYkluM25wM2xOaFJ6RVBKSm9WdEdCV0tJRjRjTzVUQ2JpWENzdlkzSFdqWXZSMVJ4MzE4Uk8zaFNMNmc2MVdFSnEyX29pcVRMZ3hZYTRuN2I0c0R6N2RlOEpyQ3FoM1NZ?oc=5 | Full pulse: https://www.quality3ds.com/
