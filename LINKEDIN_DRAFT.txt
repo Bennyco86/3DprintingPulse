@@ -1,52 +1,51 @@
-﻿# 3D PRINTING PULSE #349 - 2026-12-22
+﻿# 3D PRINTING PULSE #350 - 2026-12-23
 
-📷 VoxelMatters Reviews: Revopoint MetroY Ultra, metrology for the rest of us
-The MetroY Ultra is Revopoint‘s most measurement-focused 3D scanner so far.
-It’s a wireless handheld and desktop device that puts multi-line blue laser scanning and full-field structured light in a single 450 g body, reported by VoxelMatters on Dec 21, 2026.
-🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/metro-Y-ultra-revopoint-3D-scanner-review-150x150.jpg
-🔗 Read more: https://www.voxelmatters.com/voxelmatters-reviews-revopoint-metroy-ultra-metrology-for-the-rest-of-us
+🔥 Senator Cotton urges DOE to ban Chinese-made 3D printers as Pentagon AM restrictions take effect
+Senator Tom Cotton (R-Arkansas) has asked Energy Secretary Chris Wright to ban Chinese-made 3D printers from Department of Energy (DOE) facilities, including the national laboratories that maintain the U.S.
+nuclear weapons stockpile, reported by 3D Printing Industry on Dec 22, 2026.
+🖼️ Image: https://3dprintingindustry.com/app/uploads/2025/07/The-Pentagon.-Photo-via-the-United-States-Department-of-Defense.png
+🔗 Read more: https://3dprintingindustry.com/news/senator-cotton-urges-doe-to-ban-chinese-made-3d-printers-as-pentagon-am-restrictions-take-effect-290520
 
-📷 Ecoglow Invests in New Robot and 3D Scanner Businesses... A "Two-Track" Push to Resume Trading and Improve Earnings - 아시아경제
-Ecoglow Invests in New Robot and 3D Scanner Businesses...
-A "Two-Track" Push to Resume Trading and Improve Earnings 아시아경제, reported by Google News - 3D Scanners on Dec 21, 2026.
-🔗 Read more: https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCdy1RUFkxWFpTS0tIM2ZFR3RfaEh2WE9ESzlwZVA3cXdoRGIwMm1mWGhxVldTX2FCRGZXMllETGs0TW5JX2l3QkFsdW42akNDWGptQlNMWmMyUkZxM2p6MnctUjE?oc=5
+📷 FABVIA M1 PRO, a Setup-Free UV Laser Engraver with Built-in 3D Scanner - All3DP
+FABVIA M1 PRO, a Setup-Free UV Laser Engraver with Built-in 3D Scanner All3DP
+Reported by Google News - 3D Scanners on Dec 22, 2026.
+🔗 Read more: https://news.google.com/rss/articles/CBMilgFBVV95cUxQaUQ2MHU2UmJVZWdLMVB0VC1vdnlvRFdhNWJHZzlRWHN3dDI5Z2FXeE1hWWJlN2hfMWFzVlRlTkVQd29qem9aUzNTWU1zRG9qY0ZvRDdqS1NxdmhBVkQtX09YQnRLZ1gxNnRmb05WZHdnRjkxOEZXaWdCOFRwdS1ySldhT2FrYl9RVGdyYmM2R05Xb1I3ekE?oc=5
 
-💻 Through Everything (999): hingeless 3D printed eyewear
-Sweet’n Savoury, a design studio based in Maribor, Slovenia, has created a pair of hingeless performance sunglasses.
-The eyewear frames, called Through Everything (999), are made as a single piece using desktop FFF 3D printing and glass-fiber-reinforced nylon (PA6-GF), reported by VoxelMatters on Dec 21, 2026.
-🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/sns-sunglasses-2-150x150.jpeg
-🔗 Read more: https://www.voxelmatters.com/through-everything-999-hingeless-3d-printed-eyewear
+📷 New EUR 1.5 mil 3D scanner at Podgorica Airport still awaiting regulatory approval, further testing required - CdM
+New EUR 1.5 mil 3D scanner at Podgorica Airport still awaiting regulatory approval, further testing required CdM
+Reported by Google News - 3D Scanners on Dec 22, 2026.
+🔗 Read more: https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYktNc1dVVzVRWDZDYkdZdy0xRGR3Mm5GUS1xel9IWm5DdWtTRnc2dE5BWG5HZFR6RXkyWURBd3ZESDNlVkJfVE1BSEFobnU1dXpBZWRqVXd2WjlUN2xMenpEY0NWaWh2SzJ2cE00ZFppZnRGRWxSU0E1SkVaRGlTa2Fac2hZLXk1d09ZVFpRWUlnRWcxNm1hTXV2cE5qRW9IMEdrd2JHS0xpNkl1dDdCQmxpOXh3T2RUZGxsTXJISk1tQTUzNzlLS0k5WUFSaU52?oc=5
 
-🖨 AM's Defining Moments #21: Bambu Lab changes the game
-Chinese desktop machines dominate sales.
-Reported by TCT Magazine on Dec 21, 2026.
-🖼️ Image: https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/AM---s-Defining-Moments--11--1.png
-🔗 Read more: https://www.tctmagazine.com/ams-defining-moments-21-bambu-lab-changes-the-game
+💻 DISCMAM project validates on-site repair &amp; spare parts approach for European defence sector
+Earlier this month, the partners gathered at Fieldmade's facilities in Oslo, Norway, to present their results and perform a live demonstration of their end-to-end digital approach to component repair and spare parts...
+Reported by TCT Magazine on Dec 22, 2026.
+🖼️ Image: https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/DISCMAM-Project-Final-Meeting-2048x1536.png
+🔗 Read more: https://www.tctmagazine.com/discmam-project-validates-on-site-repair-spare-parts-approach-for-european-defence-sector
 
-🖨 Two-metre Nikon SLM Solutions NXG system being developed for DOW may be made more widely available
-Nikon Advanced Manufacturing is developing multiple two-metre Z-height Nikon SLM Solutions laser powder bed fusion systems to support the production of Tomahawk Land Attack Missile (TLAM) mid-bodies.
-Reported by TCT Magazine on Dec 21, 2026.
-🖼️ Image: https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/7-questions-wp-lp.png
-🔗 Read more: https://www.tctmagazine.com/two-metre-nikon-slm-solutions-nxg-system-being-developed-for-dow-may-be-made-more-widely-available
+🖨 ASTRO America awarded contract to support US Army adoption of large-scale additive manufacturing
+The project marks the culmination of several years of work by both ASTRO and the Army to develop and deliver large-scale metal additive manufacturing technology for key military applications.
+Reported by TCT Magazine on Dec 22, 2026.
+🖼️ Image: https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/ASTRO-1.png
+🔗 Read more: https://www.tctmagazine.com/astro-america-awarded-contract-to-support-us-army-adoption-of-large-scale-additive-manufacturing
 
-💻 AM's Defining Moments: Wildcard Choice - LEGO’s first 3D-printed retail element
-As chosen by Oliver Johnson, Editor, Med-Tech Insights
-Reported by TCT Magazine on Dec 21, 2026.
-🖼️ Image: https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/AM---s-Defining-Moments--13--1.png
-🔗 Read more: https://www.tctmagazine.com/ams-defining-moments-wildcard-choice-legos-first-3d-printed-retail-element
+🖨 3D Printing Industry review of the year: February 2026
+Nikon’s near-¥90 billion impairment charge, mostly against its additive manufacturing business, put the financial assumptions behind industrial metal printing under scrutiny in February.
+Revised cash-flow expectations no longer supported the carrying values of goodwill and intangible assets following its acquisition of SLM Solutions, reported by 3D Printing Industry on Dec 22, 2026.
+🖼️ Image: https://3dprintingindustry.com/app/uploads/2026/12/Nikon-SLM-Solutions-launch-the-Mach-X-at-Formnext-2026.-Photo-by-Michael-Petch-360x240.jpg
+🔗 Read more: https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-february-2026-290548
 
-💻 Lincsolution and Hanwha Ocean to 3D Print Discontinued Parts for Naval Ships and Submarines
-South Korean 3D printing company Lincsolution and shipbuilder Hanwha Ocean have agreed to work together on applying additive manufacturing (AM) to the maintenance, repair, and overhaul (MRO) of naval ships and...
-The memorandum of understanding (MOU) was signed on December 11 and announced on December 15, reported by 3D Printing Industry on Dec 21, 2026.
-🖼️ Image: https://3dprintingindustry.com/app/uploads/2026/12/naval-parts-360x240.jpg
-🔗 Read more: https://3dprintingindustry.com/news/lincsolution-and-hanwha-ocean-to-3d-print-discontinued-parts-for-naval-ships-and-submarines-290491
+🖨 AMinsider: VulcanForms’ Garrett Hawkins on Going from One Machine to Hundreds
+Has the same recipe ever turned out differently in another oven?
+Garrett Hawkins sees exactly the same challenge in metal additive manufacturing, reported by 3D Natives on Dec 22, 2026.
+🖼️ Image: https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/AMINSIDER-Podcast-Banner-Cover-Email-Article-E.3-EN.jpg
+🔗 Read more: https://www.3dnatives.com/en/aminsider-vulcanforms-garrett-hawkins-aminsider-22122026
 
-💻 University West and Cailabs demonstrate direction-independent wire DED
-Researchers at University West in Trollhättan, Sweden, in collaboration with beam-shaping specialist Cailabs, have demonstrated a wire-fed laser directed energy deposition process in which deposition behaves...
-Using Cailabs’ patent-pending CANUNDA-DED optic, the team fed wire through the center of the laser beam and built a closed square wall with comparable … The post University West and Cailabs demonstrate, reported by VoxelMatters on Dec 21, 2026.
-🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/Laser-beam-directional-02-150x150.jpg
-🔗 Read more: https://www.voxelmatters.com/university-west-and-cailabs-demonstrate-direction-independent-wire-ded
+🖨 2027 Outlook &amp; Predictions: Industrial Metal Additive Manufacturing
+Metal 3D printing is in the driver’s seat right now.
+Especially laser powder bed fusion (LPBF), with record orders, is growing quickly, reported by 3DPrint.com on Dec 22, 2026.
+🖼️ Image: https://3dprint.com/wp-content/uploads/2026/11/VulcanForms-Production-Floor-in-Devens-Massachusetts-1024x819.png
+🔗 Read more: https://3dprint.com/337737/2027-outlook-predictions-industrial-metal-additive-manufacturing
 
 ---
 *Originally published at: https://www.quality3ds.com/*
-If you only open one story from today, make it "AM's Defining Moments #21: Bambu Lab changes the game" because it highlights where practical 3D printing innovation is moving next. Direct link: https://www.tctmagazine.com/ams-defining-moments-21-bambu-lab-changes-the-game | Full coverage: https://www.quality3ds.com/
+The story setting the tone today is "Senator Cotton urges DOE to ban Chinese-made 3D printers as Pentagon AM restrictions take effect" because it is exactly the kind of viral, debate-driving update that pulls strong community attention. Read it here: https://3dprintingindustry.com/news/senator-cotton-urges-doe-to-ban-chinese-made-3d-printers-as-pentagon-am-restrictions-take-effect-290520 | Full pulse: https://www.quality3ds.com/
