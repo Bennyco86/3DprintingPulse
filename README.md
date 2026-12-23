@@ -2,53 +2,55 @@
 
 ## Latest Pulse
 <!-- PULSE:START -->
-### 3D PRINTING PULSE #350 - 2026-12-23
+### 3D PRINTING PULSE #351 - 2026-12-24
 
-🔥 Senator Cotton urges DOE to ban Chinese-made 3D printers as Pentagon AM restrictions take effect
-Senator Tom Cotton (R-Arkansas) has asked Energy Secretary Chris Wright to ban Chinese-made 3D printers from Department of Energy (DOE) facilities, including the national laboratories that maintain the U.S.
-nuclear weapons stockpile, reported by 3D Printing Industry on Dec 22, 2026.
-Image ? https://3dprintingindustry.com/app/uploads/2025/07/The-Pentagon.-Photo-via-the-United-States-Department-of-Defense.png
-Read more ? https://3dprintingindustry.com/news/senator-cotton-urges-doe-to-ban-chinese-made-3d-printers-as-pentagon-am-restrictions-take-effect-290520
+🔥 Pentagon Memo Blocks Purchases of Certain Foreign-Linked 3D Printers, With Three Exceptions
+Department of War (DOW) has told its contracting officers how to apply the ban on 3D printers tied to China, Russia, Iran, or North Korea.
+A memo signed on December 16, 2026, halts covered purchases immediately and requires any office seeking an exception to identify it in its requirements package, reported by 3D Printing Industry on Dec 23, 2026.
+Image ? https://3dprintingindustry.com/app/uploads/2026/12/1000w_q95-360x240.jpg
+Read more ? https://3dprintingindustry.com/news/pentagon-memo-blocks-purchases-of-certain-foreign-linked-3d-printers-with-three-exceptions-290653
 
-📷 FABVIA M1 PRO, a Setup-Free UV Laser Engraver with Built-in 3D Scanner - All3DP
-FABVIA M1 PRO, a Setup-Free UV Laser Engraver with Built-in 3D Scanner All3DP
-Reported by Google News - 3D Scanners on Dec 22, 2026.
-Read more ? https://news.google.com/rss/articles/CBMilgFBVV95cUxQaUQ2MHU2UmJVZWdLMVB0VC1vdnlvRFdhNWJHZzlRWHN3dDI5Z2FXeE1hWWJlN2hfMWFzVlRlTkVQd29qem9aUzNTWU1zRG9qY0ZvRDdqS1NxdmhBVkQtX09YQnRLZ1gxNnRmb05WZHdnRjkxOEZXaWdCOFRwdS1ySldhT2FrYl9RVGdyYmM2R05Xb1I3ekE?oc=5
+📷 SHINING 3D to highlight metrology and EINSTAR scanners at CES 2027
+SHINING 3D is preparing to exhibit under two brands at CES 2027 in Las Vegas, with its metrology scanners and its EINSTAR range in separate booths on different campuses.
+The show—scheduled for January 6–9, 2027—will see SHINING 3D’s metrology business present at Booth 6376 in the West Hall of the Las Vegas Convention Center, and … The post SHINING 3D to highlight metrology and, reported by VoxelMatters on Dec 23, 2026.
+Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/Shining-3D-CES-2027-03-150x150.jpg
+Read more ? https://www.voxelmatters.com/shining-3d-to-highlight-metrology-and-einstar-scanners-at-ces-2027
 
-📷 New EUR 1.5 mil 3D scanner at Podgorica Airport still awaiting regulatory approval, further testing required - CdM
-New EUR 1.5 mil 3D scanner at Podgorica Airport still awaiting regulatory approval, further testing required CdM
-Reported by Google News - 3D Scanners on Dec 22, 2026.
-Read more ? https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYktNc1dVVzVRWDZDYkdZdy0xRGR3Mm5GUS1xel9IWm5DdWtTRnc2dE5BWG5HZFR6RXkyWURBd3ZESDNlVkJfVE1BSEFobnU1dXpBZWRqVXd2WjlUN2xMenpEY0NWaWh2SzJ2cE00ZFppZnRGRWxSU0E1SkVaRGlTa2Fac2hZLXk1d09ZVFpRWUlnRWcxNm1hTXV2cE5qRW9IMEdrd2JHS0xpNkl1dDdCQmxpOXh3T2RUZGxsTXJISk1tQTUzNzlLS0k5WUFSaU52?oc=5
+📷 3D printing keeps festive train running at Honolulu Zoo
+Oceanit used 3D scanning to digitise the original key and within a few hours, was able to 3D print a set of spares to make sure the train keeps running.
+Reported by TCT Magazine on Dec 23, 2026.
+Image ? https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/Train-Keys.jpg
+Read more ? https://www.tctmagazine.com/3d-printing-keeps-festive-train-running-at-honolulu-zoo
 
-💻 DISCMAM project validates on-site repair & spare parts approach for European defence sector
-Earlier this month, the partners gathered at Fieldmade's facilities in Oslo, Norway, to present their results and perform a live demonstration of their end-to-end digital approach to component repair and spare parts...
-Reported by TCT Magazine on Dec 22, 2026.
-Image ? https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/DISCMAM-Project-Final-Meeting-2048x1536.png
-Read more ? https://www.tctmagazine.com/discmam-project-validates-on-site-repair-spare-parts-approach-for-european-defence-sector
+💻 AIRION uses AM to adapt its AIRUS relief system for U-2 pilots
+AIRION has used additive manufacturing to modify its Advanced Inflight Relief Urination System (AIRUS) for female U-2 Dragon Lady pilots at Beale Air Force Base, California.
+The system is used by pilots who fly in full-pressure suits at altitudes above 21,300 meters on missions that can exceed 10 hours, reported by VoxelMatters on Dec 23, 2026.
+Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/in-flight-bladder-relief-01-150x150.jpg
+Read more ? https://www.voxelmatters.com/airion-uses-am-to-adapt-its-airus-relief-system-for-u-2-pilots
 
-🖨 ASTRO America awarded contract to support US Army adoption of large-scale additive manufacturing
-The project marks the culmination of several years of work by both ASTRO and the Army to develop and deliver large-scale metal additive manufacturing technology for key military applications.
-Reported by TCT Magazine on Dec 22, 2026.
-Image ? https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/ASTRO-1.png
-Read more ? https://www.tctmagazine.com/astro-america-awarded-contract-to-support-us-army-adoption-of-large-scale-additive-manufacturing
+🖨 Mastrex and Autodesk collaborate to simplify metal 3D printing workflows
+Metal additive manufacturing company Mastrex has announced a collaboration with design and manufacturing software developer Autodesk to introduce Fusion and Netfabb compatibility across its MX Series laser powder bed...
+Announced during Formnext 2026, the collaboration aims to simplify the transition from digital design to metal part production, reducing software-related barriers to […], reported by 3D Printing Industry on Dec 23, 2026.
+Image ? https://3dprintingindustry.com/app/uploads/2026/12/image-4183ce2c-360x240.png
+Read more ? https://3dprintingindustry.com/news/mastrex-and-autodesk-collaborate-to-simplify-metal-3d-printing-workflows-290191
 
-🖨 3D Printing Industry review of the year: February 2026
-Nikon’s near-¥90 billion impairment charge, mostly against its additive manufacturing business, put the financial assumptions behind industrial metal printing under scrutiny in February.
-Revised cash-flow expectations no longer supported the carrying values of goodwill and intangible assets following its acquisition of SLM Solutions, reported by 3D Printing Industry on Dec 22, 2026.
-Image ? https://3dprintingindustry.com/app/uploads/2026/12/Nikon-SLM-Solutions-launch-the-Mach-X-at-Formnext-2026.-Photo-by-Michael-Petch-360x240.jpg
-Read more ? https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-february-2026-290548
+🖨 AM's Defining Moments #23: Industry consolidation brings about an M&A saga
+Stratasys tries to acquire Desktop Metal, Nano Dimension tries to acquire Stratasys, 3D Systems tries to get in on the act, and in the end, Desktop Metal ends up a Nano business.
+Reported by TCT Magazine on Dec 23, 2026.
+Image ? https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/AM---s-Defining-Moments--13-.png
+Read more ? https://www.tctmagazine.com/ams-defining-moments-23-industry-consolidation-brings-about-an-m-a-saga
 
-🖨 AMinsider: VulcanForms’ Garrett Hawkins on Going from One Machine to Hundreds
-Has the same recipe ever turned out differently in another oven?
-Garrett Hawkins sees exactly the same challenge in metal additive manufacturing, reported by 3D Natives on Dec 22, 2026.
-Image ? https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/AMINSIDER-Podcast-Banner-Cover-Email-Article-E.3-EN.jpg
-Read more ? https://www.3dnatives.com/en/aminsider-vulcanforms-garrett-hawkins-aminsider-22122026
+🖨 Airbus A320 has its first 3D printed PA 2241 FR part
+Airbus Atlantic, a subsidiary of Airbus Group that specializes in the production of aerostructures and aircraft seats, recently worked with Materialise to redesign and 3D print a drainage system for the Airbus A320...
+The system, originally made of five metal components, was not only consolidated into a single structure but was converted from mostly … The post Airbus A320 has its first 3D printed PA 2241 FR part appeared first on, reported by VoxelMatters on Dec 22, 2026.
+Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/3d-printed-sls-pa12-airbus-door-sill-drainage-dark-background-150x150.jpeg
+Read more ? https://www.voxelmatters.com/airbus-a320-has-its-first-3d-printed-pa-2241-fr-part
 
-🖨 2027 Outlook & Predictions: Industrial Metal Additive Manufacturing
-Metal 3D printing is in the driver’s seat right now.
-Especially laser powder bed fusion (LPBF), with record orders, is growing quickly, reported by 3DPrint.com on Dec 22, 2026.
-Image ? https://3dprint.com/wp-content/uploads/2026/11/VulcanForms-Production-Floor-in-Devens-Massachusetts-1024x819.png
-Read more ? https://3dprint.com/337737/2027-outlook-predictions-industrial-metal-additive-manufacturing
+🖨 China exports 7.71 million 3D printers in 11 months, nearly twice the year-earlier total
+China exported 7.71 million 3D printers in the first 11 months of 2026 (+95.2% year on year), with a combined value of RMB 20.08 billion (approximately $2.9 billion, +103.9%), according to data from the General...
+November alone accounted for 900,000 machines worth RMB 2.55 billion, reported by VoxelMatters on Dec 22, 2026.
+Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/Infinite-3D-Printer-Factory-Aisle-150x150.jpg
+Read more ? https://www.voxelmatters.com/china-exports-7-71-million-3d-printers-in-11-months-nearly-twice-the-year-earlier-total
 <!-- PULSE:END -->
 
 This repo hosts the latest Quality3Ds Daily Pulse.
