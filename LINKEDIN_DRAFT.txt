@@ -1,48 +1,48 @@
-﻿# 3D PRINTING PULSE #355 - 2026-12-28
+﻿# 3D PRINTING PULSE #356 - 2026-12-29
 
-📷 Metal AM, not just for the impossible parts
-At the recent Technologies Avancées de Fabrication (TAF) symposium held at HEPIA University in Geneva, Switzerland, specialists from across industry and academia came together to discuss the latest in advanced...
-In the latter camp, Fabio di Falco, the 3D Metal Print Business Manager at … The post Metal AM, not just for the impossible parts appeared first on VoxelMatters - The heart of additive manufacturing.
-🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/Legor-metal-AM-ebook-December-2026_01-150x150.jpg
-🔗 Read more: https://www.voxelmatters.com/metal-am-not-just-for-the-impossible-parts
+🔥 3D printer manufacturer Genera enters bankruptcy proceedings in Austria - 3d adept
+3D printer manufacturer Genera enters bankruptcy proceedings in Austria 3d adept
+Reported by Google News - 3D Printing on Dec 28, 2026.
+🔗 Read more: https://news.google.com/rss/articles/CBMif0FVX3lxTE1fV25vaVdoTGxiVDYyUUtXc2JjY0picU5kMU90aWw0QVJvVm9NSnlUUlhwN2JTV2x6SnV4T0VucEJqdkJ6RjlzWDRtTldZNlY2dnNsdElsU0RCeGlIUnZtbVJ1YVZMY1BsR2plMExkUEJpSXZTLUoxQzUwSXphWTQ?oc=5
 
-📷 This Handheld 3D Scanner Could Replace Several Specialized Scanners - Yanko Design
-This Handheld 3D Scanner Could Replace Several Specialized Scanners Yanko Design
-Reported by Google News - 3D Scanners on Dec 27, 2026.
-🔗 Read more: https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOHJvdVlfdmw4LVIwcFBKYkN0UGh0RmJ0V1dwc3VSNFlQbkJweGxQRFFPdU9MeWQ1ejR3ZmtPN29tejdBLW1BNk1scE9YeGpYRm1hWm85OWsyNm1nVE8ydGRhNmhFN2V3djdKRHRMYXBHVnRFWTU0TG1XSnJDdzlPd1FLTnhmVVE5NzU1NzVXY25GQkpxX1k1TlZXOFN3OTlZa2Q3d3VxSW1qSlHSAbABQVVfeXFMTlZaeWVnZ3NzOGFJME5OS0NMWmcxS0RKZHczSTB4dlNpU29IYlppZ1JPeEJHTHg4akpuWlVCY2szblE2ZFYwWVFuVFlUX0xPRVhuWmwyMEVRMXVnOFpTdTNIeHlPd3RCVUtfRklyOWxsUVVBcnBRSERKVTN3ME5scmVhQ0FaOVhYZWkwTm9tMXNPWF84MDNVLTg3aWhIUUZiNU5EY0JtMlhRRnkxNFlpOEI?oc=5
+🖨 Flashforge Creator 5 Pro Review: A Tool-Changing 3D Printer With Room to Grow - PCMag
+Flashforge Creator 5 Pro Review: A Tool-Changing 3D Printer With Room to Grow PCMag
+Reported by Google News - 3D Printing on Dec 29, 2026.
+🔗 Read more: https://news.google.com/rss/articles/CBMiZEFVX3lxTE03VVFxMURYd1hPcHpRWERiYkppNVBQWk1VVF82WnFiZldDN2V2Rk1MVmxZa1UxNUJLYjJmcFpfdExORWxiMmRlNFQtQVZ6RHVfOGtlYjBnUG9HMElXWUNNd3o0cjE?oc=5
 
-💻 U.S. Navy commands team up to 3D print 18 fittings for aircraft carrier
-In another use case example of the U.S.
-Navy using additive manufacturing in its daily maintenance workflows, commands have completed a joint AM project that produced 18 copper-nickel fittings for repairs to the chilled water piping system aboard the, reported by VoxelMatters on Dec 26, 2026.
-🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/USS-Gerald-R-Ford-AM-use-case-01-150x150.jpg
-🔗 Read more: https://www.voxelmatters.com/u-s-navy-commands-team-up-to-3d-print-18-fittings-for-aircraft-carrier
+🚨 Elegoo to Launch Saturn 5 Ultra and Show a Four-Head 3D Printer at CES 2027 - Gizmo Times
+Elegoo to Launch Saturn 5 Ultra and Show a Four-Head 3D Printer at CES 2027 Gizmo Times
+Reported by Google News - New Printer Releases on Dec 28, 2026.
+🔗 Read more: https://news.google.com/rss/articles/CBMijgFBVV95cUxONVZfSEw1ZDY4Y01xQ0Y2R29jbDF1bXI3VHFCMnBLeGt4eWxfZmF5NkhER3NCMlB3N01LcFJxR29UVi1jeEFlU0JkWDNmZVRZclA0djdLa3FMSHIxUUJMYXN0RzFnS0hrTzdCc2R5UVd0MU81RHNtem5KNXEtN3JWdUhiRGdXVEdpejdjZG5n?oc=5
 
-🖨 ASTRO America wins Army helicopter parts sub-contract
-The Applied Science and Technology Research Organization of America (ASTRO America) has secured a subcontract to help the U.S.
-Army adapt large-scale metal additive manufacturing for helicopter sustainment, reported by VoxelMatters on Dec 27, 2026.
-🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/ASTRO-America-150x150.jpg
-🔗 Read more: https://www.voxelmatters.com/astro-america-wins-army-helicopter-parts-sub-contract
+📷 See How 3D Scanning Has Changed the Fabrication Game - Hagerty
+See How 3D Scanning Has Changed the Fabrication Game Hagerty
+Reported by Google News - 3D Printing on Dec 28, 2026.
+🔗 Read more: https://news.google.com/rss/articles/CBMipwFBVV95cUxPeUlqdG10TFR1S0FFbTZvcWhMWTFUOU9ZQlRvSkt6a2tuZzJUN2pxbkpmcUkxcVZkSmsya241bUxUM2VlTnlWOElKVG1IZnJWajc1ZjJCYWZoUFhRZ3hJNFNyQ0JuV2tsYzdQdk4zUTRWbm4zcE5IekNyZTVjcDhQU2ZuaUlVZm9tTUFoblAzY09OSDJUQ2V5ZlFIcGNpM0puTjJWODB0dw?oc=5
 
-🖨 YouTuber Builds a $60,000 Porsche GT3 RS Replica Using a 3D Printer - Autoblog
-YouTuber Builds a $60,000 Porsche GT3 RS Replica Using a 3D Printer Autoblog
-Reported by Google News - 3D Printing on Dec 27, 2026.
-🔗 Read more: https://news.google.com/rss/articles/CBMioAFBVV95cUxNdUQ2VjE4NWJNNjVodld0Y2FfWWk5QzFsLVg4WVQ2X19lSmR2Zmx4ek5kbDdMTF9zS2xVbXl4bldkNmZuNFp3R3RwRlk5d2JET2FobmNLSmp6TktCRXFWYk43QWViMmVQNjRiM2xHcHpjMDFtSlBUeS1ZOGpsazB0ZGhSOUEwMjk3Z1IyMTR1eTYwZGpRenNManVMNWljd2l5?oc=5
+💻 Caracol has the key to agile manufacturing
+The global manufacturing landscape is undergoing a shift.
+Once based on a centralized production model built for scale and the lowest unit cost, the manufacturing market and its supply chains are facing mounting pressure driven by geopolitical factors, tariffs, and other, reported by VoxelMatters on Dec 28, 2026.
+🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/Vipra-AM_02-150x150.jpeg
+🔗 Read more: https://www.voxelmatters.com/caracol-has-the-key-to-agile-manufacturing
 
-🖨 US Army’s Giant Metal 3D Printer Team Turns to Helicopter Parts - NextGen Defense
-US Army’s Giant Metal 3D Printer Team Turns to Helicopter Parts NextGen Defense
-Reported by Google News - 3D Printing on Dec 27, 2026.
-🔗 Read more: https://news.google.com/rss/articles/CBMilAFBVV95cUxOSjBxQklxTnRrTHR2b3ROT3ExQnhXTGlMT0RjbnB3a21udDVfRkdTSi1XYVdaTWdLZzMtNHhzVWVlMTJqdHRJM2RZOFdfamQyOFhLRHh0UzNFUzBxaGtSdHlnSXhfZF9KcC16LXE2Umh5a1paSjVlR3Q2TWF4d3c4UmI1eHBoOXFWc1FaNDVHWTAwdDZN?oc=5
+♻️ AEIP Patents Heated-Chamber Pellet 3D Printer for Short Fiber Compounds - CompositesWorld
+AEIP Patents Heated-Chamber Pellet 3D Printer for Short Fiber Compounds CompositesWorld
+Reported by Google News - 3D Printing on Dec 28, 2026.
+🔗 Read more: https://news.google.com/rss/articles/CBMirAFBVV95cUxNRzYtX2ZLZ19YMHZXMFdZVC12TmFfbFEyc2o4ajlTVjJPNzVXNGprSWhhOGk2N1d0WnpBTjgwNmVySGJrNTg5S2tCTFhqUFVBbV9mYW15a09ZcGozUzNha3luVXpGMTJjSnJEUnNxTlF2WUJvbm5fUUh1bzJKVG1kaWdnOVJnS1lIdzZHSDdtRkJmSWpXT2dDcngzdFBRNXNoVVpHRFV6bFZZU3Jr?oc=5
 
-🖨 Developer version of PancakeSlicer beats OrcaSlicer, Bambu Studio, and PrusaSlicer in computation time - 3Druck.com
-Developer version of PancakeSlicer beats OrcaSlicer, Bambu Studio, and PrusaSlicer in computation time 3Druck.com
-Reported by Google News - 3D Printing on Dec 26, 2026.
-🔗 Read more: https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaEE2OVBYdHV1SEJiUXIyaHE3SVJpb0lHWkJtN0U2S0xLVktQR2V4RW8ya19MY3ZPMUVrNkRYclRoSDQ4bVNZZ2k0T1lod1A1dHBLYzJEMXVNdVBlZVZqUENoYmlLbVdod0lYbVgydVhEYW1lMGpqMTREUThJVUl1RHJKeFEzMGxXZzluVnRNcG9Zc2JlT0dMSm1ZNnBEXzlqMTRXWXlFTTdNV0NzR2VIRnFfaUlHb3BQdDhPcXhVOTViMzQ3UHJ2QzJsbFBsRkx4WEVPN1Z5eXc?oc=5
+🖨 Munich subway stations being maintained with 3D printed spare parts
+Stadtwerke München GmbH (SWM), the municipally owned public services company of the city of Munich, has turned to digitized spare parts and additive manufacturing for the maintenance of movable glass partitions in...
+SWM is using EOS SLS printers, and has printed around 300 spare parts in 2026, reported by VoxelMatters on Dec 28, 2026.
+🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/eos-swm-3-150x150.jpeg
+🔗 Read more: https://www.voxelmatters.com/munich-subway-stations-being-maintained-with-3d-printed-spare-parts
 
-🖨 Bambu Lab 3D Printer Authorization Controls and AGPL Dispute Explained - Windows Forum
-Bambu Lab 3D Printer Authorization Controls and AGPL Dispute Explained Windows Forum
-Reported by Google News - 3D Printing on Dec 26, 2026.
-🔗 Read more: https://news.google.com/rss/articles/CBMirAFBVV95cUxQT2RiMjFGVUJOOHhvQ0RPZFBQUDlFTkx4cTdRZjhnNVk4UnB5U1ZaQnJlYmgwa1dEOGFwQ3Q4ZHZfdmZyUHB5aHUxX2pZSFlYejBCWWwxYTZZV0tKQkJ6b0xURl9mVE9uQ0V6dGg1b2pnTC1Cdmp3MFFmZXJGRGFKNzZxVEREVG95UmZMWXBYeHpZR2NZTUJlWTlQM1hQM0NUbHB1aHhqQ2t1TG1v?oc=5
+🖨 Continuum Powders to advance Argos toward production in 2027 after 2026 powder output gains
+Continuum Powders will spend 2027 moving its new Argos Melt-to-Powder Atomization Platform toward production, expanding its existing manufacturing capabilities and helping customers bring more applications into...
+CEO Jon Cozens set out the priorities on December 21 in a review of 2026, a year in which the Houston-based metal powder producer raised its nickel … The post Continuum Powders to advance Argos toward production in, reported by VoxelMatters on Dec 28, 2026.
+🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/argos-render-150x150.webp
+🔗 Read more: https://www.voxelmatters.com/continuum-powders-to-advance-argos-toward-production-in-2027-after-2026-powder-output-gains
 
 ---
 *Originally published at: https://www.quality3ds.com/*
-The story setting the tone today is "Developer version of PancakeSlicer beats OrcaSlicer, Bambu Studio, and PrusaSlicer in computation time - 3Druck.com" because it highlights where practical 3D printing innovation is moving next. Read it here: https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaEE2OVBYdHV1SEJiUXIyaHE3SVJpb0lHWkJtN0U2S0xLVktQR2V4RW8ya19MY3ZPMUVrNkRYclRoSDQ4bVNZZ2k0T1lod1A1dHBLYzJEMXVNdVBlZVZqUENoYmlLbVdod0lYbVgydVhEYW1lMGpqMTREUThJVUl1RHJKeFEzMGxXZzluVnRNcG9Zc2JlT0dMSm1ZNnBEXzlqMTRXWXlFTTdNV0NzR2VIRnFfaUlHb3BQdDhPcXhVOTViMzQ3UHJ2QzJsbFBsRkx4WEVPN1Z5eXc?oc=5 | Full pulse: https://www.quality3ds.com/
+Today's standout topic: "Elegoo to Launch Saturn 5 Ultra and Show a Four-Head 3D Printer at CES 2027 - Gizmo Times" because it is exactly the kind of viral, debate-driving update that pulls strong community attention. Story: https://news.google.com/rss/articles/CBMijgFBVV95cUxONVZfSEw1ZDY4Y01xQ0Y2R29jbDF1bXI3VHFCMnBLeGt4eWxfZmF5NkhER3NCMlB3N01LcFJxR29UVi1jeEFlU0JkWDNmZVRZclA0djdLa3FMSHIxUUJMYXN0RzFnS0hrTzdCc2R5UVd0MU81RHNtem5KNXEtN3JWdUhiRGdXVEdpejdjZG5n?oc=5 | Explore more: https://www.quality3ds.com/
