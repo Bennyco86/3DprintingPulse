@@ -1,48 +1,53 @@
-﻿# 3D PRINTING PULSE #356 - 2026-12-29
+﻿# 3D PRINTING PULSE #357 - 2026-12-30
 
-🔥 3D printer manufacturer Genera enters bankruptcy proceedings in Austria - 3d adept
-3D printer manufacturer Genera enters bankruptcy proceedings in Austria 3d adept
-Reported by Google News - 3D Printing on Dec 28, 2026.
-🔗 Read more: https://news.google.com/rss/articles/CBMif0FVX3lxTE1fV25vaVdoTGxiVDYyUUtXc2JjY0picU5kMU90aWw0QVJvVm9NSnlUUlhwN2JTV2x6SnV4T0VucEJqdkJ6RjlzWDRtTldZNlY2dnNsdElsU0RCeGlIUnZtbVJ1YVZMY1BsR2plMExkUEJpSXZTLUoxQzUwSXphWTQ?oc=5
+💻 2026: A new era of multi-color 3D printing is here
+One of the big trends in consumer 3D printing this past year has been desktop multi-color 3D printing.
+The ability to print in full-color has of course existed for decades, with technologies like 3D Systems’ binder jet approach, Stratasys’ PolyJet process, and Mimaki’s full-color inkjet printing being used for a range, reported by VoxelMatters on Dec 29, 2026.
+🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/multi-color-3d-printing-150x150.jpg
+🔗 Read more: https://www.voxelmatters.com/2026-a-new-era-of-multi-color-3d-printing-is-here
 
-🖨 Flashforge Creator 5 Pro Review: A Tool-Changing 3D Printer With Room to Grow - PCMag
-Flashforge Creator 5 Pro Review: A Tool-Changing 3D Printer With Room to Grow PCMag
-Reported by Google News - 3D Printing on Dec 29, 2026.
-🔗 Read more: https://news.google.com/rss/articles/CBMiZEFVX3lxTE03VVFxMURYd1hPcHpRWERiYkppNVBQWk1VVF82WnFiZldDN2V2Rk1MVmxZa1UxNUJLYjJmcFpfdExORWxiMmRlNFQtQVZ6RHVfOGtlYjBnUG9HMElXWUNNd3o0cjE?oc=5
+🖨 DISCMAM project cuts repair time by about 64% in laser DED demo
+The DISCMAM consortium, wrapping up final validation of the European Defence Fund (EDF) project which ran from December 2023 to November 2026, has reported a reduction of approximately 64% in overall repair time...
+Project … The post DISCMAM project cuts repair time by about 64% in laser DED demo appeared first on VoxelMatters - The heart of additive manufacturing.
+🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/DISCMAM-01-150x150.jpg
+🔗 Read more: https://www.voxelmatters.com/discmam-project-cuts-repair-time-by-about-64-in-laser-ded-demo
 
-🚨 Elegoo to Launch Saturn 5 Ultra and Show a Four-Head 3D Printer at CES 2027 - Gizmo Times
-Elegoo to Launch Saturn 5 Ultra and Show a Four-Head 3D Printer at CES 2027 Gizmo Times
-Reported by Google News - New Printer Releases on Dec 28, 2026.
-🔗 Read more: https://news.google.com/rss/articles/CBMijgFBVV95cUxONVZfSEw1ZDY4Y01xQ0Y2R29jbDF1bXI3VHFCMnBLeGt4eWxfZmF5NkhER3NCMlB3N01LcFJxR29UVi1jeEFlU0JkWDNmZVRZclA0djdLa3FMSHIxUUJMYXN0RzFnS0hrTzdCc2R5UVd0MU81RHNtem5KNXEtN3JWdUhiRGdXVEdpejdjZG5n?oc=5
+🖨 3D Printing Industry review of the year: July 2026
+Almost two years after BigRep reached the Frankfurt Stock Exchange, three of its existing investors were preparing to take its printer business private.
+Our July analysis of BigRep’s proposed restructuring examined a plan approved by its management and supervisory boards on 29 June, reported by 3D Printing Industry on Dec 29, 2026.
+🖼️ Image: https://3dprintingindustry.com/app/uploads/2023/07/Nano-Dimension-offices-in-Munich.-Photo-by-Michael-Petch-1.jpg
+🔗 Read more: https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-july-2026-290793
 
-📷 See How 3D Scanning Has Changed the Fabrication Game - Hagerty
-See How 3D Scanning Has Changed the Fabrication Game Hagerty
-Reported by Google News - 3D Printing on Dec 28, 2026.
-🔗 Read more: https://news.google.com/rss/articles/CBMipwFBVV95cUxPeUlqdG10TFR1S0FFbTZvcWhMWTFUOU9ZQlRvSkt6a2tuZzJUN2pxbkpmcUkxcVZkSmsya241bUxUM2VlTnlWOElKVG1IZnJWajc1ZjJCYWZoUFhRZ3hJNFNyQ0JuV2tsYzdQdk4zUTRWbm4zcE5IekNyZTVjcDhQU2ZuaUlVZm9tTUFoblAzY09OSDJUQ2V5ZlFIcGNpM0puTjJWODB0dw?oc=5
+🖨 ASTRO America Wins Army Subcontract to Qualify Large-Scale 3D Printed Parts for Helicopter Sustainment
+The Applied Science and Technology Research Organization of America (ASTRO America), a nonprofit research institute and think tank, has received a subcontract to adapt large-scale metal additive manufacturing (metal...
+Army helicopter sustainment, reported by 3D Printing Industry on Dec 29, 2026.
+🖼️ Image: https://3dprintingindustry.com/app/uploads/2026/12/images-23-360x240.jpeg
+🔗 Read more: https://3dprintingindustry.com/news/astro-america-wins-army-subcontract-to-qualify-large-scale-3d-printed-parts-for-helicopter-sustainment-290812
 
-💻 Caracol has the key to agile manufacturing
-The global manufacturing landscape is undergoing a shift.
-Once based on a centralized production model built for scale and the lowest unit cost, the manufacturing market and its supply chains are facing mounting pressure driven by geopolitical factors, tariffs, and other, reported by VoxelMatters on Dec 28, 2026.
-🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/Vipra-AM_02-150x150.jpeg
-🔗 Read more: https://www.voxelmatters.com/caracol-has-the-key-to-agile-manufacturing
+🖨 EU Defense Project Cuts Part Repair Time by 64% With Robotic Metal 3D Printing
+The European Union-funded DISCMAM project has validated metal additive manufacturing (AM) systems intended for repairing equipment and producing spare parts during defense field operations.
+In one repair demonstration, the consortium reported cutting overall repair time by approximately 64% compared with a conventional manual workflow, reported by 3D Printing Industry on Dec 29, 2026.
+🖼️ Image: https://3dprintingindustry.com/app/uploads/2026/12/DISCMAM-Project-Final-Meeting-2048x1536-1-360x240.jpg
+🔗 Read more: https://3dprintingindustry.com/news/eu-defense-project-cuts-part-repair-time-by-64-with-robotic-metal-3d-printing-290814
 
-♻️ AEIP Patents Heated-Chamber Pellet 3D Printer for Short Fiber Compounds - CompositesWorld
-AEIP Patents Heated-Chamber Pellet 3D Printer for Short Fiber Compounds CompositesWorld
-Reported by Google News - 3D Printing on Dec 28, 2026.
-🔗 Read more: https://news.google.com/rss/articles/CBMirAFBVV95cUxNRzYtX2ZLZ19YMHZXMFdZVC12TmFfbFEyc2o4ajlTVjJPNzVXNGprSWhhOGk2N1d0WnpBTjgwNmVySGJrNTg5S2tCTFhqUFVBbV9mYW15a09ZcGozUzNha3luVXpGMTJjSnJEUnNxTlF2WUJvbm5fUUh1bzJKVG1kaWdnOVJnS1lIdzZHSDdtRkJmSWpXT2dDcngzdFBRNXNoVVpHRFV6bFZZU3Jr?oc=5
+🖨 Precixion and Purdue University sign metal 3D printing research agreement
+and Purdue University have signed a memorandum of understanding that sets a five-year framework for joint research in metal additive manufacturing.
+The agreement focuses on reactive materials such as magnesium, aluminum and titanium, and on refractory materials such as tungsten, reported by VoxelMatters on Dec 28, 2026.
+🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/Precixion-P300-150x150.jpg
+🔗 Read more: https://www.voxelmatters.com/precixion-and-purdue-university-sign-metal-3d-printing-research-agreement
 
-🖨 Munich subway stations being maintained with 3D printed spare parts
-Stadtwerke München GmbH (SWM), the municipally owned public services company of the city of Munich, has turned to digitized spare parts and additive manufacturing for the maintenance of movable glass partitions in...
-SWM is using EOS SLS printers, and has printed around 300 spare parts in 2026, reported by VoxelMatters on Dec 28, 2026.
-🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/eos-swm-3-150x150.jpeg
-🔗 Read more: https://www.voxelmatters.com/munich-subway-stations-being-maintained-with-3d-printed-spare-parts
+🖨 OENOFIL: The 3D Printing Filament That Gives Winemaking Leftovers a Second Life
+In southwestern France, not far from Bordeaux, the French company METAY 3D transforms grape pomace from estates into 3D printing filament.
+Its OENOFIL brand is produced variety by variety, and estate by estate, through an entirely French supply chain, reported by 3D Natives on Dec 28, 2026.
+🖼️ Image: https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/Oenofil_cover.jpg
+🔗 Read more: https://www.3dnatives.com/en/oenofil-the-3d-printing-filament-that-gives-winemaking-leftovers-a-second-life
 
-🖨 Continuum Powders to advance Argos toward production in 2027 after 2026 powder output gains
-Continuum Powders will spend 2027 moving its new Argos Melt-to-Powder Atomization Platform toward production, expanding its existing manufacturing capabilities and helping customers bring more applications into...
-CEO Jon Cozens set out the priorities on December 21 in a review of 2026, a year in which the Houston-based metal powder producer raised its nickel … The post Continuum Powders to advance Argos toward production in, reported by VoxelMatters on Dec 28, 2026.
-🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/argos-render-150x150.webp
-🔗 Read more: https://www.voxelmatters.com/continuum-powders-to-advance-argos-toward-production-in-2027-after-2026-powder-output-gains
+🖨 The $5,000 Metal Printer and the Next American Garage Revolution
+My best friend and I have spent the better part of the past ten years praying to whatever manufacturing gods will listen for a metal 3D printer that costs less...
+Reported by 3DPrint.com on Dec 28, 2026.
+🖼️ Image: https://3dprint.com/wp-content/uploads/2026/12/ML-fabricating-wind-generator-1024x768.jpg
+🔗 Read more: https://3dprint.com/339355/the-5000-metal-printer-and-the-next-american-garage-revolution
 
 ---
 *Originally published at: https://www.quality3ds.com/*
-Today's standout topic: "Elegoo to Launch Saturn 5 Ultra and Show a Four-Head 3D Printer at CES 2027 - Gizmo Times" because it is exactly the kind of viral, debate-driving update that pulls strong community attention. Story: https://news.google.com/rss/articles/CBMijgFBVV95cUxONVZfSEw1ZDY4Y01xQ0Y2R29jbDF1bXI3VHFCMnBLeGt4eWxfZmF5NkhER3NCMlB3N01LcFJxR29UVi1jeEFlU0JkWDNmZVRZclA0djdLa3FMSHIxUUJMYXN0RzFnS0hrTzdCc2R5UVd0MU81RHNtem5KNXEtN3JWdUhiRGdXVEdpejdjZG5n?oc=5 | Explore more: https://www.quality3ds.com/
+Today's pulse highlight is "2026: A new era of multi-color 3D printing is here" because it highlights where practical 3D printing innovation is moving next. Story link: https://www.voxelmatters.com/2026-a-new-era-of-multi-color-3d-printing-is-here | Full pulse: https://www.quality3ds.com/
