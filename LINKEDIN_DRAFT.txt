@@ -1,53 +1,51 @@
-﻿# 3D PRINTING PULSE #357 - 2026-12-30
+﻿# 3D PRINTING PULSE #358 - 2026-12-31
 
-💻 2026: A new era of multi-color 3D printing is here
-One of the big trends in consumer 3D printing this past year has been desktop multi-color 3D printing.
-The ability to print in full-color has of course existed for decades, with technologies like 3D Systems’ binder jet approach, Stratasys’ PolyJet process, and Mimaki’s full-color inkjet printing being used for a range, reported by VoxelMatters on Dec 29, 2026.
-🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/multi-color-3d-printing-150x150.jpg
-🔗 Read more: https://www.voxelmatters.com/2026-a-new-era-of-multi-color-3d-printing-is-here
+🔥 Firestorm Labs 3D Prints and Flies Two Unfamiliar Drones at Edwards Air Force Base
+Drone manufacturer Firestorm Labs has 3D printed, assembled and flown two aircraft it had never built before, using design files supplied without notice by the U.S.
+The company produced the fixed-wing drone and quadcopter with xCell, its deployable manufacturing system, during a one-week event at Edwards Air Force Base in California, reported by 3D Printing Industry on Dec 30, 2026.
+🖼️ Image: https://3dprintingindustry.com/app/uploads/2026/12/1798018756260-360x240.jpeg
+🔗 Read more: https://3dprintingindustry.com/news/firestorm-labs-3d-prints-and-flies-two-unfamiliar-drones-at-edwards-air-force-base-290804
 
-🖨 DISCMAM project cuts repair time by about 64% in laser DED demo
-The DISCMAM consortium, wrapping up final validation of the European Defence Fund (EDF) project which ran from December 2023 to November 2026, has reported a reduction of approximately 64% in overall repair time...
-Project … The post DISCMAM project cuts repair time by about 64% in laser DED demo appeared first on VoxelMatters - The heart of additive manufacturing.
-🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/DISCMAM-01-150x150.jpg
-🔗 Read more: https://www.voxelmatters.com/discmam-project-cuts-repair-time-by-about-64-in-laser-ded-demo
+🚨 For the Love of God Please Start a Print Farm
+Please, please just start a print farm.
+Just pretty please, reported by 3DPrint.com on Dec 30, 2026.
+🖼️ Image: https://3dprint.com/wp-content/uploads/2026/12/2-print-farm-rows-printers-1024x683.webp
+🔗 Read more: https://3dprint.com/339518/for-the-love-of-god-please-start-a-print-farm
 
-🖨 3D Printing Industry review of the year: July 2026
-Almost two years after BigRep reached the Frankfurt Stock Exchange, three of its existing investors were preparing to take its printer business private.
-Our July analysis of BigRep’s proposed restructuring examined a plan approved by its management and supervisory boards on 29 June, reported by 3D Printing Industry on Dec 29, 2026.
-🖼️ Image: https://3dprintingindustry.com/app/uploads/2023/07/Nano-Dimension-offices-in-Munich.-Photo-by-Michael-Petch-1.jpg
-🔗 Read more: https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-july-2026-290793
+📷 Revopoint MIRACO 2 Kickstarter Ends January 8: Tester Scans and a Closer Look at Revo Agents - https://3dprinting.com/
+Revopoint MIRACO 2 Kickstarter Ends January 8: Tester Scans and a Closer Look at Revo Agents https://3dprinting.com/
+Reported by Google News - 3D Scanners on Dec 30, 2026.
+🔗 Read more: https://news.google.com/rss/articles/CBMiekFVX3lxTE9YQi16U1dxT3BjQ3oxbF8tUzJhVlhmZFFJbGFPbm9lcmpUSktHVTVRYlZtd3ZKWFd1bS1BSXRPdERjZzRJQjYxZzhDTzNjZWZQSVJMeEpSUko0WndrZkZ0T0dMUWZZcGhvcXl4U0lsMzdzdHowVkRRSEF3?oc=5
 
-🖨 ASTRO America Wins Army Subcontract to Qualify Large-Scale 3D Printed Parts for Helicopter Sustainment
-The Applied Science and Technology Research Organization of America (ASTRO America), a nonprofit research institute and think tank, has received a subcontract to adapt large-scale metal additive manufacturing (metal...
-Army helicopter sustainment, reported by 3D Printing Industry on Dec 29, 2026.
-🖼️ Image: https://3dprintingindustry.com/app/uploads/2026/12/images-23-360x240.jpeg
-🔗 Read more: https://3dprintingindustry.com/news/astro-america-wins-army-subcontract-to-qualify-large-scale-3d-printed-parts-for-helicopter-sustainment-290812
+📷 From 3D Scan to Factory Fit in a Day: Custom Dash Speaker Mounts for a Volkswagen Van - All3DP
+From 3D Scan to Factory Fit in a Day: Custom Dash Speaker Mounts for a Volkswagen Van All3DP
+Reported by Google News - 3D Printing on Dec 30, 2026.
+🔗 Read more: https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU0NacUxNbVhnd1gxelVZZ2ZXbjJfUl8tVUdLOTByb2hzcFl3cXFWNEsycU5nTDUxV3hQdGxlMWNSTzQ3SHRKVXpTQmJPTEpvMWp5SXZXbWRvM21EV0hQMkRobjZjOWtGdDhyWmRLMDgwc0xRdnR6S2huU3oyMkVacnBjRW1lbl9lOWdPU18zdXAwOTJMU01PbzVEaFVLU0tCdUhfZ1RkN2xhZw?oc=5
 
-🖨 EU Defense Project Cuts Part Repair Time by 64% With Robotic Metal 3D Printing
-The European Union-funded DISCMAM project has validated metal additive manufacturing (AM) systems intended for repairing equipment and producing spare parts during defense field operations.
-In one repair demonstration, the consortium reported cutting overall repair time by approximately 64% compared with a conventional manual workflow, reported by 3D Printing Industry on Dec 29, 2026.
-🖼️ Image: https://3dprintingindustry.com/app/uploads/2026/12/DISCMAM-Project-Final-Meeting-2048x1536-1-360x240.jpg
-🔗 Read more: https://3dprintingindustry.com/news/eu-defense-project-cuts-part-repair-time-by-64-with-robotic-metal-3d-printing-290814
+💻 AIRION Reworks U-2 Pilot Relief System in Two Weeks with 3D Printing
+AIRION has used 3D printing to adapt an in-flight bladder relief system for U-2 pilots, returning a revised version to Beale Air Force Base, California, about two weeks after an initial two-day evaluation.
+Female pilots at the base are now assessing the equipment, reported by 3D Printing Industry on Dec 30, 2026.
+🖼️ Image: https://3dprintingindustry.com/app/uploads/2026/12/260715-F-IE966-1525-360x240.jpg
+🔗 Read more: https://3dprintingindustry.com/news/airion-reworks-u-2-pilot-relief-system-in-two-weeks-with-3d-printing-290772
 
-🖨 Precixion and Purdue University sign metal 3D printing research agreement
-and Purdue University have signed a memorandum of understanding that sets a five-year framework for joint research in metal additive manufacturing.
-The agreement focuses on reactive materials such as magnesium, aluminum and titanium, and on refractory materials such as tungsten, reported by VoxelMatters on Dec 28, 2026.
-🖼️ Image: https://www.voxelmatters.com/wp-content/uploads/2026/12/Precixion-P300-150x150.jpg
-🔗 Read more: https://www.voxelmatters.com/precixion-and-purdue-university-sign-metal-3d-printing-research-agreement
+🖨 3D Printing Industry review of the year: September 2026
+In September 2026, Japanese electronics group TDK agreed to buy metal 3D printing company Fabric8Labs for up to $400 million in cash.
+TDK’s venture arm had backed the San Diego company at the seed stage, reported by 3D Printing Industry on Dec 30, 2026.
+🖼️ Image: https://3dprintingindustry.com/app/uploads/2026/11/maxresdefault-360x240.jpg
+🔗 Read more: https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-september-2026-290908
 
-🖨 OENOFIL: The 3D Printing Filament That Gives Winemaking Leftovers a Second Life
-In southwestern France, not far from Bordeaux, the French company METAY 3D transforms grape pomace from estates into 3D printing filament.
-Its OENOFIL brand is produced variety by variety, and estate by estate, through an entirely French supply chain, reported by 3D Natives on Dec 28, 2026.
-🖼️ Image: https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/Oenofil_cover.jpg
-🔗 Read more: https://www.3dnatives.com/en/oenofil-the-3d-printing-filament-that-gives-winemaking-leftovers-a-second-life
+🖨 3D Printing Industry review of the year: August 2026
+On 19 August 2026, 3D Printing Industry reported that Hadrian had raised $1.37 billion in Series D equity at a valuation of $7.87 billion.
+Earlier in the month, Hadrian Automation had appeared alongside 24 other teams selected for a $10.5 million programme to qualify suppliers of metal 3D printed parts, reported by 3D Printing Industry on Dec 30, 2026.
+🖼️ Image: https://3dprintingindustry.com/app/uploads/2026/08/1786736372523.jpeg
+🔗 Read more: https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-august-2026-290795
 
-🖨 The $5,000 Metal Printer and the Next American Garage Revolution
-My best friend and I have spent the better part of the past ten years praying to whatever manufacturing gods will listen for a metal 3D printer that costs less...
-Reported by 3DPrint.com on Dec 28, 2026.
-🖼️ Image: https://3dprint.com/wp-content/uploads/2026/12/ML-fabricating-wind-generator-1024x768.jpg
-🔗 Read more: https://3dprint.com/339355/the-5000-metal-printer-and-the-next-american-garage-revolution
+🖨 ThinkMetal secures $723,000 to advance metal 3D printing
+Indian metal additive manufacturing company ThinkMetal has secured INR 67 million (US$723,000) in financing from India’s Technology Development Board (TDB), part of the Department of Science and Technology (DST), to...
+Announced on December 8, the agreement covers approximately half of the INR 134.1 million (US$1.45 […], reported by 3D Printing Industry on Dec 30, 2026.
+🖼️ Image: https://3dprintingindustry.com/app/uploads/2026/12/ThinkMetal-360x240.jpg
+🔗 Read more: https://3dprintingindustry.com/news/thinkmetal-secures-723000-to-advance-metal-3d-printing-290865
 
 ---
 *Originally published at: https://www.quality3ds.com/*
-Today's pulse highlight is "2026: A new era of multi-color 3D printing is here" because it highlights where practical 3D printing innovation is moving next. Story link: https://www.voxelmatters.com/2026-a-new-era-of-multi-color-3d-printing-is-here | Full pulse: https://www.quality3ds.com/
+If you only open one story from today, make it "Firestorm Labs 3D Prints and Flies Two Unfamiliar Drones at Edwards Air Force Base" because it is exactly the kind of viral, debate-driving update that pulls strong community attention. Direct link: https://3dprintingindustry.com/news/firestorm-labs-3d-prints-and-flies-two-unfamiliar-drones-at-edwards-air-force-base-290804 | Full coverage: https://www.quality3ds.com/
