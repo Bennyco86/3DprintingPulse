@@ -2,53 +2,54 @@
 
 ## Latest Pulse
 <!-- PULSE:START -->
-### 3D PRINTING PULSE #358 - 2026-12-31
+### 3D PRINTING PULSE #359 - 2027-01-01
 
-🔥 Firestorm Labs 3D Prints and Flies Two Unfamiliar Drones at Edwards Air Force Base
-Drone manufacturer Firestorm Labs has 3D printed, assembled and flown two aircraft it had never built before, using design files supplied without notice by the U.S.
-The company produced the fixed-wing drone and quadcopter with xCell, its deployable manufacturing system, during a one-week event at Edwards Air Force Base in California, reported by 3D Printing Industry on Dec 30, 2026.
-Image ? https://3dprintingindustry.com/app/uploads/2026/12/1798018756260-360x240.jpeg
-Read more ? https://3dprintingindustry.com/news/firestorm-labs-3d-prints-and-flies-two-unfamiliar-drones-at-edwards-air-force-base-290804
+🖨 This Super Fast Pen Plotter Has a Tool Changer - Hackster.io
+This Super Fast Pen Plotter Has a Tool Changer Hackster.io
+Reported by Google News - 3D Printing on Dec 31, 2026.
+Read more ? https://news.google.com/rss/articles/CBMikgFBVV95cUxNVXNJdGwwQS1CN2RoMjlTOURBeEIxbkhsdl9uVHoxNXJOaEpxTG50bEZrclZSZEFkUjdsUEFxQjVIYURTdldOcEY3ZFdDX1dJZDJ6VHJ1MG4xWDJSd1AzVzBhZU8zLVJlMF9YRkJuZC1TellaRHYtMHFnVGtEYmcxX1hvT2JxOWtiLVBkajNrOEUyQQ?oc=5
 
-🚨 For the Love of God Please Start a Print Farm
-Please, please just start a print farm.
-Just pretty please, reported by 3DPrint.com on Dec 30, 2026.
-Image ? https://3dprint.com/wp-content/uploads/2026/12/2-print-farm-rows-printers-1024x683.webp
-Read more ? https://3dprint.com/339518/for-the-love-of-god-please-start-a-print-farm
+📷 Goldwind blade supplier using SHINING 3D scanners to inspect wind turbine blades
+Blade manufacturer Chengfei WindPower Equipment is using SHINING 3D metrology scanners to inspect wind turbine blades produced for Goldwind, checking geometry at the mold, assembly and final inspection stages.
+SHINING 3D said that Goldwind had ranked first globally in newly installed wind turbine capacity for four consecutive years, reported by VoxelMatters on Dec 31, 2026.
+Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/SHINING-3D-wind-turbines-09-150x150.jpg
+Read more ? https://www.voxelmatters.com/goldwind-blade-supplier-using-shining-3d-scanners-to-inspect-wind-turbine-blades
 
-📷 Revopoint MIRACO 2 Kickstarter Ends January 8: Tester Scans and a Closer Look at Revo Agents - https://3dprinting.com/
-Revopoint MIRACO 2 Kickstarter Ends January 8: Tester Scans and a Closer Look at Revo Agents https://3dprinting.com/
-Reported by Google News - 3D Scanners on Dec 30, 2026.
-Read more ? https://news.google.com/rss/articles/CBMiekFVX3lxTE9YQi16U1dxT3BjQ3oxbF8tUzJhVlhmZFFJbGFPbm9lcmpUSktHVTVRYlZtd3ZKWFd1bS1BSXRPdERjZzRJQjYxZzhDTzNjZWZQSVJMeEpSUko0WndrZkZ0T0dMUWZZcGhvcXl4U0lsMzdzdHowVkRRSEF3?oc=5
+💻 2026: A year of 3D printing in sports
+The sports sector has been a particularly productive adopter of AM technology in recent years.
+The pairing makes sense: there is a need for high-performance equipment and products in sports, which 3D printing can enable through innovative design, reported by VoxelMatters on Dec 31, 2026.
+Image ? https://www.voxelmatters.com/wp-content/uploads/2026/07/bd-bbc-trails-bts-still009-150x150.jpg
+Read more ? https://www.voxelmatters.com/2026-a-year-of-3d-printing-in-sports
 
-📷 From 3D Scan to Factory Fit in a Day: Custom Dash Speaker Mounts for a Volkswagen Van - All3DP
-From 3D Scan to Factory Fit in a Day: Custom Dash Speaker Mounts for a Volkswagen Van All3DP
-Reported by Google News - 3D Printing on Dec 30, 2026.
-Read more ? https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU0NacUxNbVhnd1gxelVZZ2ZXbjJfUl8tVUdLOTByb2hzcFl3cXFWNEsycU5nTDUxV3hQdGxlMWNSTzQ3SHRKVXpTQmJPTEpvMWp5SXZXbWRvM21EV0hQMkRobjZjOWtGdDhyWmRLMDgwc0xRdnR6S2huU3oyMkVacnBjRW1lbl9lOWdPU18zdXAwOTJMU01PbzVEaFVLU0tCdUhfZ1RkN2xhZw?oc=5
+🖨 3D Printing Industry review of the year: October 2026
+Farsoon Technologies planned to keep 480 of the 520 standard metal 3D printers it expected to build in the first year at its proposed new factory.
+As 3D Printing Industry reported in October 2026, the Chinese manufacturer wanted to use them to make parts for other companies.
+Image ? https://3dprintingindustry.com/app/uploads/2026/12/A-heatsink-made-using-Farsoon-metal-3D-printing.-Photo-by-Michael-Petch-360x240.jpg
+Read more ? https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-october-2026-290910
 
-💻 AIRION Reworks U-2 Pilot Relief System in Two Weeks with 3D Printing
-AIRION has used 3D printing to adapt an in-flight bladder relief system for U-2 pilots, returning a revised version to Beale Air Force Base, California, about two weeks after an initial two-day evaluation.
-Female pilots at the base are now assessing the equipment, reported by 3D Printing Industry on Dec 30, 2026.
-Image ? https://3dprintingindustry.com/app/uploads/2026/12/260715-F-IE966-1525-360x240.jpg
-Read more ? https://3dprintingindustry.com/news/airion-reworks-u-2-pilot-relief-system-in-two-weeks-with-3d-printing-290772
+💻 U.S. Navy 3D Prints Copper-Nickel Fittings Within 48 Hours for USS Gerald R. Ford Repair
+Navy has used additive manufacturing (AM) to produce 18 copper-nickel (CuNi) fittings for repairs to the chilled water piping system on the aircraft carrier USS Gerald R.
+Ford (CVN 78), reported by 3D Printing Industry on Dec 31, 2026.
+Image ? https://3dprintingindustry.com/app/uploads/2026/12/1000w_q95-1-360x240.jpg
+Read more ? https://3dprintingindustry.com/news/u-s-navy-3d-prints-copper-nickel-fittings-within-48-hours-for-uss-gerald-r-ford-repair-290787
 
-🖨 3D Printing Industry review of the year: September 2026
-In September 2026, Japanese electronics group TDK agreed to buy metal 3D printing company Fabric8Labs for up to $400 million in cash.
-TDK’s venture arm had backed the San Diego company at the seed stage, reported by 3D Printing Industry on Dec 30, 2026.
-Image ? https://3dprintingindustry.com/app/uploads/2026/11/maxresdefault-360x240.jpg
-Read more ? https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-september-2026-290908
+💻 BikePrint3D turns 3D printing into a bicycle maintenance tool
+Italian studio BikePrint3D designs tools and accessories for bicycle maintenance that are made using 3D printing.
+Its best-known product is the Stem Holder, a support that keeps the stem and handlebars in a stable position while working on a bicycle, reported by VoxelMatters on Dec 31, 2026.
+Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/1000116590-scaled.jpg-150x150.webp
+Read more ? https://www.voxelmatters.com/bikeprint3d-turns-3d-printing-into-a-bicycle-maintenance-tool
 
-🖨 3D Printing Industry review of the year: August 2026
-On 19 August 2026, 3D Printing Industry reported that Hadrian had raised $1.37 billion in Series D equity at a valuation of $7.87 billion.
-Earlier in the month, Hadrian Automation had appeared alongside 24 other teams selected for a $10.5 million programme to qualify suppliers of metal 3D printed parts, reported by 3D Printing Industry on Dec 30, 2026.
-Image ? https://3dprintingindustry.com/app/uploads/2026/08/1786736372523.jpeg
-Read more ? https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-august-2026-290795
+🖨 “3D Printing Is Not a Crime”: David Tobin on Why the Industry Needs a Say in Gun Legislation
+When David Tobin learned that California lawmakers were about to hold a hearing on a bill to regulate 3D printers, he got in his car and drove about 600 kilometers to the state capital, Sacramento.
+“I have no political connections,…, reported by 3D Natives on Dec 30, 2026.
+Image ? https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/startup-of-the-year-1.jpg
+Read more ? https://www.3dnatives.com/en/3d-printing-industry-gun-legislation-31122026
 
-🖨 ThinkMetal secures $723,000 to advance metal 3D printing
-Indian metal additive manufacturing company ThinkMetal has secured INR 67 million (US$723,000) in financing from India’s Technology Development Board (TDB), part of the Department of Science and Technology (DST), to...
-Announced on December 8, the agreement covers approximately half of the INR 134.1 million (US$1.45 […], reported by 3D Printing Industry on Dec 30, 2026.
-Image ? https://3dprintingindustry.com/app/uploads/2026/12/ThinkMetal-360x240.jpg
-Read more ? https://3dprintingindustry.com/news/thinkmetal-secures-723000-to-advance-metal-3d-printing-290865
+🚀 3D printing resellers: the 2026 3DPI Awards shortlist
+This year’s Value-added Reseller of the Year shortlist shows that a 3D printer purchase now involves much more than hardware.
+The ten finalists, 3DCRIAR, 3DGBIRE, AdvancedTek, GoEngineer, Mark3D, MatterHackers, Nota3D, Phillips Corporation, TriMech Group and Vision Miner, range from a regional Stratasys service partner in the US Midwest to, reported by 3D Printing Industry on Dec 31, 2026.
+Image ? https://3dprintingindustry.com/app/uploads/2026/11/2026-3DPI-Awards-Vote-Now-360x240.png
+Read more ? https://3dprintingindustry.com/news/3d-printing-resellers-the-2026-3dpi-awards-shortlist-290923
 <!-- PULSE:END -->
 
 This repo hosts the latest Quality3Ds Daily Pulse.
