@@ -2,54 +2,54 @@
 
 ## Latest Pulse
 <!-- PULSE:START -->
-### 3D PRINTING PULSE #359 - 2027-01-01
+### 3D PRINTING PULSE #360 - 2027-01-02
 
-🖨 This Super Fast Pen Plotter Has a Tool Changer - Hackster.io
-This Super Fast Pen Plotter Has a Tool Changer Hackster.io
-Reported by Google News - 3D Printing on Dec 31, 2026.
-Read more ? https://news.google.com/rss/articles/CBMikgFBVV95cUxNVXNJdGwwQS1CN2RoMjlTOURBeEIxbkhsdl9uVHoxNXJOaEpxTG50bEZrclZSZEFkUjdsUEFxQjVIYURTdldOcEY3ZFdDX1dJZDJ6VHJ1MG4xWDJSd1AzVzBhZU8zLVJlMF9YRkJuZC1TellaRHYtMHFnVGtEYmcxX1hvT2JxOWtiLVBkajNrOEUyQQ?oc=5
+💻 'Every minute it takes to do maintenance counts towards saving someone's life': The US Navy reveals why it is pushing 3D printing in a big way in 2027 - TechRadar
+'Every minute it takes to do maintenance counts towards saving someone's life': The US Navy reveals why it is pushing 3D printing in a big way in 2027 TechRadar
+Reported by Google News - 3D Printing on Jan 01, 2027.
+Read more ? https://news.google.com/rss/articles/CBMihwJBVV95cUxQMjF0SllUcUFoZ0ZNb3JFaWsweTRiZWRzdldOeElUeVlvUFhWRjRGazNla2JXT195MGE0SjhQS2RVcTJvdFJTSjJiZi1wZEpzSkVOUGpzOXJlem9VbS11NVMxS183RVFRY013NmJBcDRxdHg0enJ5VXJuTWk2WkVJcVlUWUdUR05uOVFVZlBoYkpLNGJSS3NXZEU5VHBPSHlHSWJqNGk1Q0gzT0dZRG5vQk9jY19BZmxRY1FaWUppYXZQSGlmVXY2aWVzSzVodnR0T1ItUXlUREpUZ2xuaHlBeE5jN3FIQnlzeVQ5OUJzSU1zSm5ZaVc4eFk0TkxyN3lYSHVVSFpqNA?oc=5
 
-📷 Goldwind blade supplier using SHINING 3D scanners to inspect wind turbine blades
-Blade manufacturer Chengfei WindPower Equipment is using SHINING 3D metrology scanners to inspect wind turbine blades produced for Goldwind, checking geometry at the mold, assembly and final inspection stages.
-SHINING 3D said that Goldwind had ranked first globally in newly installed wind turbine capacity for four consecutive years, reported by VoxelMatters on Dec 31, 2026.
-Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/SHINING-3D-wind-turbines-09-150x150.jpg
-Read more ? https://www.voxelmatters.com/goldwind-blade-supplier-using-shining-3d-scanners-to-inspect-wind-turbine-blades
+🖨 3D Printing Industry review of the year: November 2026
+VulcanForms already ran 35 EOS M4 ONYX metal printers in Devens, Massachusetts, when it ordered another 200, together with ancillary equipment.
+Announced on 17 November, it was the largest single order in EOS’s history, according to the German manufacturer, reported by 3D Printing Industry on Jan 01, 2027.
+Image ? https://3dprintingindustry.com/app/uploads/2026/12/The-view-from-the-Palace-of-Westminster.-Photo-by-Michael-Petch-360x240.jpg
+Read more ? https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-november-2026-290913
 
-💻 2026: A year of 3D printing in sports
-The sports sector has been a particularly productive adopter of AM technology in recent years.
-The pairing makes sense: there is a need for high-performance equipment and products in sports, which 3D printing can enable through innovative design, reported by VoxelMatters on Dec 31, 2026.
-Image ? https://www.voxelmatters.com/wp-content/uploads/2026/07/bd-bbc-trails-bts-still009-150x150.jpg
-Read more ? https://www.voxelmatters.com/2026-a-year-of-3d-printing-in-sports
+🚀 Titomic to Supply 20 More Cold Spray Systems for Repairs in Ukraine
+Australia-based provider of technology solutions for industrial-scale metal additive manufacturing Titomic will send another 20 cold spray systems to Ukraine in 2027 under a $2.2 million (AUD 3.35 million) order,...
+Its Dutch subsidiary, Titomic Europe, received the contract from a major U.S, reported by 3D Printing Industry on Jan 01, 2027.
+Image ? https://3dprintingindustry.com/app/uploads/2026/12/T-Blog-Post-Image-TKF523-Rugged-360x240.jpg
+Read more ? https://3dprintingindustry.com/news/titomic-to-supply-20-more-cold-spray-systems-for-repairs-in-ukraine-290700
 
-🖨 3D Printing Industry review of the year: October 2026
-Farsoon Technologies planned to keep 480 of the 520 standard metal 3D printers it expected to build in the first year at its proposed new factory.
-As 3D Printing Industry reported in October 2026, the Chinese manufacturer wanted to use them to make parts for other companies.
-Image ? https://3dprintingindustry.com/app/uploads/2026/12/A-heatsink-made-using-Farsoon-metal-3D-printing.-Photo-by-Michael-Petch-360x240.jpg
-Read more ? https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-october-2026-290910
+🚀 Northwestern Engineers 3D Print Self-Sensing Artificial Muscles in One Step
+Northwestern University engineers have developed a 3D printing method for artificial muscles that produces the soft shell and liquid electrode of each fiber in a single extrusion step.
+The study was published in the journal Device on December 15, 2026, reported by 3D Printing Industry on Jan 01, 2027.
+Image ? https://3dprintingindustry.com/app/uploads/2026/12/Screenshot-2026-12-24-at-12.02.56-360x240.jpg
+Read more ? https://3dprintingindustry.com/news/northwestern-engineers-3d-print-self-sensing-artificial-muscles-in-one-step-290758
 
-💻 U.S. Navy 3D Prints Copper-Nickel Fittings Within 48 Hours for USS Gerald R. Ford Repair
-Navy has used additive manufacturing (AM) to produce 18 copper-nickel (CuNi) fittings for repairs to the chilled water piping system on the aircraft carrier USS Gerald R.
-Ford (CVN 78), reported by 3D Printing Industry on Dec 31, 2026.
-Image ? https://3dprintingindustry.com/app/uploads/2026/12/1000w_q95-1-360x240.jpg
-Read more ? https://3dprintingindustry.com/news/u-s-navy-3d-prints-copper-nickel-fittings-within-48-hours-for-uss-gerald-r-ford-repair-290787
+🚀 Anthropic Launches Claude 3D Builds to Turn Text Prompts into 3D Printable Models
+AI research company Anthropic launched Claude 3D Builds, a beta tool that turns a written description, photo, sketch or CAD file into a 3D model ready for printing.
+It is open to subscribers on the company’s Claude Pro, Max and Ultra plans, and no CAD experience is required, reported by 3D Printing Industry on Jan 01, 2027.
+Image ? https://3dprintingindustry.com/app/uploads/2026/12/5f8e43799282d455ccef48b076d757967e30734d-360x240.jpg
+Read more ? https://3dprintingindustry.com/news/anthropic-launches-claude-3d-builds-to-turn-text-prompts-into-3d-printable-models-290761
 
-💻 BikePrint3D turns 3D printing into a bicycle maintenance tool
-Italian studio BikePrint3D designs tools and accessories for bicycle maintenance that are made using 3D printing.
-Its best-known product is the Stem Holder, a support that keeps the stem and handlebars in a stable position while working on a bicycle, reported by VoxelMatters on Dec 31, 2026.
-Image ? https://www.voxelmatters.com/wp-content/uploads/2026/12/1000116590-scaled.jpg-150x150.webp
-Read more ? https://www.voxelmatters.com/bikeprint3d-turns-3d-printing-into-a-bicycle-maintenance-tool
+🦺 RIT researchers map hydrogel performance to pave the way for 3D bioprinted skin, prosthetics and organs
+Researchers at the Rochester Institute of Technology (RIT) are testing how different hydrogel-based materials behave in 3D bioprinting.
+They want to build a reference dataset that future work on printed skin grafts, prosthetics and eventually human organ tissue can draw on, reported by 3D Printing Industry on Jan 01, 2027.
+Image ? https://3dprintingindustry.com/app/uploads/2026/12/1795552414712-360x240.jpeg
+Read more ? https://3dprintingindustry.com/news/rit-researchers-map-bioink-performance-to-pave-the-way-for-3d-bioprinted-skin-prosthetics-and-organs-290522
 
-🖨 “3D Printing Is Not a Crime”: David Tobin on Why the Industry Needs a Say in Gun Legislation
-When David Tobin learned that California lawmakers were about to hold a hearing on a bill to regulate 3D printers, he got in his car and drove about 600 kilometers to the state capital, Sacramento.
-“I have no political connections,…, reported by 3D Natives on Dec 30, 2026.
-Image ? https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/startup-of-the-year-1.jpg
-Read more ? https://www.3dnatives.com/en/3d-printing-industry-gun-legislation-31122026
+🚀 LONGER ePrint Desktop UV Printer Launched: Technical Specifications and Pricing
+Chinese manufacturer LONGER is targeting small businesses and independent creators with the ePrint, a desktop UV printer series that starts at $1,899 in its U.S.
+That is $600 below the regular price of $2,499 and buys the entry-level Single UV version, also called the ePrint SE, reported by 3D Printing Industry on Jan 01, 2027.
+Image ? https://3dprintingindustry.com/app/uploads/2026/12/20261221220108EST_image_1-360x240.jpg
+Read more ? https://3dprintingindustry.com/news/longer-eprint-desktop-uv-printer-launched-technical-specifications-and-pricing-290808
 
-🚀 3D printing resellers: the 2026 3DPI Awards shortlist
-This year’s Value-added Reseller of the Year shortlist shows that a 3D printer purchase now involves much more than hardware.
-The ten finalists, 3DCRIAR, 3DGBIRE, AdvancedTek, GoEngineer, Mark3D, MatterHackers, Nota3D, Phillips Corporation, TriMech Group and Vision Miner, range from a regional Stratasys service partner in the US Midwest to, reported by 3D Printing Industry on Dec 31, 2026.
-Image ? https://3dprintingindustry.com/app/uploads/2026/11/2026-3DPI-Awards-Vote-Now-360x240.png
-Read more ? https://3dprintingindustry.com/news/3d-printing-resellers-the-2026-3dpi-awards-shortlist-290923
+📰 Texas A&M Turns Nickel Loss into a Tool for 3D Printing Nitinol
+Texas A&M University researchers have 3D printed a single nitinol part that moves in stages, with each section responding at its own temperature.
+The team believes it is the first demonstration of stepwise actuation in a single graded nitinol part, reported by 3D Printing Industry on Dec 31, 2026.
+Image ? https://3dprintingindustry.com/app/uploads/2026/12/1-s2.0-S2214860426002022-ga1_lrg-360x240.jpg
+Read more ? https://3dprintingindustry.com/news/texas-am-turns-nickel-loss-into-a-tool-for-3d-printing-nitinol-290779
 <!-- PULSE:END -->
 
 This repo hosts the latest Quality3Ds Daily Pulse.
